@@ -58,17 +58,15 @@ I think there is no need for detailed explanation - everything is obvious.
 ## SQL backend configuration
 Here is an SQL Backend configuration example using MySQL:
 
-[code]
-permissions:
-    basedir: plugins\PermissionsEx
-    backend: sql
-    backends:
-        sql:
-            driver: mysql
-            uri: mysql://host/databasename
-            password: user
-            user: password
-[/code]
+    permissions:
+        basedir: plugins\PermissionsEx
+        backend: sql
+        backends:
+            sql:
+                driver: mysql
+                uri: mysql://host/databasename
+                user: password
+                password: user
 
 Everything you need is to change host, database name, database user and password. In most cases host is "localhost".
 PEX will automatically deploy database tables and initial groups and permissions.
