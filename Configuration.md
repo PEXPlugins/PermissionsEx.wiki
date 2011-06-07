@@ -82,7 +82,8 @@ PEX will automatically deploy database tables and initial groups and permissions
 Do not delete initial data if you not 100% sure what you are doing.  
 
 #### SQLite
-For SQLite configuration you just need to set "permissions.backends.sql.driver" to "sqlite",  
+SQLite configuration are practically same as MySQL one, but there a little difference.
+You need set "permissions.backends.sql.driver" to "sqlite",  
 and change "permissions.backends.sql.uri" to something like "sqlite:databasename".  
 
     permissions:
@@ -94,3 +95,5 @@ and change "permissions.backends.sql.uri" to something like "sqlite:databasename
                 uri: sqlite:databasename
                 user: username
                 password: password
+
+After server restart/reload in your minecraft server directory (or where CraftBukkit jar located) file named "_<databasename>.db_" would be created. Do not remove him accidentally. 
