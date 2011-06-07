@@ -1,7 +1,7 @@
 # Initial Configuration  
 After server restart configuration files would be automatically deployed by plugin. Check _plugins/PermissionsEx/_ directory.   
 ### Configuration file
-All configuration options of PEX stored in config.yml file, here is example:
+All configuration options of PEX stored in **_config.yml_** file, here is example:
 
     permissions:
         basedir: plugins\PermissionsEx
