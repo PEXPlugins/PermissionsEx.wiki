@@ -19,7 +19,7 @@ backend: "file"
 or
 backend: "sql"
 
-2.1) File backend configuration
+## File backend configuration
 All permissions are stored in the permissions.yml file (filename is also adjustable - permissions.backends.file param)
 
 Here is example:
@@ -57,7 +57,7 @@ groups:
 
 I think there is no need for detailed explanation - everything is obvious.
 
-2.2) SQL backend configuration
+## SQL backend configuration
 Here is an SQL Backend configuration example using MySQL:
 
 [code]
