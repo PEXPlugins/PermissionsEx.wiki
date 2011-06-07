@@ -3,11 +3,11 @@ After server restart there are two files in plugins/PermissionsEx
 config.yml - Main PEX config.  
 
     permissions:  
-    backends:  
-        file:  
-            file: permissions.yml  
-    backend: file  
-    basedir: plugins/PermissionsEx
+        backends:  
+            file:  
+                file: permissions.yml  
+        backend: file  
+        basedir: plugins/PermissionsEx
 
 permissions.yml - File backend permissions storage.
 
