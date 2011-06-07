@@ -15,9 +15,10 @@ Currently PEX provides two backends: file and sql.
 File backend is used by default.  
 
 You can switch the backend using "_permissions.backend_" configuration node:  
-_backend: file_  
-or  
-_backend: sql_  
+
+    _backend: file_  
+    or  
+    _backend: sql_  
 
 ## File backend configuration
 All permissions are stored in the permissions.yml file (filename is also adjustable - _permissions.backends.file_ param)
