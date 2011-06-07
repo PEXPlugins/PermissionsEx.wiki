@@ -1,15 +1,17 @@
-After server restart there are two files in plugins/PermissionsEx  
+Initial Configuration
+After server restart there are two files in plugins/PermissionsEx
 config.yml - Main PEX config.
 
-    permissions:
-        backends:
-            file:
-                file: permissions.yml
-        backend: file
-        basedir: plugins/PermissionsEx
-and
+[code]
+permissions:
+    backends:
+        file:
+            file: permissions.yml
+    backend: file
+    basedir: plugins/PermissionsEx
+[/code]
 
-permissions.yml - File backend permissions storage file.
+permissions.yml - File backend permissions storage.
 
 Currently PEX provides two backends: file and sql.
 File backend is used by default.
@@ -18,3 +20,75 @@ You can switch the backend using "permissions.backend" configuration node:
 backend: "file"
 or
 backend: "sql"
+
+2.1) File backend configuration
+All permissions are stored in the permissions.yml file (filename is also adjustable - permissions.backends.file param)
+
+Here is example:
+[code]
+users:
+    t3hk0d3:
+        group: default
+        permissions:
+        - permissions.*
+        worlds:
+            world:
+                permissions:
+                - test.*
+groups:
+    default:
+        default: true
+        permissions:
+        - modifyworld.*
+    admins:
+        inheritance:
+        - default
+        permissions:
+        - example.permission
+        - -punish.noobs
+        options:
+            test:
+                test: '100500'
+    testers:
+        inheritance:
+        - admins
+        options:
+            test:
+                test: '9000'
+[/code]
+
+I think there is no need for detailed explanation - everything is obvious.
+
+2.2) SQL backend configuration
+Here is an SQL Backend configuration example using MySQL:
+
+[code]
+permissions:
+    basedir: plugins\PermissionsEx
+    backend: sql
+    backends:
+        sql:
+            driver: mysql
+            uri: mysql://host/databasename
+            password: user
+            user: password
+[/code]
+
+Everything you need is to change host, database name, database user and password. In most cases host is "localhost".
+PEX will automatically deploy database tables and initial groups and permissions.
+Do not delete initial data if you not 100% sure what you are doing.
+
+For SQLite configuration you just need to set "permissions.backends.sql.driver" to "sqlite",
+and change "permissions.backends.sql.uri" to something like "sqlite:databasename".
+
+[code]
+permissions:
+    basedir: plugins\PermissionsEx
+    backend: sql
+    backends:
+        sql:
+            driver: sqlite
+            uri: sqlite:databasename
+            password: user
+            user: password
+[/code]
