@@ -16,7 +16,7 @@ File backend is used by default.
 
 You can switch the backend using "_permissions.backend_" configuration node:  
 _backend: file_  
-or 
+or  
 _backend: sql_  
 
 ## File backend configuration
