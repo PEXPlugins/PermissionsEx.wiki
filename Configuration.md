@@ -28,7 +28,7 @@ You can switch the backend using "_permissions.backend_" configuration node:
     backend: sql
 
 ### File backend configuration
-All permissions are stored in the permissions.yml file (filename is also adjustable - _permissions.backends.file_ param)
+All permissions info are stored in the _**permissions.yml**_ file (filename is also adjustable - _permissions.backends.file.file_ param)
 
 Here is an example:  
 
