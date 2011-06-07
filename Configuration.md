@@ -16,9 +16,9 @@ File backend is used by default.
 
 You can switch the backend using "_permissions.backend_" configuration node:  
 
-    _backend: file_  
+    backend: file
     or  
-    _backend: sql_  
+    backend: sql
 
 ## File backend configuration
 All permissions are stored in the permissions.yml file (filename is also adjustable - _permissions.backends.file_ param)
