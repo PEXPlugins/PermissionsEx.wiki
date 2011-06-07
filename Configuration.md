@@ -1,5 +1,5 @@
 # Initial Configuration  
-After server restart there are two files in plugins/PermissionsEx  
+After server restart configuration files would be automatically deployed by plugin. Check plugins/PermissionsEx/ directory.   
 ### config.yml
 This is main PEX configuration file.
 
@@ -15,9 +15,6 @@ This is main PEX configuration file.
         informplayers:
             modifyworld: true
             changes: true
-
-### permissions.yml
-This file is backend permissions storage.  
 
 ## Backends
 
