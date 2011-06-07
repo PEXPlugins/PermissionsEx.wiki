@@ -56,6 +56,8 @@ Here is an example:
 I think there is no need for detailed explanation - everything is obvious.
 
 ## SQL backend configuration
+
+### MySQL
 Here is an SQL Backend configuration example using MySQL:
 
     permissions:
@@ -64,25 +66,24 @@ Here is an SQL Backend configuration example using MySQL:
         backends:
             sql:
                 driver: mysql
-                uri: mysql://host/databasename
-                user: password
-                password: user
+                uri: mysql://localhost/databasename
+                user: username
+                password: password
 
-Everything you need is to change host, database name, database user and password. In most cases host is "localhost".
-PEX will automatically deploy database tables and initial groups and permissions.
-Do not delete initial data if you not 100% sure what you are doing.
+Everything you need is to change host, database name, database user and password. In most cases host is "localhost".  
+PEX will automatically deploy database tables and initial groups and permissions.  
+Do not delete initial data if you not 100% sure what you are doing.  
 
-For SQLite configuration you just need to set "permissions.backends.sql.driver" to "sqlite",
-and change "permissions.backends.sql.uri" to something like "sqlite:databasename".
+### SQLite
+For SQLite configuration you just need to set "permissions.backends.sql.driver" to "sqlite",  
+and change "permissions.backends.sql.uri" to something like "sqlite:databasename".  
 
-[code]
-permissions:
-    basedir: plugins\PermissionsEx
-    backend: sql
-    backends:
-        sql:
-            driver: sqlite
-            uri: sqlite:databasename
-            password: user
-            user: password
-[/code]
+    permissions:
+        basedir: plugins\PermissionsEx
+        backend: sql
+        backends:
+            sql:
+                driver: sqlite
+                uri: sqlite:databasename
+                user: username
+                password: password
