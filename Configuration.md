@@ -1,5 +1,5 @@
 # Initial Configuration  
-After server restart configuration files would be automatically deployed by plugin. Check plugins/PermissionsEx/ directory.   
+After server restart configuration files would be automatically deployed by plugin. Check _plugins/PermissionsEx/_ directory.   
 ### config.yml
 This is main PEX configuration file.
 
