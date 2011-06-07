@@ -1,15 +1,13 @@
-Initial Configuration
-After server restart there are two files in plugins/PermissionsEx
-config.yml - Main PEX config.
+Initial Configuration  
+After server restart there are two files in plugins/PermissionsEx  
+config.yml - Main PEX config.  
 
-[code]
-permissions:
-    backends:
-        file:
-            file: permissions.yml
-    backend: file
+permissions:  
+    backends:  
+        file:  
+            file: permissions.yml  
+    backend: file  
     basedir: plugins/PermissionsEx
-[/code]
 
 permissions.yml - File backend permissions storage.
 
