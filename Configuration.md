@@ -1,6 +1,6 @@
 # Initial Configuration  
 After server restart there are two files in plugins/PermissionsEx  
-config.yml - Main PEX config.  
+_config.yml_ - Main PEX configuration file.  
 
     permissions:  
         backends:  
@@ -9,51 +9,48 @@ config.yml - Main PEX config.
         backend: file  
         basedir: plugins/PermissionsEx
 
-permissions.yml - File backend permissions storage.
+_permissions.yml_ - File backend permissions storage.  
 
-Currently PEX provides two backends: file and sql.
-File backend is used by default.
+Currently PEX provides two backends: file and sql.  
+File backend is used by default.  
 
-You can switch the backend using "permissions.backend" configuration node:
-backend: "file"
+You can switch the backend using "_permissions.backend_" configuration node:  
+_backend: file _ 
 or
-backend: "sql"
+_backend: sql_
 
 ## File backend configuration
-All permissions are stored in the permissions.yml file (filename is also adjustable - permissions.backends.file param)
+All permissions are stored in the permissions.yml file (filename is also adjustable - _permissions.backends.file_ param)
 
-Here is example:
-[code]
-users:
-    t3hk0d3:
-        group: default
-        permissions:
-        - permissions.*
-        worlds:
-            world:
-                permissions:
-                - test.*
-groups:
-    default:
-        default: true
-        permissions:
-        - modifyworld.*
-    admins:
-        inheritance:
-        - default
-        permissions:
-        - example.permission
-        - -punish.noobs
-        options:
-            test:
-                test: '100500'
-    testers:
-        inheritance:
-        - admins
-        options:
-            test:
-                test: '9000'
-[/code]
+Here is an example:  
+
+    users:
+        t3hk0d3:
+            group: default
+            permissions:
+            - permissions.*
+            worlds:
+                world:
+                    permissions:
+                    - test.*
+    groups:
+        default:
+            default: true
+            permissions:
+            - modifyworld.*
+        admins:
+            inheritance:
+            - default
+            permissions:
+            - example.permission
+            - -punish.noobs
+            options:
+                test.test: '100500'
+        testers:
+            inheritance:
+            - admins
+            options:
+                test.test: '9000'
 
 I think there is no need for detailed explanation - everything is obvious.
 
