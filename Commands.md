@@ -8,7 +8,7 @@ in double quotes if you intend to use spaces.</code>
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
 </pre>
-<h3><a name="index">Index</a></h3>
+## <a name="index">Index</a>
 * <a href="#utility-commands">Utility commands</a>
 * <a href="#user-commands">User commands</a>
 * <a href="#users-permission-management">User's permission management</a>
@@ -16,7 +16,7 @@ in double quotes if you intend to use spaces.</code>
 * <a href="#group-commands">Group commands</a>
 * <a href="#groups-user-management">Group's user management</a>
 
-### <a name="utility-commands">Utility commands</a> <a href="#index">(top)</a></h3>
+## <a name="utility-commands">Utility commands</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="30%">Command</td>
@@ -60,8 +60,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
   
-<h3><hr /></h3>
-<h3><a name="user-commands">User commands</a> <a href="#index">(top)</a></h3>
+## <a name="user-commands">User commands</a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="30%">Command</td>
@@ -85,7 +84,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
 
-<h3><a name="users-permission-management">User's permission management</a> <a href="#index">(top)</a></h3>
+## <a name="users-permission-management">User's permission management</a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -134,7 +133,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
 
-<h3><a name="users-group-management">User's group management</a> <a href="#index">(top)</a></h3>
+## <a name="users-group-management">User's group management</a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -163,8 +162,8 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
   
-<h3><hr /></h3>
-<h3><a name="group-commands">Group commands</a> <a href="#index">(top)</a></h3>
+<hr />
+## <a name="group-commands">Group commands</a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
