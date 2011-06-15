@@ -161,8 +161,7 @@ in double quotes if you intend to use spaces.
     <td>Remove &lt;user&gt; from &lt;group&gt;</td>
 </tr>
 </table>
-  
-<hr />
+
 ## Group commands <a name="group-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
