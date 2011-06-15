@@ -27,7 +27,7 @@ Command: `/pex dump <backend> <file>`
 Permission: `permissions.dump`  
 _Dump users/groups to selected <backend> format_
 
-***
+*** Users listing
 
 Command: `/pex users`  
 Permission: `permissions.manage.users`  
@@ -37,7 +37,7 @@ Command: `/pex users list`
 Permission: `permissions.manage.users`  
 _Print registred user list._
 
-***
+*** Groups listing
 
 Command: `/pex groups`  
 `permissions.manage.groups`  
@@ -47,7 +47,7 @@ Command: `/pex groups list`
 Permission: `permissions.manage.groups`  
 _Print registered group list_
 
-***
+*** User management commands
 
 Command: `/pex user <user>`  
 Permission: `permissions.manage.users.permissions`  
@@ -94,7 +94,7 @@ Command: `/pex user <user> group remove <group>`
 Permission: `permissions.manage.membership`  
 _Remove user from specified group._
 
-***
+*** Group management commands
 
 Command: `/pex group <group>`  
 Permission: `permissions.manage.groups`  
