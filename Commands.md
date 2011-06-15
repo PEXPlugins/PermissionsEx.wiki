@@ -1,157 +1,258 @@
 PEX provides a rich command system, which gives you the ability to control almost every aspect of PEX.
 Also Help plugin support is implemented. Just type /help PermissionsEx.
 
-Here is the overview of available commands:
-***
-Command: `/pex`  
-Permission: `permissions.manage`  
-_Display help._
+Please note all commands you use like "user &lt;user&gt; prefix [newprefix]" [newprefix] value has to be covered
+in double quotes if you intend to use spaces.
 
-Command: `/pex reload`  
-Permission: `permissions.manage.reload`  
-_Reload configuration._
+* Arguments surrounded with &lt;&gt; are required
+* Arguments surrounded with [] are optional
 
-Command: `/pex hierarchy`  
-Permission: `permissions.manage.users`  
-_Print complete user/group hierarchy._
+<h2>Commands Overview</h2>
+<h3>Utility commands</h3>
+<table width="100%">
+<tr>
+    <th width="30%">Command</td>
+    <th width="25%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>pex</code></td>
+    <td><code>permission.manage</code></td>
+    <td><code>Display help</code></td>
+</tr>
+<tr>
+    <td><code>pex reload</code></td>
+    <td><code>permission.manage.reload</code></td>
+    <td><code>Reload pex environment</code></td>
+</tr>
+<tr>
+    <td><code>pex config &lt;node&gt; [value]</code></td>
+    <td><code>permission.manage.config</code></td>
+    <td><code>Print &lt;node&gt; value from plugin configuration. Specify [value] to set new value</code></td>
+</tr>
+<tr>
+    <td><code>pex backend</code></td>
+    <td><code>permission.manage.backend</code></td>
+    <td><code>Print currently used backend</code></td>
+</tr>
+<tr>
+    <td><code>pex backend &lt;backend&gt;</code></td>
+    <td><code>permission.manage.reload</code></td>
+    <td><code>Change permission backend on the fly (Use with caution!)</code></td>
+</tr>
+<tr>
+    <td><code>pex hierarchy</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>Print complete user/group hierarchy</code></td>
+</tr>
+<tr>
+    <td><code>pex dump &lt;backend&gt; &lt;filename&gt;</code></td>
+    <td><code>permission.manage.dump</code></td>
+    <td><code>Dump users/groups to selected <backend> format</code></td>
+</tr>
+</table>
 
-Command: `/pex backend`  
-Permission: `permissions.manage.backend`  
-_Print currently using backend._
+<h2>User commands</h2>
+<table width="100%">
+<tr>
+    <th width="30%">Command</td>
+    <th width="25%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>pex users list</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>List all registered users</code></td>
+</tr>
+<tr>
+    <td><code>pex users</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>List all registered users (users list alias)</code></td>
+</tr>
+<tr>
+    <td><code>pex user</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>List all registered users (users alias)</code></td>
+</tr>
+</table>
 
-Command: `/pex backend <backend>`  
-Permission: `permissions.manage.backend`  
-_Change permission backend on the fly. Use with caution!_
+<h3>User's permission management</h3>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="35%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt;</code></td>
+    <td><code>permission.manage.users.permissions</code></td>
+    <td><code>List &lt;user&gt; permissions (user &lt;user&gt; list alias)</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; list [world]</code></td>
+    <td><code>permission.manage.users.permissions</code></td>
+    <td><code>List &lt;user&gt; permissions. Specify [world] to list users permission in world</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; prefix [newprefix]</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>Get or set &lt;user&gt; prefix</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; suffix [newsuffix]</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>Get or set &lt;user&gt; suffix</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; delete</code></td>
+    <td><code>permission.manage.users</code></td>
+    <td><code>Remove a &lt;user&gt; from pex</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; add &lt;permission&gt; [world]</code></td>
+    <td><code>permission.manage.users.permissions</code></td>
+    <td><code>Add permission to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</code></td>
+    <td><code>permission.manage.users.permissions</code></td>
+    <td><code>Set &lt;option&gt; to &lt;value&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] to set &lt;option&gt; only in [world]</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; remove &lt;permission&gt; [world]</code></td>
+    <td><code>permission.manage.users.permissions</code></td>
+    <td><code>Remove permission from user. Specify [world] to remove permission only from [world]</code></td>
+</tr>
+</table>
 
-Command: `/pex dump <backend> <file>`  
-Permission: `permissions.dump`  
-_Dump users/groups to selected <backend> format_
+<h3>User's group management</h3>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="35%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; group list</code></td>
+    <td><code>permission.manage.users.membership</code></td>
+    <td><code>List all groups the &lt;user&gt; is currently in</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; group add &lt;group&gt;</code></td>
+    <td><code>permission.manage.users.membership</code></td>
+    <td><code>Add &lt;user&gt; to &lt;group&gt;</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; group set &lt;group&gt;</code></td>
+    <td><code>permission.manage.users.membership</code></td>
+    <td><code>Set &lt;user&gt; group to &lt;group&gt;. Note: This can be used to set user's membership only to &lt;group&gt;</code></td>
+</tr>
+<tr>
+    <td><code>pex user &lt;user&gt; group remove &lt;group&gt;</code></td>
+    <td><code>permission.manage.users.membership</code></td>
+    <td><code>Remove &lt;user&gt; from &lt;group&gt;</code></td>
+</tr>
+</table>
 
-## Users listing
+<h2>Group commands</h2>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="35%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>pex group list</code></td>
+    <td><code>permission.manage.groups</code></td>
+    <td><code>List all registered groups</code></td>
+</tr>
+<tr>
+    <td><code>pex groups</code></td>
+    <td><code>permission.manage.groups</code></td>
+    <td><code>List all registered groups (group list alias)</code></td>
+</tr>
+<tr>
+    <td><code>pex group</code></td>
+    <td><code>permission.manage.groups</code></td>
+    <td><code>List all registered groups (group list alias)</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; prefix [newprefix]</code></td>
+    <td><code>permission.manage.groups</code></td>
+    <td><code>Get or set &lt;group&gt; prefix</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; suffix [newsuffix]</code></td>
+    <td><code>permission.manage.groups</code></td>
+    <td><code>Get or set &lt;group&gt; suffix</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; create [parents]</code></td>
+    <td><code>permission.manage.groups.create</code></td>
+    <td><code>Create &lt;group&gt;. Specify [parents] to set inheriting groups</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; delete</code></td>
+    <td><code>permission.manage.groups.remove</code></td>
+    <td><code>Removes &lt;group&gt;</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; parents list</code></td>
+    <td><code>permission.manage.groups.inheritance</code></td>
+    <td><code>List parents for &lt;group&gt;</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; parents set &lt;parents&gt;</code></td>
+    <td><code>permission.manage.groups.inheritance</code></td>
+    <td><code>Set parents for &lt;group&gt; (single or comma-separated list)</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt;</code></td>
+    <td><code>permission.manage.groups.permissions</code></td>
+    <td><code>List all &lt;group&gt; permissions (group &lt;group&gt; list alias)</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; list [world]</code></td>
+    <td><code>permission.manage.groups.permissions</code></td>
+    <td><code>List all &lt;group&gt; permissions. Specify [world] to list group's permissions for [world]</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; add &lt;permission&gt; [world]</code></td>
+    <td><code>permission.manage.groups.permissions</code></td>
+    <td><code>Add permission to &lt;group&gt;</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</code></td>
+    <td><code>permission.manage.groups.permissions</code></td>
+    <td><code>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Specify [world] if the option should be set only in [world]</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; remove &lt;permission&gt; [world]</code></td>
+    <td><code>permission.manage.groups.permissions</code></td>
+    <td><code>Remove permission from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</code></td>
+</tr>
+</table>
 
-Command: `/pex users`  
-Permission: `permissions.manage.users`  
-_Print registred user list (alias)_
-
-Command: `/pex users list`  
-Permission: `permissions.manage.users`  
-_Print registred user list._
-
-## Groups listing
-
-Command: `/pex groups`  
-`permissions.manage.groups`  
-_Print registered group list (alias)_
-
-Command: `/pex groups list`  
-Permission: `permissions.manage.groups`  
-_Print registered group list_
-
-## User management commands
-
-Command: `/pex user <user>`  
-Permission: `permissions.manage.users.permissions`  
-_List all user permissions._
-
-Command: `/pex user <user> list`  
-Permission: `permissions.manage.users.permissions`  
-_List all user permissions._
-
-Command: `/pex user <user> group list`  
-Permission: `permissions.manage.membership`  
-_List all user groups._
-
-Command: `/pex user <user> prefix [newprefix]`  
-Permission: `permissions.manage.users`  
-_Print current user's prefix. Specify newprefix to set prefix._
-
-Command: `/pex user <user> suffix [newsuffix]`  
-Permission: `permissions.manage.users`  
-_Print current user's suffix. Specify newsuffix to set suffix._
-
-Command: `/pex user <user> add <permission> [world]`  
-Permission: `permissions.manage.users.permissions`  
-_Add permission to user._
-
-Command: `/pex user <user> set <permission> <value> [world]`  
-Permission: `permissions.manage.users.permissions`  
-_Set option to given value._
-
-
-Command: `/pex user <user> remove <permission> [world]`  
-Permission: `permissions.manage.users.permissions`  
-_Remove permission from user._
-
-Command: `/pex user <user> group add <group>`  
-Permission: `permissions.manage.membership`  
-_Add user to specified group._
-
-Command: `/pex user <user> group set <group>`  
-Permission: `permissions.manage.membership`  
-_Set only group for user (remove from others)._
-
-Command: `/pex user <user> group remove <group>`  
-Permission: `permissions.manage.membership`  
-_Remove user from specified group._
-
-## Group management commands
-
-Command: `/pex group <group>`  
-Permission: `permissions.manage.groups`  
-_List all group permissions (alias)._
-
-Command: `/pex group <group> list`  
-Permission: `permissions.manage.groups`  
-_List all group permissions._
-
-Command: `/pex group <group> users`  
-Permission: `permissions.manage.membership`  
-_List all group user permissions._
-
-Command: `/pex group <group> prefix [newprefix]`  
-Permission: `permissions.manage.groups`  
-_Print current group's prefix. Specify newprefix to set prefix._
-
-Command: `/pex group <group> suffix [newsuffix]`  
-Permission: `permissions.manage.groups`  
-_Print current group's suffix. Specify newsuffix to set suffix._
-
-Command: `/pex group <group> create [parents]`  
-Permission: `permissions.manage.groups.create`  
-_Create group, optionally set parent groups by comma-separated list._
-
-Command: `/pex group <group> delete`  
-Permission: `permissions.manage.groups.remove`  
-_Removes group._
-
-Command: `/pex group <group> parents`  
-`permissions.manage.groups.inheritance`  
-_List all group parents (alias)._
-
-Command: `/pex group <group> parents list`  
-Permission: `permissions.manage.groups.inheritance`  
-_List all group parents._
-
-Command: `/pex group <group> parents set <parents>`  
-Permission: `permissions.manage.groups.inheritance`  
-_Set parents by comma-separated list._
-
-Command: `/pex group <group> add <permission> [world]`  
-Permission: `permissions.manage.groups.permissions`  
-_Add permission to group._
-
-Command: `/pex group <group> set <permission> <value> [world]`  
-Permission: `permissions.manage.groups.permissions`  
-_Add permission for group._
-
-Command: `/pex group <group> remove <permission> [world]`  
-Permission: `permissions.manage.groups.permissions`  
-_Remove permission from group._
-
-Command: `/pex group <group> user add <users>`  
-Permission: `permissions.manage.membership`  
-_Add users (one or comma-separated list) to specified group._
-
-Command: `/pex group <group> user remove <users>`  
-Permission: `permissions.manage.membership`  
-_Add users (one or comma-separated list) to specified group._
+<h3>Group's user management</h3>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="35%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; users</code></td>
+    <td><code>permission.manage.groups.memebership</code></td>
+    <td><code>List all users in &lt;group&gt;</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; user add &lt;user&gt;</code></td>
+    <td><code>permission.manage.groups.memebership</code></td>
+    <td><code>Add &lt;user&gt; to &lt;group&gt; (single or comma-separated list)</code></td>
+</tr>
+<tr>
+    <td><code>pex group &lt;group&gt; user remove &lt;user&gt;</code></td>
+    <td><code>permission.manage.groups.memebership</code></td>
+    <td><code>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</code></td>
+</tr>
+</table>
