@@ -1,12 +1,13 @@
+<pre>
 PEX provides a rich command system, which gives you the ability to control almost every aspect of PEX.
 Also Help plugin support is implemented. Just type /help PermissionsEx.
 
 Please note all commands you use like "user &lt;user&gt; prefix [newprefix]" [newprefix] value has to be covered
-in double quotes if you intend to use spaces.
+in double quotes if you intend to use spaces.</code>
 
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
-
+</pre>
 <h3><a name="index">Index</a></h3>
 * <a href="#utility-commands">Utility commands</a>
 * <a href="#user-commands">User commands</a>
