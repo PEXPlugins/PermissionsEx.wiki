@@ -3,7 +3,7 @@ PEX provides a rich command system, which gives you the ability to control almos
 Also Help plugin support is implemented. Just type /help PermissionsEx.
 
 Please note all commands you use like "user &lt;user&gt; prefix [newprefix]" [newprefix] value has to be covered
-in double quotes if you intend to use spaces.</code>
+in double quotes if you intend to use spaces.
 
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
@@ -24,39 +24,39 @@ in double quotes if you intend to use spaces.</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>pex</code></td>
-    <td><code>permission.manage</code></td>
-    <td><code>Display help</code></td>
+    <td>pex</td>
+    <td>permission.manage</td>
+    <td>Display help</td>
 </tr>
 <tr>
-    <td><code>pex reload</code></td>
-    <td><code>permission.manage.reload</code></td>
-    <td><code>Reload pex environment</code></td>
+    <td>pex reload</td>
+    <td>permission.manage.reload</td>
+    <td>Reload pex environment</td>
 </tr>
 <tr>
-    <td><code>pex config &lt;node&gt; [value]</code></td>
-    <td><code>permission.manage.config</code></td>
-    <td><code>Print &lt;node&gt; value from plugin configuration. Specify [value] to set new value</code></td>
+    <td>pex config &lt;node&gt; [value]</td>
+    <td>permission.manage.config</td>
+    <td>Print &lt;node&gt; value from plugin configuration. Specify [value] to set new value</td>
 </tr>
 <tr>
-    <td><code>pex backend</code></td>
-    <td><code>permission.manage.backend</code></td>
-    <td><code>Print currently used backend</code></td>
+    <td>pex backend</td>
+    <td>permission.manage.backend</td>
+    <td>Print currently used backend</td>
 </tr>
 <tr>
-    <td><code>pex backend &lt;backend&gt;</code></td>
-    <td><code>permission.manage.reload</code></td>
-    <td><code>Change permission backend on the fly (Use with caution!)</code></td>
+    <td>pex backend &lt;backend&gt;</td>
+    <td>permission.manage.reload</td>
+    <td>Change permission backend on the fly (Use with caution!)</td>
 </tr>
 <tr>
-    <td><code>pex hierarchy</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>Print complete user/group hierarchy</code></td>
+    <td>pex hierarchy</td>
+    <td>permission.manage.users</td>
+    <td>Print complete user/group hierarchy</td>
 </tr>
 <tr>
-    <td><code>pex dump &lt;backend&gt; &lt;filename&gt;</code></td>
-    <td><code>permission.manage.dump</code></td>
-    <td><code>Dump users/groups to selected <backend> format</code></td>
+    <td>pex dump &lt;backend&gt; &lt;filename&gt;</td>
+    <td>permission.manage.dump</td>
+    <td>Dump users/groups to selected <backend> format</td>
 </tr>
 </table>
   
@@ -68,19 +68,19 @@ in double quotes if you intend to use spaces.</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>pex users list</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>List all registered users</code></td>
+    <td>pex users list</td>
+    <td>permission.manage.users</td>
+    <td>List all registered users</td>
 </tr>
 <tr>
-    <td><code>pex users</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>List all registered users (users list alias)</code></td>
+    <td>pex users</td>
+    <td>permission.manage.users</td>
+    <td>List all registered users (users list alias)</td>
 </tr>
 <tr>
-    <td><code>pex user</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>List all registered users (users alias)</code></td>
+    <td>pex user</td>
+    <td>permission.manage.users</td>
+    <td>List all registered users (users alias)</td>
 </tr>
 </table>
 
@@ -92,44 +92,44 @@ in double quotes if you intend to use spaces.</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt;</code></td>
-    <td><code>permission.manage.users.permissions</code></td>
-    <td><code>List &lt;user&gt; permissions (user &lt;user&gt; list alias)</code></td>
+    <td>pex user &lt;user&gt;</td>
+    <td>permission.manage.users.permissions</td>
+    <td>List &lt;user&gt; permissions (user &lt;user&gt; list alias)</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; list [world]</code></td>
-    <td><code>permission.manage.users.permissions</code></td>
-    <td><code>List &lt;user&gt; permissions. Specify [world] to list users permission in world</code></td>
+    <td>pex user &lt;user&gt; list [world]</td>
+    <td>permission.manage.users.permissions</td>
+    <td>List &lt;user&gt; permissions. Specify [world] to list users permission in world</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; prefix [newprefix]</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>Get or set &lt;user&gt; prefix</code></td>
+    <td>pex user &lt;user&gt; prefix [newprefix]</td>
+    <td>permission.manage.users</td>
+    <td>Get or set &lt;user&gt; prefix</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; suffix [newsuffix]</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>Get or set &lt;user&gt; suffix</code></td>
+    <td>pex user &lt;user&gt; suffix [newsuffix]</td>
+    <td>permission.manage.users</td>
+    <td>Get or set &lt;user&gt; suffix</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; delete</code></td>
-    <td><code>permission.manage.users</code></td>
-    <td><code>Remove a &lt;user&gt; from pex</code></td>
+    <td>pex user &lt;user&gt; delete</td>
+    <td>permission.manage.users</td>
+    <td>Remove a &lt;user&gt; from pex</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; add &lt;permission&gt; [world]</code></td>
-    <td><code>permission.manage.users.permissions</code></td>
-    <td><code>Add permission to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</code></td>
+    <td>pex user &lt;user&gt; add &lt;permission&gt; [world]</td>
+    <td>permission.manage.users.permissions</td>
+    <td>Add permission to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</code></td>
-    <td><code>permission.manage.users.permissions</code></td>
-    <td><code>Set &lt;option&gt; to &lt;value&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] to set &lt;option&gt; only in [world]</code></td>
+    <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
+    <td>permission.manage.users.permissions</td>
+    <td>Set &lt;option&gt; to &lt;value&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] to set &lt;option&gt; only in [world]</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; remove &lt;permission&gt; [world]</code></td>
-    <td><code>permission.manage.users.permissions</code></td>
-    <td><code>Remove permission from user. Specify [world] to remove permission only from [world]</code></td>
+    <td>pex user &lt;user&gt; remove &lt;permission&gt; [world]</td>
+    <td>permission.manage.users.permissions</td>
+    <td>Remove permission from user. Specify [world] to remove permission only from [world]</td>
 </tr>
 </table>
 
@@ -141,24 +141,24 @@ in double quotes if you intend to use spaces.</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; group list</code></td>
-    <td><code>permission.manage.users.membership</code></td>
-    <td><code>List all groups the &lt;user&gt; is currently in</code></td>
+    <td>pex user &lt;user&gt; group list</td>
+    <td>permission.manage.users.membership</td>
+    <td>List all groups the &lt;user&gt; is currently in</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; group add &lt;group&gt;</code></td>
-    <td><code>permission.manage.users.membership</code></td>
-    <td><code>Add &lt;user&gt; to &lt;group&gt;</code></td>
+    <td>pex user &lt;user&gt; group add &lt;group&gt;</td>
+    <td>permission.manage.users.membership</td>
+    <td>Add &lt;user&gt; to &lt;group&gt;</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; group set &lt;group&gt;</code></td>
-    <td><code>permission.manage.users.membership</code></td>
-    <td><code>Set &lt;user&gt; group to &lt;group&gt;. Note: This can be used to set user's membership only to &lt;group&gt;</code></td>
+    <td>pex user &lt;user&gt; group set &lt;group&gt;</td>
+    <td>permission.manage.users.membership</td>
+    <td>Set &lt;user&gt; group to &lt;group&gt;. Note: This can be used to set user's membership only to &lt;group&gt;</td>
 </tr>
 <tr>
-    <td><code>pex user &lt;user&gt; group remove &lt;group&gt;</code></td>
-    <td><code>permission.manage.users.membership</code></td>
-    <td><code>Remove &lt;user&gt; from &lt;group&gt;</code></td>
+    <td>pex user &lt;user&gt; group remove &lt;group&gt;</td>
+    <td>permission.manage.users.membership</td>
+    <td>Remove &lt;user&gt; from &lt;group&gt;</td>
 </tr>
 </table>
   
@@ -171,74 +171,74 @@ in double quotes if you intend to use spaces.</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>pex group list</code></td>
-    <td><code>permission.manage.groups</code></td>
-    <td><code>List all registered groups</code></td>
+    <td>pex group list</td>
+    <td>permission.manage.groups</td>
+    <td>List all registered groups</td>
 </tr>
 <tr>
-    <td><code>pex groups</code></td>
-    <td><code>permission.manage.groups</code></td>
-    <td><code>List all registered groups (group list alias)</code></td>
+    <td>pex groups</td>
+    <td>permission.manage.groups</td>
+    <td>List all registered groups (group list alias)</td>
 </tr>
 <tr>
-    <td><code>pex group</code></td>
-    <td><code>permission.manage.groups</code></td>
-    <td><code>List all registered groups (group list alias)</code></td>
+    <td>pex group</td>
+    <td>permission.manage.groups</td>
+    <td>List all registered groups (group list alias)</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; prefix [newprefix]</code></td>
-    <td><code>permission.manage.groups</code></td>
-    <td><code>Get or set &lt;group&gt; prefix</code></td>
+    <td>pex group &lt;group&gt; prefix [newprefix]</td>
+    <td>permission.manage.groups</td>
+    <td>Get or set &lt;group&gt; prefix</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; suffix [newsuffix]</code></td>
-    <td><code>permission.manage.groups</code></td>
-    <td><code>Get or set &lt;group&gt; suffix</code></td>
+    <td>pex group &lt;group&gt; suffix [newsuffix]</td>
+    <td>permission.manage.groups</td>
+    <td>Get or set &lt;group&gt; suffix</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; create [parents]</code></td>
-    <td><code>permission.manage.groups.create</code></td>
-    <td><code>Create &lt;group&gt;. Specify [parents] to set inheriting groups</code></td>
+    <td>pex group &lt;group&gt; create [parents]</td>
+    <td>permission.manage.groups.create</td>
+    <td>Create &lt;group&gt;. Specify [parents] to set inheriting groups</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; delete</code></td>
-    <td><code>permission.manage.groups.remove</code></td>
-    <td><code>Removes &lt;group&gt;</code></td>
+    <td>pex group &lt;group&gt; delete</td>
+    <td>permission.manage.groups.remove</td>
+    <td>Removes &lt;group&gt;</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; parents list</code></td>
-    <td><code>permission.manage.groups.inheritance</code></td>
-    <td><code>List parents for &lt;group&gt;</code></td>
+    <td>pex group &lt;group&gt; parents list</td>
+    <td>permission.manage.groups.inheritance</td>
+    <td>List parents for &lt;group&gt;</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; parents set &lt;parents&gt;</code></td>
-    <td><code>permission.manage.groups.inheritance</code></td>
-    <td><code>Set parents for &lt;group&gt; (single or comma-separated list)</code></td>
+    <td>pex group &lt;group&gt; parents set &lt;parents&gt;</td>
+    <td>permission.manage.groups.inheritance</td>
+    <td>Set parents for &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt;</code></td>
-    <td><code>permission.manage.groups.permissions</code></td>
-    <td><code>List all &lt;group&gt; permissions (group &lt;group&gt; list alias)</code></td>
+    <td>pex group &lt;group&gt;</td>
+    <td>permission.manage.groups.permissions</td>
+    <td>List all &lt;group&gt; permissions (group &lt;group&gt; list alias)</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; list [world]</code></td>
-    <td><code>permission.manage.groups.permissions</code></td>
-    <td><code>List all &lt;group&gt; permissions. Specify [world] to list group's permissions for [world]</code></td>
+    <td>pex group &lt;group&gt; list [world]</td>
+    <td>permission.manage.groups.permissions</td>
+    <td>List all &lt;group&gt; permissions. Specify [world] to list group's permissions for [world]</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; add &lt;permission&gt; [world]</code></td>
-    <td><code>permission.manage.groups.permissions</code></td>
-    <td><code>Add permission to &lt;group&gt;</code></td>
+    <td>pex group &lt;group&gt; add &lt;permission&gt; [world]</td>
+    <td>permission.manage.groups.permissions</td>
+    <td>Add permission to &lt;group&gt;</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</code></td>
-    <td><code>permission.manage.groups.permissions</code></td>
-    <td><code>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Specify [world] if the option should be set only in [world]</code></td>
+    <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
+    <td>permission.manage.groups.permissions</td>
+    <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Specify [world] if the option should be set only in [world]</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; remove &lt;permission&gt; [world]</code></td>
-    <td><code>permission.manage.groups.permissions</code></td>
-    <td><code>Remove permission from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</code></td>
+    <td>pex group &lt;group&gt; remove &lt;permission&gt; [world]</td>
+    <td>permission.manage.groups.permissions</td>
+    <td>Remove permission from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</td>
 </tr>
 </table>
 
@@ -250,18 +250,18 @@ in double quotes if you intend to use spaces.</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; users</code></td>
-    <td><code>permission.manage.groups.memebership</code></td>
-    <td><code>List all users in &lt;group&gt;</code></td>
+    <td>pex group &lt;group&gt; users</td>
+    <td>permission.manage.groups.memebership</td>
+    <td>List all users in &lt;group&gt;</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; user add &lt;user&gt;</code></td>
-    <td><code>permission.manage.groups.memebership</code></td>
-    <td><code>Add &lt;user&gt; to &lt;group&gt; (single or comma-separated list)</code></td>
+    <td>pex group &lt;group&gt; user add &lt;user&gt;</td>
+    <td>permission.manage.groups.memebership</td>
+    <td>Add &lt;user&gt; to &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
-    <td><code>pex group &lt;group&gt; user remove &lt;user&gt;</code></td>
-    <td><code>permission.manage.groups.memebership</code></td>
-    <td><code>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</code></td>
+    <td>pex group &lt;group&gt; user remove &lt;user&gt;</td>
+    <td>permission.manage.groups.memebership</td>
+    <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 </table>
