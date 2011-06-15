@@ -88,7 +88,7 @@ in double quotes if you intend to use spaces.
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
-    <th width="35%">Permission</td>
+    <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@ in double quotes if you intend to use spaces.
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
-    <th width="35%">Permission</td>
+    <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -167,7 +167,7 @@ in double quotes if you intend to use spaces.
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
-    <th width="35%">Permission</td>
+    <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -246,7 +246,7 @@ in double quotes if you intend to use spaces.
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
-    <th width="35%">Permission</td>
+    <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
 <tr>
