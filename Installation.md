@@ -1,11 +1,11 @@
-1. Download latest version from http://webbukkit.org/jenkins/public/PermissionsEx/ PermissionsEx.zip    
+1. Download latest version from http://webbukkit.org/jenkins/public/PermissionsEx/PermissionsEx.zip    
 
-2. Download latest version from http://webbukkit.org/jenkins/public/PermissionsCompat/ PermissionsCompat.zip  
+2. Download latest version from http://webbukkit.org/jenkins/public/PermissionsCompat/PermissionsCompat.zip  
  !Note: both versions used should be the same
 3. Put both extracted jar-Files into your plugins directory
 
 *    PermissionsEx.jar is the PEX plugin iteself,
-*    Permissions.jar (formally known as PermissionsCompat.jar) is the compatibility layer to TheYeti Permissions
+*    Permissions.jar (formally known as PermissionsCompat.jar) is the compatibility layer to TheYeti's Permissions
 *    Make shure that there is not other Permissions plugin present or duplicates
 
 PEX will automatically deploy configuration files. You dont have to edit those generated config files unless you know
