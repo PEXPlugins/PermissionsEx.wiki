@@ -87,7 +87,7 @@ in double quotes if you intend to use spaces.
 ## User's permission management <a name="users-permission-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
-    <th width="35%">Command</td>
+    <th width="30%">Command</td>
     <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
@@ -136,7 +136,7 @@ in double quotes if you intend to use spaces.
 ## User's group management <a name="users-group-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
-    <th width="35%">Command</td>
+    <th width="30%">Command</td>
     <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
@@ -166,7 +166,7 @@ in double quotes if you intend to use spaces.
 ## Group commands <a name="group-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
-    <th width="35%">Command</td>
+    <th width="30%">Command</td>
     <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
@@ -245,7 +245,7 @@ in double quotes if you intend to use spaces.
 ## Group's user management <a name="groups-user-management"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
-    <th width="35%">Command</td>
+    <th width="30%">Command</td>
     <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
