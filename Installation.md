@@ -1,6 +1,6 @@
 1. Download latest version from http://webbukkit.org/jenkins/public/PermissionsEx/    
 
-2. Download latest version from http://webbukkit.org/jenkins/public/PermissionsCompat/
+2. Download latest version from http://webbukkit.org/jenkins/public/PermissionsCompat/  
  !Note: both versions used should be the same
 3. Put both extracted jar-Files into your plugins directory
 
