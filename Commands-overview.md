@@ -7,7 +7,6 @@ in double quotes if you intend to use spaces.
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
 
-<h2>Commands Overview</h2>
 <h3>Utility commands</h3>
 <table width="100%">
 <tr>
