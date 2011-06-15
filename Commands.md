@@ -16,7 +16,7 @@ in double quotes if you intend to use spaces.</code>
 * <a href="#group-commands">Group commands</a>
 * <a href="#groups-user-management">Group's user management</a>
 
-## <a name="utility-commands">Utility commands</a> <a href="#index">(top)</a></h3>
+## Utility commands <a name="utility-commands"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="30%">Command</td>
@@ -60,7 +60,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
   
-## <a name="user-commands">User commands</a> <a href="#index">(top)</a>
+## User commands <a name="user-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="30%">Command</td>
@@ -84,7 +84,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
 
-## <a name="users-permission-management">User's permission management</a> <a href="#index">(top)</a>
+## User's permission management <a name="users-permission-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -133,7 +133,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
 
-## <a name="users-group-management">User's group management</a> <a href="#index">(top)</a>
+## User's group management <a name="users-group-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -163,7 +163,7 @@ in double quotes if you intend to use spaces.</code>
 </table>
   
 <hr />
-## <a name="group-commands">Group commands</a> <a href="#index">(top)</a>
+## Group commands <a name="group-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -242,7 +242,7 @@ in double quotes if you intend to use spaces.</code>
 </tr>
 </table>
 
-<h3><a name="groups-user-management">Group's user management</a> <a href="#index">(top)</a></h3>
+## Group's user management <a name="groups-user-management"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
