@@ -7,7 +7,16 @@ in double quotes if you intend to use spaces.
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
 
-<h3>Utility commands</h3>
+<h3><a name="index">Index</a></h3>
+* <a href="#utility-commands">Utility commands</a>
+* <a href="#user-commands">User commands</a>
+* <a href="#users-permission-management">User's permission management</a>
+* <a href="#users-group-management">User's group management</a>
+* <a href="#group-commands">Group commands</a>
+* <a href="#groups-user-management">Group's user management</a>
+
+***
+<h3><a name="utility-commands">Utility commands</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="30%">Command</td>
@@ -50,8 +59,9 @@ in double quotes if you intend to use spaces.
     <td><code>Dump users/groups to selected <backend> format</code></td>
 </tr>
 </table>
-
-<h2>User commands</h2>
+  
+***
+<h3><a name="user-commands">User commands</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="30%">Command</td>
@@ -75,7 +85,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-<h3>User's permission management</h3>
+<h3><a name="users-permission-management">User's permission management</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -124,7 +134,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-<h3>User's group management</h3>
+<h3><a name="users-group-management">User's group management</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -152,8 +162,9 @@ in double quotes if you intend to use spaces.
     <td><code>Remove &lt;user&gt; from &lt;group&gt;</code></td>
 </tr>
 </table>
-
-<h2>Group commands</h2>
+  
+***
+<h3><a name="group-commands">Group commands</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -232,7 +243,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-<h3>Group's user management</h3>
+<h3><a name="groups-user-management">Group's user management</a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
