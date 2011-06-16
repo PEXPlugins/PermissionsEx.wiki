@@ -66,32 +66,40 @@ Now test your environment and switch to your server console
 
 ### Testing your environment
 **Console**: <code>/pex user YourPlayerName group set default</code>
-*    Check if you can chat
-*    Check if the right prefix is shown in chatwindow
-*    Try to destroy a block
-*    Run into a creeper! (Don't be afraid he will not be able to target you, plus you cannot harm a creeper)
+<ul>
+   <li>Check if you can chat</li>
+   <li>Check if the right prefix is shown in chatwindow</li>
+   <li>Try to destroy a block</li>
+   <li>Run into a creeper! (Don't be afraid he will not be able to target you, plus you cannot harm a creeper)</li>
+</ul>
 
 **Console**: <code>/pex user YourPlayerName group set Member</code>
-*    Check if you can chat
-*    Check if the right prefix is shown in chatwindow
-*    Check if you can send private messages through /tell
-*    Check if you can modify the world like breaking a block (outside your spawn area ^^)
+<ul>
+  <li>Check if you can chat</li>
+  <li>Check if the right prefix is shown in chatwindow</li>
+  <li>Check if you can send private messages through /tell</li>
+  <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
+</ul>
 
 **Console**: <code>/pex user YourPlayerName group set VIP</code>
-*    Check if you can chat
-*    Check if the right prefix is shown in chatwindow
-*    Check if you can send private messages through /tell
-*    Check if you can modify the world like breaking a block (outside your spawn area ^^)
-*    Run into a creeper! (Don't be afraid he will not be able to target you, but you are able to damage em How unfair! :3)
-*    Maybe you want let pay those creepers for destroing your house countless times ;)
+<ul>
+  <li>Check if you can chat</li>
+  <li>Check if the right prefix is shown in chatwindow</li>
+  <li>Check if you can send private messages through /tell</li>
+  <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
+  <li>Run into a creeper! (Don't be afraid he will not be able to target you, but you are able to damage em How unfair! :3)</li>
+  <li>Maybe you want let pay those creepers for destroing your house countless times ;)</li>
+</ul>
 
 **Console**: <code>/pex user YourPlayerName group set Admins</code>
-*    Check if you can chat
-*    Check if the right prefix is shown in chatwindow
-*    Check if you can send private messages through /tell
-*    Check if you can modify the world like breaking a block (outside your spawn area ^^)
-*    Check if you are now able to do everything.
-*    Check if you will be targeted by any mobs
+<ul>
+  <li>Check if you can chat</li>
+  <li>Check if the right prefix is shown in chatwindow</li>
+  <li>Check if you can send private messages through /tell</li>
+  <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
+  <li>Check if you are now able to do everything</li>
+  <li>Check if you will be targeted by any mobs (shouldn't work ^^)</li>
+</ul>
 
 This concludes this tutorial. You may want to continue now with the [[Adavanced PermissionsEx-Setup example]] where you will learn how to subgroup your groups.  
 
