@@ -26,4 +26,6 @@ REPLACE
 "INSERT INTO permissions ( name, type, permission, world )" with "INSERT INTO permissions ( name, type, permission, world, \`value\` )"  
 
 REPLACE for permissions tables  
-", '');" with ", '', '');"
+", '');" with ", '', '');"  
+
+<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Commands]]</td></tr></table>
