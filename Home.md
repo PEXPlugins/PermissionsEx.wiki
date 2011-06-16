@@ -34,4 +34,7 @@
 <code>In this tut you will learn how to setup a basic PermissionsEx permission infrastructure. This includes the use of the Rank Promotion- and Demotion-System. We will only use ingame commands for that. No need to edit the permissions.yml by hand.</code>
 
 [[Adavanced PermissionsEx-Setup example]]  
-<code>In this tut you will learn how to setup an advanced PermissionsEx permission infrastructure. And again we will only use the advanced ingame-command system for that.</code>
+<code>In this tut you will learn how to setup an advanced PermissionsEx permission infrastructure. And again we will only use the advanced ingame-command system for that.</code>  
+
+[[Native API example]]  
+<code>Make use of the native PermissionsEx API</code>
