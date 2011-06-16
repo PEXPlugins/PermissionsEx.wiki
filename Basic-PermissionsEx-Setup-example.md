@@ -116,4 +116,4 @@ This concludes this tutorial. You may want to continue now with the [[Adavanced 
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
 
-<table width="100%"><tr><td>Previous: [[ModifyWorld-Feature]], Next: [[Adavanced PermissionsEx-Setup example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[ModifyWorld-Feature]], Next: [[Advanced PermissionsEx-Setup example]]</td></tr></table>
