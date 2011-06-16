@@ -15,4 +15,4 @@ if(Bukkit.getServer().getPluginManager().isPluginEnabled("PermissionsEx")){
 }
 </pre>  
   
-<table width="100%"><tr><td>Previous: [[Adavanced PermissionsEx-Setup example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Advanced PermissionsEx-Setup example]]</td></tr></table>
