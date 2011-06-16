@@ -22,7 +22,7 @@ This requires that you have read the [[Commands]] and [[Configuration]] section.
 
 _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
 
-<a name="Index">INDEX</a>
+## INDEX<a name="Index"></a>
 <ul>
   <li><a href="#BlockProtection">BlockProtection</a></li>
   <li><a href="#PlayerProtection">PlayerProtection</a></li>
@@ -30,8 +30,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
   <li><a href="#VehicleProtection">VehicleProtection</a></li>
 </ul>
 
-<h3><hr /></h3>
-<h3><a name="BlockProtection">BlockProtection</a> <a href="#Index">(top)</a></h3>
+## BlockProtection <a name="BlockProtection"></a> <a href="#Index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
@@ -55,7 +54,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 </table>
 
-<h3><a name="PlayerProtection">PlayerProtection</a> <a href="#Index">(top)</a></h3>
+## PlayerProtection <a name="PlayerProtection"></a> <a href="#Index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
@@ -119,7 +118,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 </table>
 
-<h3><a name="EntityProtection">EntityProtection</a> <a href="#index">(top)</a></h3>
+## EntityProtection <a name="EntityProtection"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
@@ -143,7 +142,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 </table>
 
-<h3><a name="VehicleProtection">VehicleProtection</a> <a href="#Index">(top)</a></h3>
+## VehicleProtection <a name="VehicleProtection"></a> <a href="#Index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
