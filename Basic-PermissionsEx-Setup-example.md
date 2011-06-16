@@ -1,3 +1,100 @@
-Placeholder
+<pre>
+If you have not already done so it is highly recommended that you have read all previous sections carefully.  
+In this Tutorial i'll not explain everything because you already should have the knowledge to do it by yourself.
+</pre>
+
+### Preparations
+*   Install ([[Installation]]) and configure ([[Configuration]]) PermissionsEx
+*   Activate [[ModifyWorld-Feature]] as described in [[Configuration]] section (<code>permissions.modifyworld.enable: true</code>)
+*   Start your server instance
+*   Via console create a group called "Admins". Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
+*   Start your Minecraft client and connect to your server
+*   Open up the [[Commands]] section in a seperate window
+*   Read the "Basic PermissionsEx Setup example"
+
+### Goals
+*   Setup a basic and simple permissions infrastructure
+*   Create additional groups: Member, VIP, Moderator
+*   "Default" is able to chat but cannot modify anything and doesnt have a prefix
+*   "Member" is Trusted group. Those players can modify the world and have a colored prefix "&0($8M&7ember&0)&7 "
+*   "VIP" inherits "Member". Those players will have a prefix "&0($eVIP&0)&7 ". You can add special attributes to this Group if you like  
+*   "Moderator" is a spererate group. This group has its own permissions and does not inherit any group. This prevents you from doing stuff like "Members" shouldn't be able to use teleport but "Moderators" should.
+(e.g. <code>-modifyworld.entity.mobtarget.creeper</code>)
+*   "Admins" are Superusers. They get a fancy prefix like "&0($4Admins&0)&7 ".
+*   Remove <code>modifyworld.*</code> permission from "default" group
+*   Add <code>modifyworld.chat</code> permission to "default" group
+*   Testing your environment
+
+### Setup a basic and simple permissions infrastructure
+Now that you have connected to your server and have set yourself into Admins group with "*" permission create groups Member, VIP and Moderator.
+
+### Create additional groups: Member, VIP, Moderator
+<code>/pex group Member create</code>  
+<code>/pex group VIP create Member</code>  
+<code>/pex group Moderator create</code>  
+
+Now we are setting ranks ([[Ranks (Promotion and Demotion)]]) to those groups to set the Rank order to  
+Member -> VIP -> Moderator -> Admins  
+
+### Set rankorder
+<code>/pex group default set rank 1000</code>  
+<code>/pex group Member set rank 900</code>  
+<code>/pex group VIP set rank 800</code>  
+<code>/pex group Moderator set rank 100</code>  
+<code>/pex group Admins set rank 0</code>  
+
+Rank 100 is now the highest promotion status. Be aware that you can't promote a user to your own group (in this exacmple Admins rank 0). This will prevent you from accidently promoting a user to Admins. If you wish to set his/her group to Admins then set it directly through command <code>/pex user PlayerName group set Admins</code>.  
+
+### Add fancy prefixes!
+<code>/pex group Member prefix "&0($8M&7ember&0)&7 "</code>  
+<code>/pex group VIP prefix "&0($eVIP&0)&7 "</code>  
+<code>/pex group Moderator prefix "&0($1Moderator&0)&7 "</code>  
+<code>/pex group Admins prefix "&0($4Admins&0)&7 "</code>  
+  
+### ADd permissions to each group
+If you not already have done so remove defaults modifyworld.* permission  
+<code>/pex group default remove modifyworld.*</code>  
+<code>/pex group default add modifyworld.chat</code>  
+<code>/pex group Member add modifyworld.*</code>  
+<code>/pex group VIP add modifyworld.*</code>  
+<code>/pex group VIP add "-modifyworld.entity.mobtarget.creeper"</code>  
+<code>/pex group Moderator add "modifyworld.*"</code>  
+<code>/pex group Moderator add "-modifyworld.entity.mobtarget.*"</code>  
+<code>/pex group Admins add "-modifyworld.entity.mobtarget.*"</code>  
+
+Now test your environment and switch to your server console
+
+### Testing your environment
+**Console**: <code>/pex user YourPlayerName group set default</code>
+*    Check if you can chat
+*    Check if the right prefix is shown in chatwindow
+*    Try to destroy a block
+*    Run into a creeper! (Don't be afraid he will not be able to target you, plus you cannot harm a creeper)
+
+**Console**: <code>/pex user YourPlayerName group set Member</code>
+*    Check if you can chat
+*    Check if the right prefix is shown in chatwindow
+*    Check if you can send private messages through /tell
+*    Check if you can modify the world like breaking a block (outside your spawn area ^^)
+
+**Console**: <code>/pex user YourPlayerName group set VIP</code>
+*    Check if you can chat
+*    Check if the right prefix is shown in chatwindow
+*    Check if you can send private messages through /tell
+*    Check if you can modify the world like breaking a block (outside your spawn area ^^)
+*    Run into a creeper! (Don't be afraid he will not be able to target you, but you are able to damage em How unfair! :3)
+*    Maybe you want let pay those creepers for destroing your house countless times ;)
+
+**Console**: <code>/pex user YourPlayerName group set Admins</code>
+*    Check if you can chat
+*    Check if the right prefix is shown in chatwindow
+*    Check if you can send private messages through /tell
+*    Check if you can modify the world like breaking a block (outside your spawn area ^^)
+*    Check if you are now able to do everything.
+*    Check if you will be targeted by any mobs
+
+This concludes this tutorial. You may want to continue now with the [[Adavanced PermissionsEx-Setup example]] where you will learn how to subgroup your groups.  
+
+If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
 
 <table width="100%"><tr><td>Previous: [[ModifyWorld-Feature]], Next: [[Adavanced PermissionsEx-Setup example]]</td></tr></table>
