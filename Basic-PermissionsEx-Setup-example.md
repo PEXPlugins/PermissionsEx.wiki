@@ -51,7 +51,7 @@ Rank 100 is now the highest promotion status. Be aware that you can't promote a 
 <code>/pex group Moderator prefix "&0($1Moderator&0)&7 "</code>  
 <code>/pex group Admins prefix "&0($4Admins&0)&7 "</code>  
   
-### ADd permissions to each group
+### Add permissions to each group
 If you not already have done so remove defaults modifyworld.* permission  
 <code>/pex group default remove modifyworld.*</code>  
 <code>/pex group default add modifyworld.chat</code>  
