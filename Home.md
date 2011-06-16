@@ -12,6 +12,9 @@
 
 ### Wiki-Pages-Overview
 
+[[Features]]  
+<code>The features list</code>
+
 [[Installation]]  
 <code>Contains all information about "how to install PEX and the PermissionsCompat Layer correctly".</code>
 
@@ -33,7 +36,7 @@
 [[Basic PermissionsEx-Setup example]]  
 <code>In this tut you will learn how to setup a basic PermissionsEx permission infrastructure. This includes the use of the Rank Promotion- and Demotion-System. We will only use ingame commands for that. No need to edit the permissions.yml by hand.</code>
 
-[[Adavanced PermissionsEx-Setup example]]  
+[[Advanced PermissionsEx-Setup example]]  
 <code>In this tut you will learn how to setup an advanced PermissionsEx permission infrastructure. And again we will only use the advanced ingame-command system for that.</code>  
 
 [[Native API example]]  
