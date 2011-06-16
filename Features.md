@@ -10,7 +10,7 @@
 <li>Multigroup inheritance. User, as well as Group, can be member of several groups. And inherit their permissions, options and prefix/suffix. (see [[Advanced PermissionsEx-Setup example]] and [[Basic PermissionsEx-Setup example]])</li>
 <li>Permissions based upon regular expressions. This mean you can use regular expressions. Example: modifyworld.blocks.(destroy|place).(3|12) - this permission allow place or destroy only sand (12) or dirt (3) blocks. There is still limitation on dot usage in your regexps - dots are escaped by default.</li>
 <li>Multi-World permissions. Just don't specify world and permission would work in any world (global permission).</li>
-<li>Easy migration from Permissions 2.x! Converter for both YAML and SQL are embedded into PermissionsCompat. Just use simple instructions as described in [[Migration from Permissions 2.x]].</li>
+<li>Easy migration from Permissions 2.x! Converter for both YAML and SQL are embedded into PermissionsCompat. Just use simple instructions as described in [[Migrate from Permissions 2.x]].</li>
 <li>Perfomance friendly. Low-level caching helps alot when you have 100+ online users :)</li>
 <li>Promotional/Demotional system. You can assign ranks to groups and promote/demote users to higher/lower ranked group.</li>
 <li>More to come ... stay tuned</li>
