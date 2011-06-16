@@ -21,4 +21,4 @@ Example permissions.yml output:
 
 See [[Basic PermissionsEx-Setup example]] or [[Adavanced PermissionsEx-Setup example]] for more details.
 
-<table width="100%"><tr><td>Next: [[ModifyWorld-Feature]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Commands]], Next: [[ModifyWorld-Feature]]</td></tr></table>
