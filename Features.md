@@ -15,3 +15,6 @@
 <li>Promotional/Demotional system. You can assign ranks to groups and promote/demote users to higher/lower ranked group.</li>
 <li>More to come ... stay tuned</li>
 </ul>
+
+
+<table width="100%"><tr><td>Previous: [[Home]], Next: [[Installation]]</td></tr></table>
