@@ -19,6 +19,6 @@ Example permissions.yml output:
             options:
                 rank: '0'
 
-See [[Basic PermissionsEx-Setup example]] or [[Adavanced PermissionsEx-Setup example]] for more details.
+See [[Basic PermissionsEx-Setup example]] or [[Advanced PermissionsEx-Setup example]] for more details.
 
 <table width="100%"><tr><td>Previous: [[Commands]], Next: [[ModifyWorld-Feature]]</td></tr></table>
