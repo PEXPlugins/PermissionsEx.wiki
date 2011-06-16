@@ -64,7 +64,7 @@ If you not already have done so remove defaults modifyworld.* permission
 
 Now test your environment and switch to your server console
 
-### Testing your environment
+### Testing your environment (Checklist)
 **Console**: <code>/pex user YourPlayerName group set default</code>
 <ul>
    <li>Check if you can chat</li>
@@ -99,6 +99,16 @@ Now test your environment and switch to your server console
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
   <li>Check if you are now able to do everything</li>
   <li>Check if you will be targeted by any mobs (shouldn't work ^^)</li>
+</ul>
+
+Note: for this setp you have to create a virtual user or tell a friend to join your server.
+**Console**: <code>/pex user AnotherPlayer group set default</code>
+<ul>
+  <li>check if the promotion/demotion queue is working</li>
+  <li>execute in-game <code>/pex promote AnotherPlayer</code> as long as pex tells you "cannot promote AnotherPlayer" (you shouldn't be able to promote em to your group Admins), check rankorder</li>
+  <li>execute in-game <code>/pex demote AnotherPlayer</code> until he is in default group, check rankorder</li>
+  <li>if the player was virtual remove em afterwards with <code>/pex user AnotherPlayer delete</li>
+  <li>if the player was another player check if every group is acting like it should (see checklist)</li>
 </ul>
 
 This concludes this tutorial. You may want to continue now with the [[Adavanced PermissionsEx-Setup example]] where you will learn how to subgroup your groups.  
