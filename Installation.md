@@ -29,3 +29,6 @@ You may want to use a specific version as recommended in bukkit forums because i
 version as posted in:
 bukkit thread http://forums.bukkit.org/threads/admn-dev-permissionsex-pex-v1-11-tomorrow-is-today-733-860.18140/
 is currently under development and not yet released or QA'd
+
+
+<table width="100%"><tr><td>Next: [[Configuration]]</td></tr></table>
