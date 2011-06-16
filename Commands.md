@@ -264,3 +264,5 @@ in double quotes if you intend to use spaces.
     <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 </table>
+
+<table width="100%"><tr><td>Previous: [[Configuration]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
