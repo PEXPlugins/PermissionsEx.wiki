@@ -8,7 +8,7 @@ in double quotes if you intend to use spaces.
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
 </pre>
-## <a name="index">Index</a>
+## Contents <a name="index"></a>
 * <a href="#utility-commands">Utility commands</a>
 * <a href="#user-commands">User commands</a>
 * <a href="#users-permission-management">User's permission management</a>
