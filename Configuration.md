@@ -1,10 +1,20 @@
 # Initial Configuration  
-After server restart configuration files would be automatically deployed by plugin. Check _plugins/PermissionsEx/_ directory.   
+<pre>
+If you have successfully installed PEX you may want to know how to configure PEX.
+Well, step by step first of all some background info.
+<ul>
+<li>You dont have to edit anything if you dont want to use the [[ModifyWorld-Feature]] and sql backend</li>
+<li>If the previous argument matches your needs then skip right to the next section [[Commands]]</li>
+<li>After server restart configuration files would be automatically deployed by plugin.
+Check <em>plugins/PermissionsEx/</em> directory.</li>
+</ul>
+</pre>
+
 ### Configuration file
-All configuration options of PEX stored in **_config.yml_** file, here is example:
+All configuration options of PEX stored in **_config.yml_** file, example structure:
 
     permissions:
-        basedir: plugins\PermissionsEx
+        basedir: plugins/PermissionsEx
         backend: file
         backends:
             file:
@@ -16,12 +26,57 @@ All configuration options of PEX stored in **_config.yml_** file, here is exampl
             modifyworld: true
             changes: true
 
+### Configuration file description table
+<table width="100%">
+<tr>
+    <th width="40%">NodeName</td>
+    <th width="30%">default</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>permissions.basedir</code></td>
+    <td><code>plugins/PermissionsEx</code></td>
+    <td><code>Plugin's base directory</code></td>
+</tr>
+<tr>
+    <td><code>permissions.backend</code></td>
+    <td><code>file</code></td>
+    <td><code>current selected backend. Values ( file | sql )</code></td>
+</tr>
+<tr>
+    <td><code>permissions.backends</code></td>
+    <td><code>file.file = permissions.yml</code></td>
+    <td><code>The backends node helds all information used in permissions.backend (see sql or file backend section)</code></td>
+</tr>
+<tr>
+    <td><code>permissions.modifyworld.enable</code></td>
+    <td><code>false</code></td>
+    <td><code>Enable/disable the [[ModifyWorld Feature]] false means disabled, true means enabled</code></td>
+</tr>
+<tr>
+    <td><code>permissions.modifyworld.itemRestrictions</code></td>
+    <td><code>false</code></td>
+    <td><code>If permissions.modifyworld.enable is set to true you can enable itemRestrictions to restrict item usage for a user/group</code></td>
+</tr>
+<tr>
+    <td><code>permissions.informplayers.modifyworld</code></td>
+    <td><code>false</code></td>
+    <td><code>Inform the player about modifyworld restriction.</code></td>
+</tr>
+<tr>
+    <td><code>permissions.informplayers.changes</code></td>
+    <td><code>false</code></td>
+    <td><code>If a permission of a user/group has changed inform the affected players</code></td>
+</tr>
+</table>
+
 ## Backends
 
-Currently PEX provides two backends: file and sql.  
-File backend is used by default.  
+PEX provides two backends: file or sql.  
+File-backend is used by default.
 
-You can switch the backend using "_permissions.backend_" configuration node:  
+You can switch the backend by hand using "_permissions.backend_" configuration node:  
+_Recommended_: use /pex backend file|sql (see [[Commands]] for further details)
 
     backend: file
     or  
@@ -60,12 +115,14 @@ Here is an example:
             options:
                 test.test: '9000'
 
-I think there is no need for detailed explanation - everything is obvious.
+This file layout should be self-explanatory. Furthermore you dont have to worry about it as you dont need to edit it by hand normally. (Only if you want to change the Default's group name.)
+
+Hint: there can only be one default group set to true! All playerName's or GroupName's are case-sensitive.
 
 ### SQL backend configuration
 
 #### MySQL
-Here is an SQL Backend configuration example using MySQL:
+SQL Backend configuration example using MySQL:
 
     permissions:
         basedir: plugins\PermissionsEx
@@ -77,14 +134,17 @@ Here is an SQL Backend configuration example using MySQL:
                 user: username
                 password: password
 
-Everything you need is to change host, database name, database user and password. In most cases host is "localhost".  
-PEX will automatically deploy database tables and initial groups and permissions.  
-Do not delete initial data if you not 100% sure what you are doing.  
+You need is to change host, database name, database user and password. In most cases host is "localhost".  
+
+PEX will automatically deploy database tables and initial groups and permissions on startup.
+
+**Do not delete initial data if you are not 100% sure what you are doing.**
 
 #### SQLite
-SQLite configuration are practically same as MySQL one, but there a little difference.
-You need set "permissions.backends.sql.driver" to "sqlite",  
-and change "permissions.backends.sql.uri" to something like "sqlite:databasename".  
+SQLite configuration is practically the same as mentioned in the SQL section, but there a small difference.
+
+You need to set "permissions.backends.sql.driver" to "sqlite"  
+and "permissions.backends.sql.uri" to something like "sqlite:databasename".  
 
     permissions:
         basedir: plugins\PermissionsEx
@@ -96,4 +156,4 @@ and change "permissions.backends.sql.uri" to something like "sqlite:databasename
                 user: username
                 password: password
 
-After server restart/reload in your minecraft server directory (or where CraftBukkit jar located) file named "_\<databasename\>.db_" would be created. Do not remove him accidentally. 
+After server restart/reload in your minecraft server directory (or where your CraftBukkit jar is located) a file named "_\<databasename\>.db_" will be created. **Do not remove this file accidentally.**
