@@ -101,7 +101,8 @@ Now test your environment and switch to your server console
   <li>Check if you will be targeted by any mobs (shouldn't work ^^)</li>
 </ul>
 
-Note: for this setp you have to create a virtual user or tell a friend to join your server.
+Note: for this setp you have to create a virtual user or tell a friend to join your server.  
+
 **Console**: <code>/pex user AnotherPlayer group set default</code>
 <ul>
   <li>check if the promotion/demotion queue is working</li>
