@@ -1,10 +1,10 @@
 ### Features as of v1.11
 <ul>
 <li>Several backend support. Currently bundled backends: File (YAML) and SQL (MySQL, SQLite). Also it's possible to add your own.</li>
-<li>YAML backend, with new, fully rethinked, config scheme. Now all user, groups and their permissions are stored in one file - permission.yml. BTW file name is adjustable too.</li>
+<li>YAML backend, with new, fully rethinked, config scheme. Now all user, groups and their permissions are stored in one file - permission.yml. BTW file name is adjustable too. (see [[Configuration]])</li>
 <li>SQL backend, most delicious. Currently MySQL and SQLite is supported, but other DB-Servers (like Postgre) is possible too. PEX deploys the DB scheme (tables and initial data) automatically. This means, that you only need to provide data on how to connect to the db, everything else will PEX handle by itself.</li>
-<li>Flexible architecture and API - you can change a lot programmatically.</li>
-<li>Compatibility layer with TheYeti's Permissions (2.7.4) (as a separate part of the plugin). In most cases plugins, that use Permissions, will also work with PEX-Compat-Layer.</li>
+<li>Flexible architecture and API - you can change a lot programmatically. (see [[Native API example]])</li>
+<li>Compatibility layer with TheYeti's Permissions (2.7.4) (as a separate part of the plugin). In most cases plugins, that use Permissions, will also work with PEX-Compat-Layer. (see [[Migrate from Permissions 2.x]])</li>
 <li>Rich chat/console command interface. You can do almost everything ingame. (See [[Commands]] section)</li>
 <li>Embedded restrictions mechanism (we call it "modifyworld"), which provides the possibility to control players abilities, such as destroying/placing blocks, riding carts/boats or even getting spotted by mobs and much more. Disabled by default. (see [[ModifyWorld-Feature]])</li>
 <li>Multigroup inheritance. User, as well as Group, can be member of several groups. And inherit their permissions, options and prefix/suffix. (see [[Advanced PermissionsEx-Setup example]] and [[Basic PermissionsEx-Setup example]])</li>
