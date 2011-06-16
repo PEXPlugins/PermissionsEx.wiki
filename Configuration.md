@@ -125,7 +125,7 @@ Hint: there can only be one default group set to true! All playerName's or Group
 SQL Backend configuration example using MySQL:
 
     permissions:
-        basedir: plugins\PermissionsEx
+        basedir: plugins/PermissionsEx
         backend: sql
         backends:
             sql:
@@ -147,7 +147,7 @@ You need to set "permissions.backends.sql.driver" to "sqlite"
 and "permissions.backends.sql.uri" to something like "sqlite:databasename".  
 
     permissions:
-        basedir: plugins\PermissionsEx
+        basedir: plugins/PermissionsEx
         backend: sql
         backends:
             sql:
