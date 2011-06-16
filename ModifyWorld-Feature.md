@@ -22,7 +22,7 @@ This requires that you have read the [[Commands]] and [[Configuration]] section.
 
 _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
 
-## INDEX<a name="Index"></a>
+## Contents<a name="Index"></a>
 <ul>
   <li><a href="#BlockProtection">BlockProtection</a></li>
   <li><a href="#PlayerProtection">PlayerProtection</a></li>
