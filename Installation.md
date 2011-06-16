@@ -31,4 +31,4 @@ bukkit thread http://forums.bukkit.org/threads/admn-dev-permissionsex-pex-v1-11-
 is currently under development and not yet released or QA'd
 
 
-<table width="100%"><tr><td>Next: [[Configuration]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Home]], Next: [[Configuration]]</td></tr></table>
