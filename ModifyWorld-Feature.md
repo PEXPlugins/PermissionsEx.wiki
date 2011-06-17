@@ -73,15 +73,15 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
-    <td>Player can break &lt;blockid&gt;</td>
+    <td>Player can break _&lt;blockid&gt;_</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td>Player can place &lt;blockid&gt;</td>
+    <td>Player can place _&lt;blockid&gt;_</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
-    <td>Player can interact with &lt;blockid&gt;</td>
+    <td>Player can interact with _&lt;blockid&gt;_</td>
 </tr>
 </table>
 
@@ -95,15 +95,15 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
-    <td>Player can drop &lt;itemid&gt;</td>
+    <td>Player can drop _&lt;itemid&gt;_</td>
 </tr>
 <tr>
     <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
-    <td>Player can pickup &lt;itemid&gt;</td>
+    <td>Player can pickup _&lt;itemid&gt;_</td>
 </tr>
 <tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
-    <td>Player can held &lt;itemid&gt; in hand</td>
+    <td>Player can held _&lt;itemid&gt;_ in hand</td>
 </tr>
 </table>
 
@@ -116,19 +116,19 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.entity.damage.deal.&lt;entityName&gt;</code></td>
-    <td>Player can deal damage to &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
+    <td>Player can deal damage to _&lt;entityName&gt;_ (e.g. skeleton, spider, creeper, cow, pig, etc)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.damage.take.&lt;entityName&gt;</code></td>
-    <td>Player can take damage from &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
+    <td>Player can take damage from _&lt;entityName&gt;_ (e.g. skeleton, spider, creeper)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.mobtarget.&lt;entityName&gt;</code></td>
-    <td>Player can be targeted by &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
+    <td>Player can be targeted by _&lt;entityName&gt;_ (e.g. skeleton, spider, creeper)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.interact.&lt;entityName&gt;</code></td>
-    <td>Player can interact with EntityName (e.g. skeleton, spider, creeper)</td>
+    <td>Player can interact with _&lt;entityName&gt;_(e.g. skeleton, spider, creeper)</td>
 </tr>
 </table>
 
