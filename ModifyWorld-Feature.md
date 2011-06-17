@@ -24,47 +24,32 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 
 ## Contents<a name="Index"></a>
 <ul>
-  <li><a href="#BlockProtection">BlockProtection</a></li>
-  <li><a href="#PlayerProtection">PlayerProtection</a></li>
-  <li><a href="#EntityProtection">EntityProtection</a></li>
-  <li><a href="#VehicleProtection">VehicleProtection</a></li>
+  <li><a href="#Generic">Generic</a></li>
+  <li><a href="#Blocks">Blocks</a></li>
+  <li><a href="#Items">Items</a></li>
+  <li><a href="#Entities">Entities</a></li>
+  <li><a href="#Vehicles">Vehicles</a></li>
 </ul>
 
-## BlockProtection <a name="BlockProtection"></a> <a href="#Index">(top)</a></h3>
+## Generic <a name="Generic"></a> <a href="#Index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
-    <th width="28%">EventListener</td>
-    <th>Description</td>
-</tr>
-<tr>
-    <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
-    <td><code>onBlockBreak()</code></td>
-    <td><code>Player can break &lt;blockid&gt;</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td><code>onBlockPlace()</code></td>
-    <td><code>Player can place &lt;blockid&gt;</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td><code>onBlockPlace()</code></td>
-    <td><code>Player can place &lt;blockid&gt;</code></td>
-</tr>
-</table>
-
-## PlayerProtection <a name="PlayerProtection"></a> <a href="#Index">(top)</a>
-<table width="100%">
-<tr>
-    <th width="35%">NodeName</td>
-    <th width="28%">EventListener</td>
     <th>Description</td>
 </tr>
 <tr>
     <td><code>modifyworld.login</code></td>
-    <td><code>onPlayerPreLogin()</code></td>
     <td><code>can be used to disallow a user/group to join your server</code></td>
+</tr>
+<tr>
+    <td><code>modifyworld.chat</code></td>
+    <td><code>onPlayerChat()</code></td>
+    <td><code>Player can chat</code></td>
+</tr>
+<tr>
+    <td><code>modifyworld.chat.private</code></td>
+    <td><code>onPlayerCommandPreprocess()</code></td>
+    <td><code>Player can send private messages (using /tell)</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.usebeds</code></td>
@@ -81,88 +66,94 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
     <td><code>onPlayerBucketFill()</code></td>
     <td><code>Player can fill buckets</code></td>
 </tr>
-<tr>
-    <td><code>modifyworld.chat.private</code></td>
-    <td><code>onPlayerCommandPreprocess()</code></td>
-    <td><code>Player can send private messages</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.chat</code></td>
-    <td><code>onPlayerChat()</code></td>
-    <td><code>Player can chat</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
-    <td><code>onPlayerDropItem()</code></td>
-    <td><code>Player can drop &lt;itemid&gt;</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
-    <td><code>onPlayerPickupItem()</code></td>
-    <td><code>Player can pickup &lt;itemid&gt;</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.entity.interact.&lt;entityName&gt;</code></td>
-    <td><code>onPlayerInteractEntity()</code></td>
-    <td><code>Player can interact with EntityName (e.g. skeleton, spider, creeper)</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
-    <td><code>onPlayerInteract()</code></td>
-    <td><code>Player can interact with &lt;blockid&gt;</code></td>
-</tr>
-<tr>
-    <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
-    <td><code>onItemHeldChange()</code></td>
-    <td><code>Player can held &lt;itemid&gt; in hand</code></td>
-</tr>
 </table>
 
-## EntityProtection <a name="EntityProtection"></a> <a href="#index">(top)</a>
+## Blocks <a name="Blocks"></a> <a href="#Index">(top)</a>
+**See &lt;blockid&gt; values:** http://www.minecraftwiki.net/wiki/Data_values#Block_IDs_.28Minecraft_Beta.29
+
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
-    <th width="28%">EventListener</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
+    <td>Player can break &lt;blockid&gt;</td>
+</tr>
+<tr>
+    <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
+    <td><code>Player can place &lt;blockid&gt;</td>
+</tr>
+<tr>
+    <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
+    <td>Player can interact with &lt;blockid&gt;</td>
+</tr>
+</table>
+
+## Items <a name="Items"></a> <a href="#Index">(top)</a>
+**See &lt;itemid&gt; values:** http://www.minecraftwiki.net/wiki/Data_values#Item_IDs
+
+<table width="100%">
+<tr>
+    <th width="35%">NodeName</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
+    <td>Player can drop &lt;itemid&gt;</td>
+</tr>
+<tr>
+    <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
+    <td>Player can pickup &lt;itemid&gt;</td>
+</tr>
+<tr>
+    <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
+    <td>Player can held &lt;itemid&gt; in hand</td>
+</tr>
+</table>
+
+## Entities <a name="Entities"></a> <a href="#index">(top)</a>
+@todo: make entity table
+<table width="100%">
+<tr>
+    <th width="35%">NodeName</td>
     <th>Description</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.damage.deal.&lt;entityName&gt;</code></td>
-    <td><code>onEntityDamage()</code></td>
-    <td><code>Player can deal damage to &lt;entityName&gt; (e.g. skeleton, spider, creeper)</code></td>
+    <td>Player can deal damage to &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.damage.take.&lt;entityName&gt;</code></td>
-    <td><code>onEntityDamage()</code></td>
-    <td><code>Player can take damage from &lt;entityName&gt; (e.g. skeleton, spider, creeper)</code></td>
+    <td>Player can take damage from &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.mobtarget.&lt;entityName&gt;</code></td>
-    <td><code>onEntityTarget()</code></td>
-    <td><code>Player can be targeted by &lt;entityName&gt; (e.g. skeleton, spider, creeper)</code></td>
+    <td>Player can be targeted by &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
+</tr>
+<tr>
+    <td><code>modifyworld.entity.interact.&lt;entityName&gt;</code></td>
+    <td>Player can interact with EntityName (e.g. skeleton, spider, creeper)</td>
 </tr>
 </table>
 
-## VehicleProtection <a name="VehicleProtection"></a> <a href="#Index">(top)</a></h3>
+## Vehicles <a name="Vehicles"></a> <a href="#Index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">NodeName</td>
-    <th width="28%">EventListener</td>
     <th>Description</td>
 </tr>
 <tr>
     <td><code>modifyworld.vehicle.destroy</code></td>
-    <td><code>onVehicleDamage()</code></td>
-    <td><code>Player can damage vehicles</code></td>
+    <td>Player can damage vehicles</td>
 </tr>
 <tr>
     <td><code>modifyworld.vehicle.enter</code></td>
-    <td><code>onVehicleEnter()</code></td>
-    <td><code>Player can enter vehicles</code></td>
+    <td>Player can enter vehicles</td>
 </tr>
 <tr>
     <td><code>modifyworld.vehicle.collide</code></td>
-    <td><code>onVehicleEntityCollision()</code></td>
-    <td><code>Player can collide with a vehicle</code></td>
+    <td>Player can collide with a vehicle</td>
 </tr>
 </table>
 
