@@ -73,15 +73,15 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
-    <td>Player can break _&lt;blockid&gt;_</td>
+    <td>Player can break &lt;blockid&gt;</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td>Player can place _&lt;blockid&gt;_</td>
+    <td>Player can place &lt;blockid&gt;</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
-    <td>Player can interact with _&lt;blockid&gt;_</td>
+    <td>Player can interact with &lt;blockid&gt;</td>
 </tr>
 </table>
 
@@ -116,19 +116,19 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.entity.damage.deal.&lt;entityName&gt;</code></td>
-    <td>Player can deal damage to &lt;entityName&gt; (e.g. skeleton, spider, creeper, cow, pig, etc)</td>
+    <td>Player can deal damage to <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper, cow, pig, etc)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.damage.take.&lt;entityName&gt;</code></td>
-    <td>Player can take damage from &lt;entityName&gt; (e.g. skeleton, spider, creeper)</td>
+    <td>Player can take damage from <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.mobtarget.&lt;entityName&gt;</code></td>
-    <td>Player can be targeted by &lt;_entityName_&gt; (e.g. skeleton, spider, creeper)</td>
+    <td>Player can be targeted by <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper)</td>
 </tr>
 <tr>
     <td><code>modifyworld.entity.interact.&lt;entityName&gt;</code></td>
-    <td>Player can interact with &lt;_entityName_&gt; (e.g. skeleton, spider, creeper)</td>
+    <td>Player can interact with <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper)</td>
 </tr>
 </table>
 
