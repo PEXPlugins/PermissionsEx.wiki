@@ -73,15 +73,15 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
-    <td>Player can break &lt;blockid&gt;</td>
+    <td>Player can break <code>&lt;blockid&gt;</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td>Player can place &lt;blockid&gt;</td>
+    <td>Player can place <code>&lt;blockid&gt;</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
-    <td>Player can interact with &lt;blockid&gt;</td>
+    <td>Player can interact with <code>&lt;blockid&gt;</code></td>
 </tr>
 </table>
 
@@ -95,15 +95,15 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
-    <td>Player can drop &lt;itemid&gt;</td>
+    <td>Player can drop <code>&lt;itemid&gt;</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
-    <td>Player can pickup &lt;itemid&gt;</td>
+    <td>Player can pickup <code>&lt;itemid&gt;</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
-    <td>Player can held &lt;itemid&gt; in hand</td>
+    <td>Player can held <code>&lt;itemid&gt;</code> in hand</td>
 </tr>
 </table>
 
