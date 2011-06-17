@@ -39,27 +39,27 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.login</code></td>
-    <td><code>can be used to disallow a user/group to join your server</code></td>
+    <td>can be used to allow/disallow a user/group to join your server</td>
 </tr>
 <tr>
     <td><code>modifyworld.chat</code></td>
-    <td><code>Player can chat</code></td>
+    <td>Player can chat</td>
 </tr>
 <tr>
     <td><code>modifyworld.chat.private</code></td>
-    <td><code>Player can send private messages (using /tell)</code></td>
+    <td>Player can send private messages (using /tell)</td>
 </tr>
 <tr>
     <td><code>modifyworld.usebeds</code></td>
-    <td><code>Player can use beds</code></td>
+    <td>Player can use beds</td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.empty</code></td>
-    <td><code>Player can empty buckets</code></td>
+    <td>Player can empty buckets</td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.fill</code></td>
-    <td><code>Player can fill buckets</code></td>
+    <td>Player can fill buckets</td>
 </tr>
 </table>
 
@@ -77,7 +77,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td><code>Player can place &lt;blockid&gt;</td>
+    <td>Player can place &lt;blockid&gt;</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
