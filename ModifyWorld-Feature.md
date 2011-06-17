@@ -164,8 +164,8 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
     <td>Pig</td>
 </tr>
 <tr>
-    <td><code>pig</code></td>
-    <td>Pig</td>
+    <td><code>squid</code></td>
+    <td>Squid</td>
 </tr>
 <tr>
     <td><code>cow</code></td>
