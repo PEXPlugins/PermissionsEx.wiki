@@ -34,7 +34,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 ## Generic <a name="Generic"></a> <a href="#Index">(top)</a>
 <table width="100%">
 <tr>
-    <th width="35%">NodeName</td>
+    <th width="35%">Permission node</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 
 <table width="100%">
 <tr>
-    <th width="35%">NodeName</td>
+    <th width="35%">Permission node</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -90,7 +90,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 
 <table width="100%">
 <tr>
-    <th width="35%">NodeName</td>
+    <th width="35%">Permission node</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -108,10 +108,9 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </table>
 
 ## Entities <a name="Entities"></a> <a href="#index">(top)</a>
-@todo: make entity table
 <table width="100%">
 <tr>
-    <th width="35%">NodeName</td>
+    <th width="35%">Permission node</td>
     <th>Description</td>
 </tr>
 <tr>
@@ -132,10 +131,91 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 </table>
 
+### Possible entityName values
+<table width="100%">
+<tr>
+    <th width="35%">entityName</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td colspan="2">**Players and Wolfs**</td>
+</tr>
+<tr>
+    <td><code>player.&lt;playerName&gt;</code></td>
+    <td>Player called <code>&lt;playerName&gt;</code>. (Example: <code>player.t3hk0d3</code>)</td>
+</tr>
+<tr>
+    <td><code>group.&lt;groupName&gt;</code></td>
+    <td>Any member of <code>&lt;groupName&gt;</code> group. (Example: <code>group.admins</code>)</td>
+</tr>
+<tr>
+    <td><code>wolf.untamed;</code></td>
+    <td>Untamed wolf</td>
+</tr>
+<tr>
+    <td><code>wolf.&lt;playerName&gt;</code></td>
+    <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
+</tr>
+<tr>
+    <td colspan="2">**Animals**</td>
+</tr>
+<tr>
+    <td><code>pig</code></td>
+    <td>Pig</td>
+</tr>
+<tr>
+    <td><code>pig</code></td>
+    <td>Pig</td>
+</tr>
+<tr>
+    <td><code>cow</code></td>
+    <td>Mooo</td>
+</tr>
+<tr>
+    <td><code>chicken</code></td>
+    <td>Ko-ko-ko</td>
+</tr>
+<tr>
+    <td><code>sheep</code></td>
+    <td>Sheep</td>
+</tr>
+<tr>
+    <td colspan="2">**Monsters**</td>
+</tr>
+<tr>
+    <td><code>creeper</code></td>
+    <td>SssssSSSssss</td>
+</tr>
+<tr>
+    <td><code>zombie</code></td>
+    <td>Brainzzzz...</td>
+</tr>
+<tr>
+    <td><code>spider</code></td>
+    <td>Yep, this is Spider, he is annoying.</td>
+</tr>
+<tr>
+    <td><code>ghast</code></td>
+    <td>AWWWWWWW</td>
+</tr>
+<tr>
+    <td><code>giant</code></td>
+    <td>Giant Zombie</td>
+</tr>
+<tr>
+    <td><code>pigzombie</code></td>
+    <td>Pig Zombie, omg</td>
+</tr>
+<tr>
+    <td><code>slime</code></td>
+    <td>Slime</td>
+</tr>
+</table>
+
 ## Vehicles <a name="Vehicles"></a> <a href="#Index">(top)</a></h3>
 <table width="100%">
 <tr>
-    <th width="35%">NodeName</td>
+    <th width="35%">Permission node</td>
     <th>Description</td>
 </tr>
 <tr>
