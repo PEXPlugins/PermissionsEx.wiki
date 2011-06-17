@@ -43,27 +43,22 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 <tr>
     <td><code>modifyworld.chat</code></td>
-    <td><code>onPlayerChat()</code></td>
     <td><code>Player can chat</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.chat.private</code></td>
-    <td><code>onPlayerCommandPreprocess()</code></td>
     <td><code>Player can send private messages (using /tell)</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.usebeds</code></td>
-    <td><code>onPlayerBedEnter()</code></td>
     <td><code>Player can use beds</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.empty</code></td>
-    <td><code>onPlayerBucketEmpty()</code></td>
     <td><code>Player can empty buckets</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.fill</code></td>
-    <td><code>onPlayerBucketFill()</code></td>
     <td><code>Player can fill buckets</code></td>
 </tr>
 </table>
