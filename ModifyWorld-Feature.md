@@ -149,8 +149,8 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
     <td>Any member of <code>&lt;groupName&gt;</code> group. (Example: <code>group.admins</code>)</td>
 </tr>
 <tr>
-    <td><code>wolf.untamed;</code></td>
-    <td>Untamed wolf</td>
+    <td><code>wolf.untamed</code></td>
+    <td>Wild wolf</td>
 </tr>
 <tr>
     <td><code>wolf.&lt;playerName&gt;</code></td>
