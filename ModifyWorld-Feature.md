@@ -138,7 +138,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
     <th>Description</td>
 </tr>
 <tr>
-    <td colspan="2">**Players and Wolfs**</td>
+    <td colspan="2"><h3>Players and Wolfs</h3></td>
 </tr>
 <tr>
     <td><code>player.&lt;playerName&gt;</code></td>
@@ -157,7 +157,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
     <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
 </tr>
 <tr>
-    <td colspan="2">**Animals**</td>
+    <td colspan="2"><h3>Animals</h3></td>
 </tr>
 <tr>
     <td><code>pig</code></td>
@@ -180,7 +180,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
     <td>Sheep</td>
 </tr>
 <tr>
-    <td colspan="2">**Monsters**</td>
+    <td colspan="2"><h3>Monsters</h3></td>
 </tr>
 <tr>
     <td><code>creeper</code></td>
