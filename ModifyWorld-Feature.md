@@ -131,7 +131,7 @@ _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard sym
 </tr>
 </table>
 
-### Possible entityName values
+### Possible &lt;entityName&gt; values
 <table width="100%">
 <tr>
     <th width="35%">entityName</td>
