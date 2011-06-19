@@ -31,7 +31,7 @@ E.g. VIPAreaCitiziens wouldn't be able to modify the world only visit the VIPAre
 
 Hint: You may want to use WorldGuard for this detailed AreaProtection example.  
 
-You may have noticed that "VIPArea" inherits VIP. VIP is the PermissionHolder group (main group). If you want to seperarate VIP and VIPArea then remove "create VIP" from the first code-line and replace the following "create VIP" with "create VIPArea" and add permissions. VIPArea would be the PermissionsHolder for the following subgorups (VIP* as defined)
+You may have noticed that "VIPArea" inherits VIP. VIP is the PermissionHolder group (main group). If you want to seperarate VIP and VIPArea then remove "create VIP" from the first code-line and replace the following "create VIP" with "create VIPArea" and add permissions. VIPArea would be the PermissionsHolder for the following subgorups (VIP&#42; as defined)
 
 Another aproach is inheriting each follower with its predecessor. Inheritance-structure would be  
 <code>/pex group VIPArea create VIP</code>  
