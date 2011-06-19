@@ -60,7 +60,7 @@ If you not already have done so remove defaults modifyworld.* permission
 <code>/pex group VIP add "-modifyworld.entity.mobtarget.creeper"</code>  
 <code>/pex group Moderator add "modifyworld.*"</code>  
 <code>/pex group Moderator add "-modifyworld.entity.mobtarget.*"</code>  
-<code>/pex group Admins add "*"</code>  
+<code>/pex group Admins add "&#42;"</code>  
 <code>/pex group Admins add "-modifyworld.entity.mobtarget.*"</code>  
 
 Now test your environment and switch to your server console
