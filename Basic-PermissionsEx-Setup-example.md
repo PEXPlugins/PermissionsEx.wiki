@@ -80,7 +80,7 @@ Now test your environment and switch to your server console
 <ul>
   <li>Check if you can chat</li>
   <li>Check if the right prefix is shown in chatwindow</li>
-  <li>Check if you can send private messages through /tell</li>
+  <li>Check if you can send private messages through /tell (if using CommandBook)</li>
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
 </ul>
 
@@ -88,7 +88,7 @@ Now test your environment and switch to your server console
 <ul>
   <li>Check if you can chat</li>
   <li>Check if the right prefix is shown in chatwindow</li>
-  <li>Check if you can send private messages through /tell</li>
+  <li>Check if you can send private messages through /tell (if using CommandBook)</li>
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
   <li>Run into a creeper! (Don't be afraid he will not be able to target you, but you are able to damage em How unfair! :3)</li>
   <li>Maybe you want let pay those creepers for destroing your house countless times ;)</li>
@@ -98,7 +98,7 @@ Now test your environment and switch to your server console
 <ul>
   <li>Check if you can chat</li>
   <li>Check if the right prefix is shown in chatwindow</li>
-  <li>Check if you can send private messages through /tell</li>
+  <li>Check if you can send private messages through /tell (if using CommandBook)</li>
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
   <li>Check if you are now able to do everything</li>
   <li>Check if you will be targeted by any mobs (shouldn't work ^^)</li>
