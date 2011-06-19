@@ -26,7 +26,9 @@ In this Tutorial i'll not explain everything because you already should have the
 *   Testing your environment
 
 ### Setup a basic and simple permissions infrastructure
-Now that you have connected to your server and have set yourself into Admins group with "*" permission create groups Member, VIP and Moderator.
+If you haven't done this already create the "Admins" group via console with <code>pex group Admins create</code> and add "&#42;" permission to this group with <code>pex group Admins add "&#42;"</code>. Add yourself to this group with <code>pex user YourPlayerName group set Admins</code>  
+
+Now connect to your server and create groups Member, VIP and Moderator.
 
 ### Create additional groups: Member, VIP, Moderator
 <code>/pex group Member create</code>  
