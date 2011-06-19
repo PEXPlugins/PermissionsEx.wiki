@@ -21,7 +21,7 @@ In this Tutorial i'll not explain everything because you already should have the
 *   "Moderator" is a spererate group. This group has its own permissions and does not inherit any group. This prevents you from doing stuff like "Members" shouldn't be able to use teleport but "Moderators" should.
 (e.g. <code>-modifyworld.entity.mobtarget.creeper</code>)
 *   "Admins" are Superusers. They get a fancy prefix like "&0($4Admins&0)&7 ".
-*   Remove <code>modifyworld.*</code> permission from "default" group
+*   Remove <code>modifyworld.&#42;</code> permission from "default" group
 *   Add <code>modifyworld.chat</code> permission to "default" group
 *   Testing your environment
 
@@ -54,16 +54,16 @@ Rank 100 is now the highest promotion status. Be aware that you can't promote a 
 <code>/pex group Admins prefix "&0($4Admins&0)&7 "</code>  
   
 ### Add permissions to each group
-If you not already have done so remove defaults modifyworld.* permission  
-<code>/pex group default remove modifyworld.*</code>  
+If you not already have done so remove defaults modifyworld.&#42; permission  
+<code>/pex group default remove modifyworld.&#42;</code>  
 <code>/pex group default add modifyworld.chat</code>  
-<code>/pex group Member add modifyworld.*</code>  
-<code>/pex group VIP add modifyworld.*</code>  
+<code>/pex group Member add modifyworld.&#42;</code>  
+<code>/pex group VIP add modifyworld.&#42;</code>  
 <code>/pex group VIP add "-modifyworld.entity.mobtarget.creeper"</code>  
-<code>/pex group Moderator add "modifyworld.*"</code>  
-<code>/pex group Moderator add "-modifyworld.entity.mobtarget.*"</code>  
+<code>/pex group Moderator add "modifyworld.&#42;"</code>  
+<code>/pex group Moderator add "-modifyworld.entity.mobtarget.&#42;"</code>  
 <code>/pex group Admins add "&#42;"</code>  
-<code>/pex group Admins add "-modifyworld.entity.mobtarget.*"</code>  
+<code>/pex group Admins add "-modifyworld.entity.mobtarget.&#42;"</code>  
 
 Now test your environment and switch to your server console
 
