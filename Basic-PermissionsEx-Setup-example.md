@@ -16,11 +16,11 @@ In this Tutorial i'll not explain everything because you already should have the
 *   Setup a basic and simple permissions infrastructure
 *   Create additional groups: Member, VIP, Moderator
 *   "Default" is able to chat but cannot modify anything and doesnt have a prefix
-*   "Member" is Trusted group. Those players can modify the world and have a colored prefix "&0($8M&7ember&0)&7 "
-*   "VIP" inherits "Member". Those players will have a prefix "&0($eVIP&0)&7 ". You can add special attributes to this Group if you like  
+*   "Member" is Trusted group. Those players can modify the world and have a colored prefix "&0(&8M&7ember&0)&7 "
+*   "VIP" inherits "Member". Those players will have a prefix "&0(&eVIP&0)&7 ". You can add special attributes to this Group if you like  
 *   "Moderator" is a spererate group. This group has its own permissions and does not inherit any group. This prevents you from doing stuff like "Members" shouldn't be able to use teleport but "Moderators" should.
 (e.g. <code>-modifyworld.entity.mobtarget.creeper</code>)
-*   "Admins" are Superusers. They get a fancy prefix like "&0($4Admins&0)&7 ".
+*   "Admins" are Superusers. They get a fancy prefix like "&0(&4Admins&0)&7 ".
 *   Remove <code>modifyworld.&#42;</code> permission from "default" group
 *   Add <code>modifyworld.chat</code> permission to "default" group
 *   Testing your environment
@@ -48,10 +48,10 @@ Member -> VIP -> Moderator -> Admins
 Rank 100 is now the highest promotion status. Be aware that you can't promote a user to your own group (in this exacmple Admins rank 0). This will prevent you from accidently promoting a user to Admins. If you wish to set his/her group to Admins then set it directly through command <code>/pex user PlayerName group set Admins</code>.  
 
 ### Add fancy prefixes!
-<code>/pex group Member prefix "&0($8M&7ember&0)&7 "</code>  
-<code>/pex group VIP prefix "&0($eVIP&0)&7 "</code>  
-<code>/pex group Moderator prefix "&0($1Moderator&0)&7 "</code>  
-<code>/pex group Admins prefix "&0($4Admins&0)&7 "</code>  
+<code>/pex group Member prefix "&0(&8M&7ember&0)&7 "</code>  
+<code>/pex group VIP prefix "&0(&eVIP&0)&7 "</code>  
+<code>/pex group Moderator prefix "&0(&1Moderator&0)&7 "</code>  
+<code>/pex group Admins prefix "&0(&4Admins&0)&7 "</code>  
   
 ### Add permissions to each group
 If you not already have done so remove defaults modifyworld.&#42; permission  
