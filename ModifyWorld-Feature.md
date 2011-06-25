@@ -22,7 +22,7 @@ This requires that you have read the [[Commands]] and [[Configuration]] section.
 
 _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
 
-**IMPORTANT NOTICE**
+**IMPORTANT NOTICE**  
 Modifyworld are disabled by default, to enable change "_permissions.modifyworld.enable_". More info in [[Configuration]]
 
 ## Contents<a name="Index"></a>
