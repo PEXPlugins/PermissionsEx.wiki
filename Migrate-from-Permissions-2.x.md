@@ -18,14 +18,4 @@ There are still some limitations. Multiworld mirroring aren't working for now, f
 
 If you dont have that much permissions set up please migrate manually.  
 
-Note: You should use PermissionsEx >= v1.12 for migration as v1.11 has a bug where dumping to sql backend procudes an invalid sql dump.  
-
-If you want to stay on v1.11 you have to modify the dump before importing to sql  
-
-REPLACE  
-"INSERT INTO permissions ( name, type, permission, world )" with "INSERT INTO permissions ( name, type, permission, world, \`value\` )"  
-
-REPLACE for permissions tables  
-", '');" with ", '', '');"  
-
 <table width="100%"><tr><td>Previous: [[Installation]], Next: [[Commands]]</td></tr></table>
