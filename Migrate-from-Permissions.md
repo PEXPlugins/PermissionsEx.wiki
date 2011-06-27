@@ -1,5 +1,5 @@
 ### Migrate from Permissions 3.x
-You should merge <world>/users.yml and <world>/groups.yml into one file &lt;world&gt;.yml  
+You should merge &lt;world&gt;/users.yml and &lt;world&gt;/groups.yml into one file &lt;world&gt;.yml  
 And place it into plugins/Permissions/ directory.
 
 After that you can migrate as if you have Permissions 2.x.
