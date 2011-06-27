@@ -7,9 +7,9 @@ After that you can migrate as if you have Permissions 2.x.
 ### Migrate from Permissions 2.x
 
 type in console:  
-<code>pex backend p2compat<br/>
-pex dump file permissions.yml<br/>
-pex backend file</code>
+    pex backend p2compat
+    pex dump file permissions.yml
+    pex backend file
 
 Thats all.
 
