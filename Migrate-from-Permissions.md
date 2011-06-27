@@ -1,4 +1,10 @@
-### Migrate from Permissions 2.x to PermissionsEx  
+### Migrate from Permissions 3.x
+You should merge <world>/users.yml and <world>/groups.yml into one file <world>.yml
+And place it into plugins/Permissions/ directory.
+
+After that you can migrate as if you have Permissions 2.x.
+
+### Migrate from Permissions 2.x
 
 type in console:  
 <code>pex backend p2compat</code>  
