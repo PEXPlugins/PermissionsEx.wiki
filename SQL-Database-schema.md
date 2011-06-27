@@ -15,11 +15,13 @@ This table used to store permissions and option values
 ## permissions_entity  
 This table used to store user/group basic information, like prefix/suffix
 
-name - Entity (User/group) name
-type - Indicates what entity is group (0) or user (1)
-prefix - Entity prefix
-suffix - Entity suffix
-default - Used for group, 1 indicates what group is default.
+<table>
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>name</td><td>Entity (User/group) name</td></tr>
+<tr><td>prefix</td><td>Entity prefix</td></tr>
+<tr><td>suffix</td><td>Entity suffix</td></tr>
+<tr><td>default</td><td>Used for group, 1 indicates what group is default.</td></tr>
+</table>
 
 ## permissions_inheritance  
 This table used to store inheritance information
