@@ -119,7 +119,7 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex user &lt;user&gt; delete</td>
     <td>permissions.manage.users</td>
-    <td>Remove a &lt;user&gt; from pex</td>
+    <td>Remove the &lt;user&gt; from pex</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; add &lt;permission&gt; [world]</td>
@@ -127,14 +127,24 @@ in double quotes if you intend to use spaces.
     <td>Add permission to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
-    <td>permissions.manage.users.permissions</td>
-    <td>Set &lt;option&gt; to &lt;value&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] to set &lt;option&gt; only in [world]</td>
-</tr>
-<tr>
     <td>pex user &lt;user&gt; remove &lt;permission&gt; [world]</td>
     <td>permissions.manage.users.permissions</td>
     <td>Remove permission from user. Specify [world] to remove permission only from [world]</td>
+</tr>
+<tr>
+    <td>pex user &lt;user&gt; timed add &lt;permission&gt; [lifetime] [world]</td>
+    <td>permissions.manage.users.permissions.timed</td>
+    <td>Add timed <permissions> to <user> with [lifetime] in [world]</td>
+</tr>
+<tr>
+    <td>pex user &lt;user&gt; timed remove &lt;permission&gt; [lifetime] [world]</td>
+    <td>permissions.manage.users.permissions.timed</td>
+    <td>Remove timed <permissions> for <user> in [world]</td>
+</tr>
+<tr>
+    <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
+    <td>permissions.manage.users.permissions</td>
+    <td>Set &lt;option&gt; to &lt;value&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] to set &lt;option&gt; only in [world]</td>
 </tr>
 </table>
 
@@ -147,22 +157,22 @@ in double quotes if you intend to use spaces.
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group list</td>
-    <td>permissions.manage.users.membership</td>
+    <td>permissions.manage.membership</td>
     <td>List all groups the &lt;user&gt; is currently in</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group add &lt;group&gt;</td>
-    <td>permissions.manage.users.membership</td>
+    <td>permissions.manage.membership</td>
     <td>Add &lt;user&gt; to &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group set &lt;group&gt;</td>
-    <td>permissions.manage.users.membership</td>
+    <td>permissions.manage.membership</td>
     <td>Set &lt;user&gt; group to &lt;group&gt;. Note: This can be used to set user's membership only to &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group remove &lt;group&gt;</td>
-    <td>permissions.manage.users.membership</td>
+    <td>permissions.manage.membership</td>
     <td>Remove &lt;user&gt; from &lt;group&gt;</td>
 </tr>
 </table>
@@ -235,11 +245,6 @@ in double quotes if you intend to use spaces.
     <td>Add permission to &lt;group&gt;</td>
 </tr>
 <tr>
-    <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
-    <td>permissions.manage.groups.permissions</td>
-    <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Specify [world] if the option should be set only in [world]</td>
-</tr>
-<tr>
     <td>pex group &lt;group&gt; remove &lt;permission&gt; [world]</td>
     <td>permissions.manage.groups.permissions</td>
     <td>Remove permission from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</td>
@@ -253,6 +258,11 @@ in double quotes if you intend to use spaces.
     <td>pex group &lt;group&gt; timed remove &lt;permission&gt; [world]</td>
     <td>permissions.manage.groups.permissions.timed</td>
     <td>Remove timed &lt;permission&gt; for &lt;group&gt; in [world]</td>
+</tr>
+<tr>
+    <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
+    <td>permissions.manage.groups.permissions</td>
+    <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Specify [world] if the option should be set only in [world]</td>
 </tr>
 </table>
 
