@@ -15,8 +15,9 @@ type in console:
 Thats all.
 
 ### Migrate to sql backend execute the following in console:
-<code>pex backend p2compat</code>  
-<code>pex dump sql "permissions.sql"</code>  
+
+    pex backend p2compat
+    pex dump sql "permissions.sql"
 
 Upload this file to sql server manually, configure sql backend. After import execute  
 <code>pex backend sql</code>  
