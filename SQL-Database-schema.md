@@ -30,7 +30,7 @@ This table used to store inheritance information
 <tr><td>child</td><td>child entity name</td></tr>
 <tr><td>parent</td><td>parent entity name</td></tr>
 <tr><td>type</td><td>type of inheritance, possible values:<br/>
-0 - group-group link (child = child group, parent = parent group)<br/>
-1 - user-group link (child = user, parent = group)<br/>
-2 - world-world link (child = child world, parent = parent world)</td></tr>
+0 - group-group (child = child group, parent = parent group)<br/>
+1 - user-group  (child = user, parent = group)<br/>
+2 - world-world (child = child world, parent = parent world)</td></tr>
 </table>
