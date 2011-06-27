@@ -4,7 +4,7 @@ SQL Backend use 3 tables:
 This table used to store permissions and option values
 
 <table>
-<th><td>Field</td></th>
+<th><td>Field</td><td>Description</td></th>
 <tr><td>name</td><td>Entity (User/group) name</td></tr>
 <tr><td>type</td><td>Indicates what entity is group (0) or user (1)</td></tr>
 <tr><td>permission</td><td>Permission or option name</td></tr>
