@@ -3,11 +3,14 @@ SQL Backend use 3 tables:
 ## permissions  
 This table used to store permissions and option values
 
-name - Entity (User/group) name
-type - Indicates what entity is group (0) or user (1)
-permission - Permission or option name
-world - Permission's or option's world
-value - Option value, should be empty for permissions
+<table>
+<th><td>Field</td></th>
+<tr><td>name</td><td>Entity (User/group) name</td></tr>
+<tr><td>type</td><td>Indicates what entity is group (0) or user (1)</td></tr>
+<tr><td>permission</td><td>Permission or option name</td></tr>
+<tr><td>world</td><td>Permission's or option's world</td></tr>
+<tr><td>value</td><td>Option value, should be empty for permissions</td></tr>
+</table>
 
 ## permissions_entity  
 This table used to store user/group basic information, like prefix/suffix
