@@ -4,7 +4,7 @@ SQL Backend use 3 tables:
 This table used to store permissions and option values
 
 <table>
-<tr><th width="100">Field</th><th>Description</th></tr>
+<tr><th width="100">Field</th><th width="380">Description</th></tr>
 <tr><td>name</td><td>Entity (User/group) name</td></tr>
 <tr><td>type</td><td>Indicates what entity is group (0) or user (1)</td></tr>
 <tr><td>permission</td><td>Permission or option name</td></tr>
@@ -16,7 +16,7 @@ This table used to store permissions and option values
 This table used to store user/group basic information, like prefix/suffix
 
 <table>
-<tr><th width="100">Field</th><th>Description</th></tr>
+<tr><th width="100">Field</th><th width="380">Description</th></tr>
 <tr><td>name</td><td>Entity (User/group) name</td></tr>
 <tr><td>prefix</td><td>Entity prefix</td></tr>
 <tr><td>suffix</td><td>Entity suffix</td></tr>
@@ -26,7 +26,7 @@ This table used to store user/group basic information, like prefix/suffix
 ## permissions_inheritance  
 This table used to store inheritance information
 <table>
-<tr><th width="100">Field</th><th>Description</th></tr>
+<tr><th width="100">Field</th><th width="380">Description</th></tr>
 <tr><td>child</td><td>child entity name</td></tr>
 <tr><td>parent</td><td>parent entity name</td></tr>
 <tr><td>type</td><td>type of inheritance, possible values:<br/>
