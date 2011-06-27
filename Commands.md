@@ -45,7 +45,7 @@ in double quotes if you intend to use spaces.
 </tr>
 <tr>
     <td>pex backend &lt;backend&gt;</td>
-    <td>permissions.manage.reload</td>
+    <td>permissions.manage.backend</td>
     <td>Change permission backend on the fly (Use with caution!)</td>
 </tr>
 <tr>
@@ -57,6 +57,11 @@ in double quotes if you intend to use spaces.
     <td>pex dump &lt;backend&gt; &lt;filename&gt;</td>
     <td>permissions.manage.dump</td>
     <td>Dump users/groups to selected <backend> format</td>
+</tr>
+<tr>
+    <td>pex toggle debug</td>
+    <td>permissions.manage</td>
+    <td>Enable/disable debug mode (Caution: This will produce many log entries in your server.log file. Use this only for debugging!)</td>
 </tr>
 </table>
   
