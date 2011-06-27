@@ -25,6 +25,12 @@ This table used to store user/group basic information, like prefix/suffix
 
 ## permissions_inheritance  
 This table used to store inheritance information
-child - child entity name
-parent - parent entity name
-type - type of inheritance: 0 - group-group link, 1 - user-group link, 2 - world-world link (used in world-inheritance)
+<table>
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>child</td><td>child entity name</td></tr>
+<tr><td>parent</td><td>parent entity name</td></tr>
+<tr><td>type</td><td>type of inheritance, possible values:  
+0 - group-group link (child = child group, parent = parent group) 
+1 - user-group link (child = user, parent = group)
+2 - world-world link (child = child world, parent = parent world)</td></tr>
+</table>
