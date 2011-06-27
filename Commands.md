@@ -139,7 +139,7 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex user &lt;user&gt; timed remove &lt;permission&gt; [lifetime] [world]</td>
     <td>permissions.manage.users.permissions.timed</td>
-    <td>Remove timed <permissions> for <user> in [world]</td>
+    <td>Remove timed <permissions> from <user> in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
