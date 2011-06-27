@@ -22,7 +22,7 @@
 <code>This section is for all users who wants to know "how to configure PEX".</code>
 
 [[Migrate from Permissions]]  
-<code>This section is for all users who wants to migrate from TheYeti Permission 2.x to PEX</code>
+<code>This section is for all users who wants to migrate from TheYeti Permission 2.x/3.x to PEX</code>
 
 [[Commands]]  
 <code>A complete overview of all commands.</code>
