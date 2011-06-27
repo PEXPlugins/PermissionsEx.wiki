@@ -22,8 +22,6 @@ Thats all.
 Upload this file to sql server manually, configure sql backend. After import execute  
 <code>pex backend sql</code>  
 
-There are still some limitations. Multiworld mirroring aren't working for now, for example.  
-
 If you dont have that much permissions set up please migrate manually.  
 
 <table width="100%"><tr><td>Previous: [[Installation]], Next: [[Commands]]</td></tr></table>
