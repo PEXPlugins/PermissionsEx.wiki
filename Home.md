@@ -10,7 +10,7 @@
     This page should contain everything you need to use PermissionsEx. If you have any questions
     feel free to join our channel #permissionsex on esper.net
 
-### Table of Contents
+### Contents
 
 [[Features]]  
 The features list
