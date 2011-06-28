@@ -12,10 +12,8 @@
 
 ### Contents
 
-[[Features]]  
-The features list
-
-[[Installation]]  
+* [[Features]]  
+* [[Installation]]  
 Contains all information about "how to install PEX and the PermissionsCompat Layer correctly".
 
 [[Configuration]]  
