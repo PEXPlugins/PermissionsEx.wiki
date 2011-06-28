@@ -8,7 +8,7 @@
     This Feature is called ModifyWorld (see section [[ModifyWorld-Feature]])
 
     This page should contain everything you need to use PermissionsEx. If you have any questions
-    feel free to join our channel #permissionsex on esper.net
+    feel free to join our channel #permissionsex on irc.esper.net
 
 ### Contents
 * [[Features]]  
