@@ -46,7 +46,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.chat</code></td>
-    <td>Player can chat</td>
+    <td>Player can write messages in public chat</td>
 </tr>
 <tr>
     <td><code>modifyworld.chat.private</code></td>
