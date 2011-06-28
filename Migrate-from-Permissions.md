@@ -14,6 +14,8 @@ type in console:
     pex dump file permissions.yml
     pex backend file
 
+Check everything imported right using <code>pex hierarchy</code> command.
+
 Thats all.
 
 ### Migrate to sql backend execute the following in console:
@@ -22,7 +24,12 @@ Thats all.
     pex dump sql "permissions.sql"
 
 Upload this file to sql server manually, configure sql backend. After import execute  
-<code>pex backend sql</code>  
+<code>pex backend sql</code> 
+
+Check everything imported right using <code>pex hierarchy</code> command.
+
+Than change backend to <code>sql</code> in config.yml using <code>permissions.backend</code>, or you can use
+command <code>pex config "permissions.backend" sql</code>
 
 If you dont have that much permissions set up please migrate manually.  
 
