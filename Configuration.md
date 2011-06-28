@@ -36,37 +36,37 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
 <tr>
     <td><code>permissions.basedir</code></td>
     <td><code>plugins/PermissionsEx</code></td>
-    <td><code>Plugin's base directory</code></td>
+    <td>Plugin's base directory. Better don't touch this option, unless you know what are you doing.</td>
 </tr>
 <tr>
     <td><code>permissions.backend</code></td>
     <td><code>file</code></td>
-    <td><code>current selected backend. Values ( file | sql )</code></td>
+    <td>current selected backend. Values ( file | sql )</td>
 </tr>
 <tr>
     <td><code>permissions.backends</code></td>
     <td><code>file.file = permissions.yml</code></td>
-    <td><code>The backends node helds all information used in permissions.backend (see sql or file backend section)</code></td>
+    <td>The backends node helds all information used in permissions.backend (see sql or file backend section)</td>
 </tr>
 <tr>
     <td><code>permissions.modifyworld.enable</code></td>
     <td><code>false</code></td>
-    <td><code>Enable/disable the [[ModifyWorld Feature]] false means disabled, true means enabled</code></td>
+    <td>Enable/disable the [[ModifyWorld Feature]] false means disabled, true means enabled</td>
 </tr>
 <tr>
     <td><code>permissions.modifyworld.itemRestrictions</code></td>
     <td><code>false</code></td>
-    <td><code>If permissions.modifyworld.enable is set to true you can enable itemRestrictions to restrict item usage for a user/group</code></td>
+    <td>If permissions.modifyworld.enable is set to true you can enable itemRestrictions to restrict item usage for a user/group</td>
 </tr>
 <tr>
     <td><code>permissions.informplayers.modifyworld</code></td>
     <td><code>false</code></td>
-    <td><code>Inform the player about modifyworld restriction.</code></td>
+    <td>Inform the player about modifyworld restriction.</td>
 </tr>
 <tr>
     <td><code>permissions.informplayers.changes</code></td>
     <td><code>false</code></td>
-    <td><code>If a permission of a user/group has changed inform the affected players</code></td>
+    <td>If a permission of a user/group has changed inform the affected players</td>
 </tr>
 </table>
 
