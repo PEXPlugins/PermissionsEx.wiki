@@ -11,7 +11,6 @@
     feel free to join our channel #permissionsex on esper.net
 
 ### Contents
-
 * [[Features]]  
 * [[Installation]]
 * [[Configuration]] 
