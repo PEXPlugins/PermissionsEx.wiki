@@ -86,7 +86,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
-    <td>Player can interact with <code>&lt;blockid&gt;</code></td>
+    <td>Player can interact with <code>&lt;blockid&gt;</code> (use lever, press button, etc)</td>
 </tr>
 </table>
 
