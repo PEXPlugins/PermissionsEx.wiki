@@ -13,29 +13,12 @@
 ### Contents
 
 * [[Features]]  
-* [[Installation]]  
-Contains all information about "how to install PEX and the PermissionsCompat Layer correctly".
-
-[[Configuration]]  
-This section is for all users who wants to know "how to configure PEX".
-
-[[Migrate from Permissions]]  
-This section is for all users who wants to migrate from TheYeti Permission 2.x/3.x to PEX
-
-[[Commands]]  
-A complete overview of all commands.
-
-[[Ranks (Promotion and Demotion)]]  
-Short introduction of the Rank Promotion/Demotion-System.
-
-[[ModifyWorld-Feature]]  
-Short overview of the ModifyWorld feature. Contains a full permission node list.
-
-[[Basic PermissionsEx-Setup example]]  
-In this tut you will learn how to setup a basic PermissionsEx permission infrastructure. This includes the use of the Rank Promotion- and Demotion-System. We will only use ingame commands for that. No need to edit the permissions.yml by hand
-
-[[Advanced PermissionsEx-Setup example]]  
-In this tut you will learn how to setup an advanced PermissionsEx permission infrastructure. And again we will only use the advanced ingame-command system for that.
-
-[[Native API example]]  
-Make use of the native PermissionsEx API
+* [[Installation]]
+* [[Configuration]]  
+* [[Migrate from Permissions]]  
+* [Commands]]
+* [[Ranks (Promotion and Demotion)]]
+* [[ModifyWorld-Feature]]  
+* [[Basic Setup example]]  
+* [[Advanced Setup example]]  
+* [[Native API example]]  
