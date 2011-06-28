@@ -9,7 +9,7 @@ you have full controll over the players abilities.
 E.g. a new player joins your server and you didn't noticed it cause you where afk  
 he cannot do anything unless you decide it.  
 
-This requires that you have at least read the [[Basic PermissionsEx-Setup example]]  
+This requires that you have at least read the [[Basic Setup example]]  
 which includes a basic structured group layout that only allows the default group  
 to chat. 
 
@@ -237,4 +237,4 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 </table>
 
-<table width="100%"><tr><td>Previous: [[Ranks (Promotion and Demotion)]], Next: [[Basic PermissionsEx-Setup example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Ranks (Promotion and Demotion)]], Next: [[Basic Setup example]]</td></tr></table>
