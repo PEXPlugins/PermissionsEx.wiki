@@ -1,10 +1,10 @@
 ### Migrate from Permissions 3.x
-To migrate from Permissions 3.x to PEX you should downgrade configs to Permissions 2.x schema:  
+To migrate from Permissions 3.x to PEX you should downgrade your configs to Permissions 2.x schema:  
 
 You should merge &lt;world&gt;/users.yml and &lt;world&gt;/groups.yml into one file &lt;world&gt;.yml  
-Put it into plugins/Permissions/ directory.
+and put both files into plugins/Permissions/ directory.
 
-After that you can migrate as if you have Permissions 2.x.
+After that you can migrate the same way as described in Permissions 2.x section.
 
 ### Migrate from Permissions 2.x
 
@@ -14,7 +14,7 @@ type in console:
     pex dump file permissions.yml
     pex backend file
 
-Check everything imported right using <code>pex hierarchy</code> command.
+Please make shure that everything was imported correctly using the <code>pex hierarchy</code> command.
 
 Thats all.
 
@@ -23,14 +23,13 @@ Thats all.
     pex backend p2compat
     pex dump sql "permissions.sql"
 
-Upload this file to sql server manually, configure sql backend. After import execute  
-<code>pex backend sql</code> 
+Upload this file to sql server manually, configure sql backend. After a successful import execute  
+<code>pex backend sql</code> command.
 
-Check everything imported right using <code>pex hierarchy</code> command.
+Check if everything was correctly imported using the <code>pex hierarchy</code> command.
 
-Than change backend to <code>sql</code> in config.yml using <code>permissions.backend</code>.  
-Or you can use command <code>pex config "permissions.backend" sql</code> instead.
+Recommended: Use command <code>pex config "permissions.backend" sql</code>.
 
-If you dont have that much permissions set up please migrate manually.  
+If you dont have the required permissions set up please migrate manually by changeing config node <code>permissions.backend</code> in conifg.yml to <code>sql</code>.  
 
 <table width="100%"><tr><td>Previous: [[Installation]], Next: [[Commands]]</td></tr></table>
