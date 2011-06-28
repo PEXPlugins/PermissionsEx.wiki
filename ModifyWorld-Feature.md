@@ -42,7 +42,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.login</code></td>
-    <td>can be used to allow/disallow a user/group to join your server</td>
+    <td>can be used to allow/disallow a user/group to join your server. Confirmed to be working only on servers with <code>online-mode=true</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.chat</code></td>
