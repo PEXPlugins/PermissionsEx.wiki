@@ -28,8 +28,8 @@ Upload this file to sql server manually, configure sql backend. After import exe
 
 Check everything imported right using <code>pex hierarchy</code> command.
 
-Than change backend to <code>sql</code> in config.yml using <code>permissions.backend</code>, or you can use
-command <code>pex config "permissions.backend" sql</code>
+Than change backend to <code>sql</code> in config.yml using <code>permissions.backend</code>.  
+Or you can use command <code>pex config "permissions.backend" sql</code> instead.
 
 If you dont have that much permissions set up please migrate manually.  
 
