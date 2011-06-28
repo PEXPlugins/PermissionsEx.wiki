@@ -13,31 +13,31 @@
 ### Wiki-Pages-Overview
 
 [[Features]]  
-<code>The features list</code>
+The features list
 
 [[Installation]]  
-<code>Contains all information about "how to install PEX and the PermissionsCompat Layer correctly".</code>
+Contains all information about "how to install PEX and the PermissionsCompat Layer correctly".
 
 [[Configuration]]  
-<code>This section is for all users who wants to know "how to configure PEX".</code>
+<code>This section is for all users who wants to know "how to configure PEX".
 
 [[Migrate from Permissions]]  
-<code>This section is for all users who wants to migrate from TheYeti Permission 2.x/3.x to PEX</code>
+This section is for all users who wants to migrate from TheYeti Permission 2.x/3.x to PEX
 
 [[Commands]]  
-<code>A complete overview of all commands.</code>
+A complete overview of all commands.
 
 [[Ranks (Promotion and Demotion)]]  
-<code>Short introduction of the Rank Promotion- and Demotion-System.</code>
+Short introduction of the Rank Promotion/Demotion-System.
 
 [[ModifyWorld-Feature]]  
-<code>Short overview of the ModifyWorld feature. Contains a full permission node list.</code>
+Short overview of the ModifyWorld feature. Contains a full permission node list.
 
 [[Basic PermissionsEx-Setup example]]  
-<code>In this tut you will learn how to setup a basic PermissionsEx permission infrastructure. This includes the use of the Rank Promotion- and Demotion-System. We will only use ingame commands for that. No need to edit the permissions.yml by hand.</code>
+In this tut you will learn how to setup a basic PermissionsEx permission infrastructure. This includes the use of the Rank Promotion- and Demotion-System. We will only use ingame commands for that. No need to edit the permissions.yml by hand
 
 [[Advanced PermissionsEx-Setup example]]  
-<code>In this tut you will learn how to setup an advanced PermissionsEx permission infrastructure. And again we will only use the advanced ingame-command system for that.</code>  
+In this tut you will learn how to setup an advanced PermissionsEx permission infrastructure. And again we will only use the advanced ingame-command system for that.
 
 [[Native API example]]  
-<code>Make use of the native PermissionsEx API</code>
+Make use of the native PermissionsEx API
