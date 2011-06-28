@@ -62,7 +62,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 <code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code>, <code>milk</code></td>
 </tr>
 <tr>
-    <td><code>modifyworld.bucket.fill.<fluid></code></td>
+    <td><code>modifyworld.bucket.fill.&lt;fluid&gt;</code></td>
     <td>Player can fill buckets<br/>
 <code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code>, <code>milk</code></td>
 </tr>
