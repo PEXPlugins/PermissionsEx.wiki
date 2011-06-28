@@ -46,7 +46,7 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex backend &lt;backend&gt;</td>
     <td>permissions.manage.backend</td>
-    <td>Change permission backend on the fly (Use with caution!)</td>
+    <td>Change permission backend on the fly (Use with caution! Note: this will only swap backend on-the-fly without saving to config or converting anything. This is for testing only.)</td>
 </tr>
 <tr>
     <td>pex hierarchy</td>
