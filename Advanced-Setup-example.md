@@ -2,14 +2,14 @@
 In this tutorial you'll learn "How to subgroup with PermissionsEx"
 </pre>
 
-This tutorial requires that you have successfully completed the [[Basic PermissionsEx-Setup example]] tutorial. If you haven't done this yet and you want to start directly with this tutorial it is not garanteed that you understand each step because this tutorial will not explain any basic PermissionsEx setup.
+This tutorial requires that you have successfully completed the [[Basic Setup example]] tutorial. If you haven't done this yet and you want to start directly with this tutorial it is not garanteed that you understand each step because this tutorial will not explain any basic PermissionsEx setup.
 
 ### Goals
 * Setup an Advanced PermissionsEx environment
 * Make use of subgrouping
 
 ### What is subgrouping?
-In the [[Basic PermissionsEx-Setup example]] we have learned how to setup simple groups. Now we want to have multiple main groups that will contain all needed permissions (PermissionHolders). All childrens (subgroups) will have additional rights depending on their needs.
+In the [[Basic Setup example]] we have learned how to setup simple groups. Now we want to have multiple main groups that will contain all needed permissions (PermissionHolders). All childrens (subgroups) will have additional rights depending on their needs.
 
 ### What do we need?
 We make use of the [[Ranks (Promotion and Demotion)]]-System and [[Commands]] section. The purpose of setting three digit rank numbers was because we can now apply higher rank numbers to parents childs (highest rank number means lowest rank)
@@ -60,4 +60,4 @@ This concludes the Advanced PermissionsEx Setup tutorial.
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net  
 
-<table width="100%"><tr><td>Previous: [[Basic PermissionsEx-Setup example]], Next: [[Native API example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Basic Setup example]], Next: [[Native API example]]</td></tr></table>
