@@ -290,4 +290,4 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-<table width="100%"><tr><td>Previous: [[Migrate from Permissions 2.x]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Migrate from Permissions]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
