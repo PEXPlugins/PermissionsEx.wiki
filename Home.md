@@ -10,7 +10,7 @@
     This page should contain everything you need to use PermissionsEx. If you have any questions
     feel free to join our channel #permissionsex on esper.net
 
-### Wiki-Pages-Overview
+### Table of Contents
 
 [[Features]]  
 The features list
@@ -19,7 +19,7 @@ The features list
 Contains all information about "how to install PEX and the PermissionsCompat Layer correctly".
 
 [[Configuration]]  
-<code>This section is for all users who wants to know "how to configure PEX".
+This section is for all users who wants to know "how to configure PEX".
 
 [[Migrate from Permissions]]  
 This section is for all users who wants to migrate from TheYeti Permission 2.x/3.x to PEX
