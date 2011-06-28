@@ -16,7 +16,7 @@
 * [[Installation]]
 * [[Configuration]]  
 * [[Migrate from Permissions]]  
-* [Commands]]
+* [[Commands]]
 * [[Ranks (Promotion and Demotion)]]
 * [[ModifyWorld-Feature]]  
 * [[Basic Setup example]]  
