@@ -57,11 +57,11 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td>Player can use beds</td>
 </tr>
 <tr>
-    <td><code>modifyworld.bucket.empty</code></td>
-    <td>Player can empty buckets</td>
+    <td><code>modifyworld.bucket.empty.&lt;fluid&gt;</code></td>
+    <td>Player can empty buckets.<br/>&lt;fluid&gt; could be: <code>water</code>, <code>lava</code>, <code>milk</code></td>
 </tr>
 <tr>
-    <td><code>modifyworld.bucket.fill</code></td>
+    <td><code>modifyworld.bucket.fill.<fluid></code></td>
     <td>Player can fill buckets</td>
 </tr>
 </table>
