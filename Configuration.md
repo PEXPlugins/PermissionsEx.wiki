@@ -116,11 +116,10 @@ Hint: there can only be one default group set to true! All playerName's or Group
 SQL backend configuration nodes are inside <code>permissiosn.backend.sql</code>
 <table width="100%">
 <tr>
-    <th width="40%">NodeName</td>
-    <th width="30%">default</td>
+    <th width="40%">Node</td>
     <th>Description</td>
 </tr>
-<tr><td></td></tr>
+<tr><td>driver</td><td>Database driver, it can be driver class name.<br/>Possible values: <code>mysql</code>, <code>sqlite</code>, or <code>org.sqlite.JDBC</code>.<br/>Currently only <code>mysql</code> and <code>sqlite</code> fully supported or tested.</td></tr>
 </table>
 #### MySQL
 SQL Backend configuration example using MySQL:
