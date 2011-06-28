@@ -122,7 +122,7 @@ SQL backend configuration nodes are inside <code>permissiosn.backend.sql</code>
 <tr>
     <td>uri</td>
     <td>Database connection string, DSN, there is many way it can be called.<br/>
-    It's very driver specific, for MySQL it should look like that: <code>mysql://&lt;hostname&gt;/&lt;database&gt;</code></td>
+    It's very driver specific, for MySQL it should look like this: <code>mysql://&lt;hostname&gt;/&lt;database&gt;</code></td>
 </tr>
 <tr><td>driver</td><td>Database driver, it can be driver class name.<br/>Possible values: <code>mysql</code>, <code>sqlite</code>, or <code>org.sqlite.JDBC</code>.<br/>Currently only <code>mysql</code> and <code>sqlite</code> fully supported or tested.</td></tr>
 <tr><td>user</td><td>Database user name. If database doesn't require username you can just remove this option.</td></tr>
