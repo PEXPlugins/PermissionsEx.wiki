@@ -29,43 +29,35 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
 ### Configuration file description table
 <table width="100%">
 <tr>
-    <th width="40%">NodeName</td>
-    <th width="30%">default</td>
+    <th width="40%">Node</td>
     <th>Description</td>
 </tr>
 <tr>
     <td><code>permissions.basedir</code></td>
-    <td><code>plugins/PermissionsEx</code></td>
     <td>Plugin's base directory. Better don't touch this option, unless you know what are you doing.</td>
 </tr>
 <tr>
     <td><code>permissions.backend</code></td>
-    <td><code>file</code></td>
     <td>current selected backend. Values ( file | sql )</td>
 </tr>
 <tr>
     <td><code>permissions.backends</code></td>
-    <td><code>file.file = permissions.yml</code></td>
     <td>The backends node helds all information used in permissions.backend (see sql or file backend section)</td>
 </tr>
 <tr>
     <td><code>permissions.modifyworld.enable</code></td>
-    <td><code>false</code></td>
     <td>Enable/disable the [[ModifyWorld Feature]] false means disabled, true means enabled</td>
 </tr>
 <tr>
     <td><code>permissions.modifyworld.itemRestrictions</code></td>
-    <td><code>false</code></td>
     <td>If permissions.modifyworld.enable is set to true you can enable itemRestrictions to restrict item usage for a user/group</td>
 </tr>
 <tr>
     <td><code>permissions.informplayers.modifyworld</code></td>
-    <td><code>false</code></td>
     <td>Inform the player about modifyworld restriction.</td>
 </tr>
 <tr>
     <td><code>permissions.informplayers.changes</code></td>
-    <td><code>false</code></td>
     <td>If a permission of a user/group has changed inform the affected players</td>
 </tr>
 </table>
@@ -121,6 +113,15 @@ Hint: there can only be one default group set to true! All playerName's or Group
 
 ### SQL backend configuration
 
+SQL backend configuration nodes are inside <code>permissiosn.backend.sql</code>
+<table width="100%">
+<tr>
+    <th width="40%">NodeName</td>
+    <th width="30%">default</td>
+    <th>Description</td>
+</tr>
+<tr><td></td></tr>
+</table>
 #### MySQL
 SQL Backend configuration example using MySQL:
 
