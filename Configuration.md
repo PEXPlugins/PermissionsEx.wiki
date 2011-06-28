@@ -38,7 +38,7 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
 </tr>
 <tr>
     <td><code>permissions.backend</code></td>
-    <td>current selected backend. Values ( file | sql )</td>
+    <td>current selected backend. Possible values: <code>file</code> or <code>sql</code></td>
 </tr>
 <tr>
     <td><code>permissions.backends</code></td>
@@ -54,11 +54,11 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
 </tr>
 <tr>
     <td><code>permissions.informplayers.modifyworld</code></td>
-    <td>Inform the player about modifyworld restriction.</td>
+    <td>Inform the player about modifyworld restriction. So if user make denied action he would be informed about it.</td>
 </tr>
 <tr>
     <td><code>permissions.informplayers.changes</code></td>
-    <td>If a permission of a user/group has changed inform the affected players</td>
+    <td>This option toggle informing about changing user/group permissions and options. So if you, for example, add permission, or change user group, user would get message "Your permissions has been changed!".</td>
 </tr>
 </table>
 
