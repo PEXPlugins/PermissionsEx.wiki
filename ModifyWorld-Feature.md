@@ -93,7 +93,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
     <td>Player can place <code>&lt;blockid&gt;</code>. 
-**NOTICE** This permission require <code>modifyworld.blocks.interact.&lt;blockid&gt;</code> to work properly.</td>
+<b>NOTICE</b> This permission require <code>modifyworld.blocks.interact.&lt;blockid&gt;</code> to work properly.</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
