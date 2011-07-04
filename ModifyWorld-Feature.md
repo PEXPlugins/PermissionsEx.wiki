@@ -18,6 +18,16 @@ define it to your needs before just using it and get used to the command layout.
 
 That said take a look to the INDEX of the configureable modifyworld restriction nodes table.  
 This requires that you have read the [[Commands]] and [[Configuration]] section.
+
+<b>Important notice:</b> Thanks to Bukkit user Tang we where notified about one issue with  
+modifyworld.blocks.place.&lt;blockid&gt;
+
+If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
+node for the user he should be allowed to place blocks onto or just all by using the wildcard char  
+"modifyworld.blocks.interact.&#42;" or the user cannot place blocks on ground even if he has the right  
+to place a block.  
+  
+This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
 </pre>
 
 _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
