@@ -10,9 +10,11 @@ in double quotes if you intend to use spaces.
 </pre>
 ## Contents <a name="index"></a>
 * <a href="#utility-commands">Utility commands</a>
+* <a href="#world-management">World-inheritance management</a>
 * <a href="#user-commands">User commands</a>
 * <a href="#users-permission-management">User's permission management</a>
 * <a href="#users-group-management">User's group management</a>
+* <a href="#default-groups-commands">Default groups management</a>
 * <a href="#group-commands">Group commands</a>
 * <a href="#groups-user-management">Group's user management</a>
 
@@ -65,7 +67,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
   
-## World Management <a name="world-management"></a> <a href="#index">(top)</a>
+## World Inheritance Management <a name="world-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -198,6 +200,25 @@ in double quotes if you intend to use spaces.
     <td>pex user &lt;user&gt; group remove &lt;group&gt;</td>
     <td>permissions.manage.membership</td>
     <td>Remove &lt;user&gt; from &lt;group&gt;</td>
+</tr>
+</table>
+
+## Default groups management <a name="default-groups-commands"></a> <a href="#index">(top)</a>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="25%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td>pex default group [world]</td>
+    <td>permissions.manage.groups.inheritance</td>
+    <td>Print default group for specified world</td>
+</tr>
+<tr>
+    <td>pex set default group <world> [world]</td>
+    <td>permissions.manage.groups.inheritance</td>
+    <td>Set default group for specified world</td>
 </tr>
 </table>
 
