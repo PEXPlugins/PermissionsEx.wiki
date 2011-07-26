@@ -288,6 +288,16 @@ in double quotes if you intend to use spaces.
     <td>permissions.manage.memebership</td>
     <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
+<tr>
+    <td>pex promote &lt;user&gt;</td>
+    <td>permissions.user.promote</td>
+    <td>Promote &lt;user&gt;</td>
+</tr>
+<tr>
+    <td>pex demote &lt;user&gt;</td>
+    <td>permissions.user.demote</td>
+    <td>Promote &lt;user&gt;</td>
+</tr>
 </table>
 
 <table width="100%"><tr><td>Previous: [[Migrate from Permissions]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
