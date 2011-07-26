@@ -65,6 +65,30 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
   
+## World Management <a name="world-management"></a> <a href="#index">(top)</a>
+<table width="100%">
+<tr>
+    <th width="35%">Command</td>
+    <th width="25%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td>pex worlds</td>
+    <td>permissions.manage.worlds</td>
+    <td>Print server worlds</td>
+</tr>
+<tr>
+    <td>pex world &lt;world&gt;</td>
+    <td>permissions.manage.worlds</td>
+    <td>Print &lt;world&gt; inheritance info</td>
+</tr>
+<tr>
+    <td>pex world &lt;world&gt; inherit &lt;parentWorlds&gt;</td>
+    <td>permissions.manage.worlds.inheritance</td>
+    <td>Set parent worlds for &lt;world&gt;. &lt;parentWorlds&gt; can be just one world, or comma-separated list of worlds.</td>
+</tr>
+</table>
+
 ## User commands <a name="user-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
