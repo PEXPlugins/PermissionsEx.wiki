@@ -8,7 +8,7 @@ in double quotes if you intend to use spaces.
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
 </pre>
-## Contents <a name="index"></a>
+## Contents <a name="wiki-index"></a>
 * <a href="#utility-commands">Utility commands</a>
 * <a href="#world-management">World-inheritance management</a>
 * <a href="#user-commands">User commands</a>
@@ -18,7 +18,7 @@ in double quotes if you intend to use spaces.
 * <a href="#group-commands">Group commands</a>
 * <a href="#groups-user-management">Group's user management</a>
 
-## Utility commands <a name="utility-commands"></a> <a href="#index">(top)</a></h3>
+## Utility commands <a name="wiki-utility-commands"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -67,7 +67,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
   
-## World Inheritance Management <a name="world-management"></a> <a href="#index">(top)</a>
+## World Inheritance Management <a name="wiki-world-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -91,7 +91,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-## User commands <a name="user-commands"></a> <a href="#index">(top)</a>
+## User commands <a name="wiki-user-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -115,7 +115,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-## User's permission management <a name="users-permission-management"></a> <a href="#index">(top)</a>
+## User's permission management <a name="wiki-users-permission-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -174,7 +174,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-## User's group management <a name="users-group-management"></a> <a href="#index">(top)</a>
+## User's group management <a name="wiki-users-group-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -203,7 +203,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-## Default groups management <a name="default-groups-commands"></a> <a href="#index">(top)</a>
+## Default groups management <a name="wiki-default-groups-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -222,7 +222,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-## Group commands <a name="group-commands"></a> <a href="#index">(top)</a>
+## Group commands <a name="wiki-group-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -311,7 +311,7 @@ in double quotes if you intend to use spaces.
 </tr>
 </table>
 
-## Group's user management <a name="groups-user-management"></a> <a href="#index">(top)</a></h3>
+## Group's user management <a name="wiki-groups-user-management"></a> <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
