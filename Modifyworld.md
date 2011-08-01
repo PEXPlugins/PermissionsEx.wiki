@@ -111,7 +111,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
-    <td>Player can pickup <code>&lt;itemid&gt;</code>. Also it's possible to specify <code>&lt;itemid&gt;</code> by name, example: <code>modifyworld.items.drop.diamondpickaxe</code></td>
+    <td>Player can pickup <code>&lt;itemid&gt;</code>. Also it's possible to specify <code>&lt;itemid&gt;</code> by name, example: <code>modifyworld.items.pickup.diamondpickaxe</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
