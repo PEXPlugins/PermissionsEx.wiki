@@ -19,7 +19,7 @@ define it to your needs before just using it and get used to the command layout.
 That said take a look to the INDEX of the configureable modifyworld restriction nodes table.  
 This requires that you have read the [[Commands]] and [[Configuration]] section.
 
-<b>Important notice:</b> Thanks to Bukkit user Tang we where notified about one issue with  
+<b>Important notice:</b> Thanks to Bukkit user @Tang we where notified about one issue with  
 modifyworld.blocks.place.&lt;blockid&gt;
 
 If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
