@@ -1,5 +1,5 @@
 <pre>
-The Modifyworld is the most powerfull PermissionsEx feature. If you set
+The Modifyworld is the most powerful PermissionsEx feature. If you set
 <code>permissions.modifyworld.enable</code> to <code>true</code> you decide what a user or group  
 can modify in your world!  
 
