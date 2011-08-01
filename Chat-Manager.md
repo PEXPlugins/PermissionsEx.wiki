@@ -16,8 +16,8 @@ ChatManager - новая функция PEX представленная в ве
 <tr><td>enable</td><td>false</td><td>Determines what ChatManager is enabled or not</td></tr>
 <tr><td>ranged-mode</td><td>false</td><td>Enables Ranged Mode, special mode when any chat message have limited range. This means what message can be recieved only in specified range. For more details look into <a href="#wiki-ranged-mode">Ranged Mode</a> section</td></tr>
 <tr><td>chat-range</td><td>100</td><td>Amount of blocks in which chat message can be heard by default. Matter only if ranged mode is enabled</td></tr>
-<tr><td>message-format</td><td><code>&lt;%prefix%player%suffix&gt; %message</code></td><td>Default message format. For placeholders look into <a href="#wiki-placeholders">Message Format Placeholders</a> section.</td></tr>
-<tr><td>global-message-format</td><td><code>&lt;%prefix%player%suffix&gt; &e%message</code></td><td>Message format for Global Messages, for more details look into <a href="#wiki-ranged-mode">Ranged Mode</a> section.</td></tr>
+<tr><td>message-format</td><td><code>&lt;%prefix%player%suffix&gt; %message</code></td><td>Default message format. For placeholders look into <a href="#placeholders">Message Format Placeholders</a> section.</td></tr>
+<tr><td>global-message-format</td><td><code>&lt;%prefix%player%suffix&gt; &e%message</code></td><td>Message format for Global Messages, for more details look into <a href="#ranged-mode">Ranged Mode</a> section.</td></tr>
 </tbody>
 </table>
 
@@ -41,6 +41,33 @@ ChatManager also have few permissions:
 <thead><tr><th width="40%">Permission</th><th>Description</th></tr></thead>
 <tbody>
 <tr><td>chatmanager.chat.global</td><td>Permission to send global messages when ranged mode enabled.</td></tr>
-<tr><td>chatmanager.chat.color</td><td>Permission to use color codes in chat messages. Example: <code>Hi &5There!</code></td></tr>
+<tr><td>chatmanager.chat.color</td><td>Permission to use color codes in chat message. Example: <code>Hi &5There!</code></td></tr>
 </tbody>
 </table>
+
+## Ranged Mode <a name="wiki-ranged-mode"></a>
+ChatManager consist Ranged Mode feature. When this mode enabled any message is limited by specified range. By default range equals 100 blocks. Also there is special feature - Global Message, which require special permission (<code>chatmanager.chat.global</code>) and gives ability. Global Message is message which not limited by range like any other. To send global message you have to type "!" sign **before** message text, example: <code>!Hi everyone, i have good new for you!</code>. Also Global Message have own message format and by default colored in orange color. Check <code>global-message-format</code> configuration property for details.
+
+## Message Format Placeholders <a name="wiki-placeholders"></a>
+<table width="100%">
+<thead><tr><th>Placeholder</th><th>Description</th></thead>
+<tbody>
+<tr>
+    <td><code>%message</code></td><td>Message text itself.</td>             
+</tr>
+<tr>
+    <td><code>%player</code></td><td>Sender name</td>
+</tr>
+<tr>
+    <td><code>%prefix</code></td><td>Sender prefix</td>
+</tr>
+<tr>
+    <td><code>%suffix</code></td><td>Sender suffix</td>
+</tr>
+<tr>
+    <td><code>%world</code></td><td>World name of sender.</td>
+</tr>
+</tbody>
+</table>
+
+### Time placeholders
