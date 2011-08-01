@@ -4,7 +4,7 @@
     of its features.
 
     But PEX is more! It offers different backends, a powerful structured ingame command-management and
-    fine grained restrictions for world modification, which called Modifyworld (see section [[Modifyworld]])
+    fine grained restrictions set for world modification called [[Modifyworld]]
 
     This page should contain everything you need to use PermissionsEx. If you have any questions
     feel free to join our channel #permissionsex on irc.esper.net
