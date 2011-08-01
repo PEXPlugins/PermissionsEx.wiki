@@ -9,7 +9,7 @@ ChatManager - новая функция PEX представленная в ве
     message-format: '<%prefix%player%suffix> %message'
     global-message-format: '<%prefix%player%suffix> &e%message'
 
-### Configuration options
+### Configuration properties
 <table width="100%">
 <thead><tr><th>Property</th><th>Default Value</th><th>Description</th></tr></thead>
 <tbody>
@@ -18,5 +18,29 @@ ChatManager - новая функция PEX представленная в ве
 <tr><td>chat-range</td><td>100</td><td>Amount of blocks in which chat message can be heard by default. Matter only if ranged mode is enabled</td></tr>
 <tr><td>message-format</td><td><code>&lt;%prefix%player%suffix&gt; %message</code></td><td>Default message format. For placeholders look into <a href="#wiki-placeholders">Message Format Placeholders</a> section.</td></tr>
 <tr><td>global-message-format</td><td><code>&lt;%prefix%player%suffix&gt; &e%message</code></td><td>Message format for Global Messages, for more details look into <a href="#wiki-ranged-mode">Ranged Mode</a> section.</td></tr>
+</tbody>
+</table>
+
+### User/Group options
+Also it's possible to specify user/group specific settings. For example you can enable Ranged Mode only for specific groups, change their chat range, specify them message format. They are almost identical to Configuration properties.
+If not specified than values from configuration file would be used.
+
+<table width="50%">
+<thead><tr><th>Option</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td>force-ranged-mode</td><td>Enables Ranged Mode for specific user/group.</tr>
+<tr><td>chat-range</td><td>Chat range for user/group, in blocks.</td></tr>
+<tr><td>message-format</td><td>Message format.</td></tr>
+<tr><td>global-message-format</td><td>Message format for global messages.</td></tr>
+</tbody>
+</table>
+
+### Permissions
+ChatManager also have few permissions:
+<table width="50%">
+<thead><tr><th>Permission</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td>chatmanager.chat.global</td><td>Permission to send global messages when ranged mode enabled.</tr>
+<tr><td>chatmanager.chat.color</td><td>Permission to use color codes in chat messages. Example: <code>Hi &5There!</code></tr>
 </tbody>
 </table>
