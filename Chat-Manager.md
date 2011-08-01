@@ -73,7 +73,7 @@ ChatManager consist Ranged Mode feature. When this mode enabled any message is l
 ### Time placeholders
 ChatManager also have time placeholders which given from php date() function. But only Time related placeholders were implemented.
 <table width="100%">
-<thead><tr><th>Placeholder</th><th>Description</th><th>Placeholder</th><th>Description</th></tr></thead>
+<thead><tr><th>&nbsp;</th><th>Description</th><th>&nbsp;</th><th>Description</th></tr></thead>
 <tbody>
 <tr>
 <td><code>%H</code></td><td>24-hour format of an hour with leading zeros: <code>00-23</code></td>
