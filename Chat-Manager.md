@@ -1,0 +1,22 @@
+ChatManager - новая функция PEX представленная в версии 1.13 призванная предоставить быструю, out-of-box functionality of conventional chat plugin like a iChat or HeroChat. ChatManager предоставлять довольно гибкие возможности для настройки чата, вроде per-user/group message format, ranged chat, global chat mode. Естественно ChatManager предоставляет базовые возможности of chat plugin, like custom message format, chat coloring, prefixes/suffixes.
+
+== Configuration  
+**ChatManager is disabled by default**, to enable ChatManager you have to edit <code>plugins/ChatManager/config.yml</code>:
+
+    enable: true
+    ranged-mode: false
+    chat-range: 100.0
+    message-format: '<%prefix%player%suffix> %message'
+    global-message-format: <%prefix%player%suffix> &e%message
+
+=== Configuration options
+<table width="40%">
+<thead><tr><th>Property</th><th>Default Value</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td>enable</td><td>false</td><td>Determines what ChatManager is enabled or not</td></tr>
+<tr><td>ranged-mode</td><td>false</td><td>Enables Ranged Mode, special mode when any chat message have limited range. This means what message can be recieved only in specified range. For more details look into <a href="#wiki-ranged-mode">Ranged Mode</a> section</td></tr>
+<tr><td>chat-range</td><td>100</td><td>Amount of blocks in which chat message can be heard by default. Matter only if ranged mode is enabled</td></tr>
+<tr><td>message-format</td><td><code>&lt;%prefix%player%suffix&gt; %message</code></td><td>Default message format. For placeholders look into <a href="#wiki-placeholders">Message Format Placeholders</a> section.</td></tr>
+<tr><td>global-message-format</td><td><code>&lt;%prefix%player%suffix&gt; &e%message</code></td><td>Message format for Global Messages, for more details look into <a href="#wiki-ranged-mode">Ranged Mode</a> section.</td></tr>
+</tbody>
+</table>
