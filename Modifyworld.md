@@ -165,11 +165,11 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td>Any member of <code>&lt;groupName&gt;</code> group. (Example: <code>group.admins</code>)</td>
 </tr>
 <tr>
-    <td><code>wolf.untamed</code></td>
+    <td><code>animal.wolf</code></td>
     <td>Wild wolf</td>
 </tr>
 <tr>
-    <td><code>wolf.&lt;playerName&gt;</code></td>
+    <td><code>animal.wolf.&lt;playerName&gt;</code></td>
     <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td>Pig</td>
 </tr>
 <tr>
-    <td><code>squid</code></td>
+    <td><code>animal.squid</code></td>
     <td>Squid</td>
 </tr>
 <tr>
@@ -211,7 +211,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td>Yep, this is Spider, he is annoying.</td>
 </tr>
 <tr>
-    <td><code>ghast</code></td>
+    <td><code>monster.ghast</code></td>
     <td>AWWWWWWW</td>
 </tr>
 <tr>
