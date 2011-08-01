@@ -88,7 +88,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
-    <td>Player can break <code>&lt;blockid&gt;</code></td>
+    <td>Player can break <code>&lt;blockid&gt;</code>. Also it's possible to specify <code>&lt;blockid&gt;</code> by name, example: <code>modifyworld.blocks.destroy.stone</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
@@ -110,12 +110,12 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
-    <td>Player can drop <code>&lt;itemid&gt;</code></td>
+    <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
+    <td>Player can pickup <code>&lt;itemid&gt;</code>. Also it's possible to specify <code>&lt;itemid&gt;</code> by name, example: <code>modifyworld.items.drop.diamondpickaxe</code></td>
 </tr>
 <tr>
-    <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
-    <td>Player can pickup <code>&lt;itemid&gt;</code></td>
+    <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
+    <td>Player can drop <code>&lt;itemid&gt;</code>.</td>
 </tr>
 <tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
