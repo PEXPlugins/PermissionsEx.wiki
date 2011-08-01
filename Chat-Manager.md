@@ -1,7 +1,7 @@
 ChatManager - a new add-on, introduced in PEX 1.13. ChatManager offers a reliable, "out of the box" functionality of a conventional chat plugin like a iChat or HeroChat. Flexible chat customization, per user/group message format, ranged chat, global chat mode. Of course ChatManager has basic features, like chat colours and presfixes/suffixes..
 
 ## Configuration  
-**ChatManager is disabled by default**, to enable ChatManager you have to edit <code>plugins/ChatManager/config.yml</code>:
+**ChatManager is disabled by default**, to enable you have to edit <code>plugins/ChatManager/config.yml</code>:
 
     enable: true
     ranged-mode: false
