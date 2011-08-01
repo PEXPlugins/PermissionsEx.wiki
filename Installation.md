@@ -3,8 +3,8 @@
 
 *    PermissionsEx.jar is the PEX plugin iteself,
 *    Permissions.jar is the compatibility layer to TheYeti's Permissions 2.7
-*    Modifyworld.jar is Modifyworld feature plugin.
-*    ChatManager.jar is ChatManager feature plugin.
+*    Modifyworld.jar is Modifyworld feature plugin, it's necessary if you planning to use Modifyworld.
+*    ChatManager.jar is ChatManager feature plugin, it's necessary if you planning to use ChatManager.
 
 PEX will automatically deploy configuration files. You dont have to edit those generated config files unless you know
 what you are doing or you want to use the mysql connector. See "Configuration" for further details.
