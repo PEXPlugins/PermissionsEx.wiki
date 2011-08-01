@@ -176,7 +176,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td colspan="2"><strong>Animals</strong></td>
 </tr>
 <tr>
-    <td><code>pig</code></td>
+    <td><code>animal.pig</code></td>
     <td>Pig</td>
 </tr>
 <tr>
@@ -184,30 +184,30 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td>Squid</td>
 </tr>
 <tr>
-    <td><code>cow</code></td>
+    <td><code>animal.cow</code></td>
     <td>Mooo</td>
 </tr>
 <tr>
-    <td><code>chicken</code></td>
+    <td><code>animal.chicken</code></td>
     <td>Ko-ko-ko</td>
 </tr>
 <tr>
-    <td><code>sheep</code></td>
+    <td><code>animal.sheep</code></td>
     <td>Sheep</td>
 </tr>
 <tr>
     <td colspan="2"><strong>Monsters</strong></td>
 </tr>
 <tr>
-    <td><code>creeper</code></td>
+    <td><code>monster.creeper</code></td>
     <td>SssssSSSssss</td>
 </tr>
 <tr>
-    <td><code>zombie</code></td>
+    <td><code>monster.zombie</code></td>
     <td>Brainzzzz...</td>
 </tr>
 <tr>
-    <td><code>spider</code></td>
+    <td><code>monster.spider</code></td>
     <td>Yep, this is Spider, he is annoying.</td>
 </tr>
 <tr>
@@ -215,15 +215,15 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <td>AWWWWWWW</td>
 </tr>
 <tr>
-    <td><code>giant</code></td>
+    <td><code>monster.giant</code></td>
     <td>Giant Zombie</td>
 </tr>
 <tr>
-    <td><code>pigzombie</code></td>
+    <td><code>monster.pigzombie</code></td>
     <td>Pig Zombie, omg</td>
 </tr>
 <tr>
-    <td><code>slime</code></td>
+    <td><code>monster.slime</code></td>
     <td>Slime</td>
 </tr>
 </table>
