@@ -7,7 +7,7 @@ ChatManager - новая функция PEX представленная в ве
     ranged-mode: false
     chat-range: 100.0
     message-format: '<%prefix%player%suffix> %message'
-    global-message-format: <%prefix%player%suffix> &e%message
+    global-message-format: '<%prefix%player%suffix> &e%message'
 
 ### Configuration options
 <table width="100%">
