@@ -20,5 +20,5 @@
 * [[Commands]]
 * [[Ranks (Promotion and Demotion)]]
 * [[Chat Manager]]
-* [[ModifyWorld-Feature]]  
+* [[Modifyworld]]  
 * [[Native API example]]  
