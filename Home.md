@@ -19,6 +19,6 @@
 * [[Migrate from Permissions]]  
 * [[Commands]]
 * [[Ranks (Promotion and Demotion)]]
-* [[Chat-Manager]]
+* [[Chat Manager]]
 * [[ModifyWorld-Feature]]  
 * [[Native API example]]  
