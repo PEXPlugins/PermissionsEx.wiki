@@ -10,7 +10,7 @@ ChatManager - новая функция PEX представленная в ве
     global-message-format: <%prefix%player%suffix> &e%message
 
 === Configuration options
-<table width="80%">
+<table width="100%">
 <thead><tr><th>Property</th><th>Default Value</th><th>Description</th></tr></thead>
 <tbody>
 <tr><td>enable</td><td>false</td><td>Determines what ChatManager is enabled or not</td></tr>
