@@ -26,7 +26,7 @@ Also it's possible to specify user/group specific settings. For example you can 
 If not specified than values from configuration file would be used.
 
 <table width="50%">
-<thead><tr><th>Option</th><th>Description</th></tr></thead>
+<thead><tr><th width="20%">Option</th><th>Description</th></tr></thead>
 <tbody>
 <tr><td>force-ranged-mode</td><td>Enables Ranged Mode for specific user/group.</tr>
 <tr><td>chat-range</td><td>Chat range for user/group, in blocks.</td></tr>
@@ -38,7 +38,7 @@ If not specified than values from configuration file would be used.
 ### Permissions
 ChatManager also have few permissions:
 <table width="50%">
-<thead><tr><th>Permission</th><th>Description</th></tr></thead>
+<thead><tr><th width="20%">Permission</th><th>Description</th></tr></thead>
 <tbody>
 <tr><td>chatmanager.chat.global</td><td>Permission to send global messages when ranged mode enabled.</tr>
 <tr><td>chatmanager.chat.color</td><td>Permission to use color codes in chat messages. Example: <code>Hi &5There!</code></tr>
