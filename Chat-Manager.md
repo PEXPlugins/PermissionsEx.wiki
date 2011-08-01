@@ -50,7 +50,7 @@ ChatManager consist Ranged Mode feature. When this mode enabled any message is l
 
 ## Message Format Placeholders <a name="wiki-placeholders"></a>
 <table width="50%">
-<thead><tr><th>Placeholder</th><th>Description</th></thead>
+<thead><tr><th>Placeholder</th><th>Description</th></tr></thead>
 <tbody>
 <tr>
     <td><code>%message</code></td><td>Message text itself.</td>             
@@ -71,3 +71,18 @@ ChatManager consist Ranged Mode feature. When this mode enabled any message is l
 </table>
 
 ### Time placeholders
+ChatManager also have time placeholders which given from php date() function. But only Time related placeholders were implemented.
+<table width="100%">
+<thead><tr><th>Placeholder</th><th>Description</th><th>Placeholder</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td><code>%H</code></td><td>24-hour format of an hour with leading zeros: <code>00-23</code></td>
+<td><code>%i</code></td><td>Minutes with leading zeros: <code>00-59</code></td></tr>
+<tr><td><code>%h</code></td><td>12-hour format of an hour with leading zeros: <code>01-12</code></td>
+<td><code>%s</code></td><td>Seconds, with leading zeros: <code>00-59</code></td></tr>
+<tr><td><code>%G</code></td><td>24-hour format of an hour without leading zeros: <code>0-23</code></td>
+<td><code>%a</code></td><td>Lowercase Ante meridiem and Post meridiem: <code>am or pm</code></td></tr>
+<tr><td><code>%g</code></td><td>12-hour format of an hour without leading zeros: <code>1-12</code></td>
+<td><code>%A</code></td><td>Uppercase Ante meridiem and Post meridiem: <code>AM or PM</code></td></tr>
+</tbody>
+</table>
