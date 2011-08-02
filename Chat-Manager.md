@@ -46,7 +46,7 @@ ChatManager also have few permissions:
 </table>
 
 ## Ranged Mode <a name="wiki-ranged-mode"></a>
-ChatManager consist Ranged Mode feature. When this mode enabled any message is limited by specified range. By default range equals 100 blocks. Also there is special feature - Global Message, which require special permission (<code>chatmanager.chat.global</code>) and gives ability. Global Message is message which not limited by range like any other. To send global message you have to type "!" sign **before** message text, example: <code>!Hi everyone, i have good new for you!</code>. Also Global Message have own message format and by default colored in orange color. Check <code>global-message-format</code> configuration property for details.
+ChatManager consist Ranged Mode feature. When this mode enabled any message is limited by specified range. By default range equals 100 blocks. Also there is special feature - Global Message, which require special permission (<code>chatmanager.chat.global</code>) and gives ability. Global Message is message which not limited by range like any other. To send global message you have to type "!" sign **before** message text, example: <code>!Hi everyone, i have good news for you!</code>. Also Global Message have own message format and by default colored in orange color. Check <code>global-message-format</code> configuration property for details.
 
 ## Message Format Placeholders <a name="wiki-placeholders"></a>
 <table width="50%">
