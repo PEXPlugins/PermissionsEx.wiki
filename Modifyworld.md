@@ -130,20 +130,24 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>modifyworld.entity.damage.deal.&lt;entityName&gt;</code></td>
+    <td><code>modifyworld.damage.deal.&lt;entityName&gt;</code></td>
     <td>Player can deal damage to <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper, cow, pig, etc)</td>
 </tr>
 <tr>
-    <td><code>modifyworld.entity.damage.take.&lt;entityName&gt;</code></td>
-    <td>Player can take damage from <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper)</td>
+    <td><code>modifyworld.damage.take.&lt;entityName&gt;</code></td>
+    <td>Player can take damage from <code>&lt;entityName&gt;</code></td>
 </tr>
 <tr>
-    <td><code>modifyworld.entity.mobtarget.&lt;entityName&gt;</code></td>
-    <td>Player can be targeted by <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper)</td>
+    <td><code>modifyworld.mobtarget.&lt;entityName&gt;</code></td>
+    <td>Player can be targeted by <code>&lt;entityName&gt;</code></td>
 </tr>
 <tr>
-    <td><code>modifyworld.entity.interact.&lt;entityName&gt;</code></td>
-    <td>Player can interact with <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper)</td>
+    <td><code>modifyworld.interact.&lt;entityName&gt;</code></td>
+    <td>Player can interact with <code>&lt;entityName&gt;</code></td>
+</tr>
+<tr>
+    <td><code>modifyworld.tame.&lt;entityName&gt;</code></td>
+    <td>Player can interact with <code>&lt;entityName&gt;</code></td>
 </tr>
 </table>
 
