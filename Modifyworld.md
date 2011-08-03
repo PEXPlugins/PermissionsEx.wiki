@@ -147,7 +147,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.tame.&lt;entityName&gt;</code></td>
-    <td>Player can interact with <code>&lt;entityName&gt;</code></td>
+    <td>Player can tame <code>&lt;entityName&gt;</code></td>
 </tr>
 </table>
 
