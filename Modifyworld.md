@@ -147,7 +147,7 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
 </tr>
 <tr>
     <td><code>modifyworld.tame.&lt;entityName&gt;</code></td>
-    <td>Player can tame <code>&lt;entityName&gt;</code>. This permission won't give you ability to tame animals or mobs not provided for gameplay. This means what currently only <code>animal.wolf</code> would work.</td>
+    <td>Player can tame <code>&lt;entityName&gt;</code>. This permission won't give you ability to tame animals or mobs not provided by gameplay. This means what currently only <code>animal.wolf</code> would work.</td>
 </tr>
 </table>
 
