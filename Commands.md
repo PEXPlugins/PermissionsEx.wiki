@@ -334,14 +334,14 @@ in double quotes if you intend to use spaces.
     <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
-    <td>pex promote &lt;user&gt;</td>
-    <td>permissions.user.promote</td>
-    <td>Promote &lt;user&gt;</td>
+    <td>pex promote &lt;user&gt; [ladder]</td>
+    <td>permissions.user.promote.<ladder></td>
+    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified <code>default</code> would be used.</td>
 </tr>
 <tr>
-    <td>pex demote &lt;user&gt;</td>
-    <td>permissions.user.demote</td>
-    <td>Promote &lt;user&gt;</td>
+    <td>pex demote &lt;user&gt; [ladder]</td>
+    <td>permissions.user.demote.<ladder></td>
+    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified <code>default</code> would be used.</td>
 </tr>
 </table>
 
