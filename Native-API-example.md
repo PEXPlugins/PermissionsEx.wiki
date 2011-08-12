@@ -5,7 +5,7 @@ if(Bukkit.getServer().getPluginManager().isPluginEnabled("PermissionsEx")){
     PermissionManager permissions = PermissionsEx.getPermissionManager();
 
     // Permission check
-    if(permissions.has(player, "your.plugin.namespace.permission")){
+    if(permissions.has(player, "yourplugin.permission")){
     // yay!
     } else {
     // houston, we have a problems :)
