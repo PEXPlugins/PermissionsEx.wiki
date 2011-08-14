@@ -216,7 +216,7 @@ in double quotes if you intend to use spaces.
     <td>Print default group for specified world</td>
 </tr>
 <tr>
-    <td>pex set default group <world> [world]</td>
+    <td>pex set default group &lt;group&gt; [world]</td>
     <td>permissions.manage.groups.inheritance</td>
     <td>Set default group for specified world</td>
 </tr>
