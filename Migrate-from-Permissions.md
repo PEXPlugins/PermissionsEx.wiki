@@ -14,7 +14,7 @@ type in console:
     pex dump file permissions.yml
     pex backend file
 
-Please make shure that everything was imported correctly using the <code>pex hierarchy</code> command.
+Please make sure that everything was imported correctly using the <code>pex hierarchy</code> command.
 
 Thats all.
 
