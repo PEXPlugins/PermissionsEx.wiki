@@ -33,7 +33,7 @@ This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace
 _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
 
 **IMPORTANT NOTICE**  
-Modifyworld are disabled by default, to enable change "_permissions.modifyworld.enable_". More info in [[Configuration]]
+Modifyworld are disabled by default, to enable check _plugins/Modifyworld/config.yml_
 
 ## Contents<a name="Index"></a>
 <ul>
@@ -43,6 +43,21 @@ Modifyworld are disabled by default, to enable change "_permissions.modifyworld.
   <li><a href="#Entities">Entities</a></li>
   <li><a href="#Vehicles">Vehicles</a></li>
 </ul>
+
+## Configuration
+Modifyworld configuration are stored in plugins/Modifyworld/config.yml
+By default it look like:
+
+    enable: false
+    informPlayers: false
+    whitelist: false
+    itemRestrictions: false
+    messages:
+        prohibitedItem: You have prohibited item "%s".
+        whitelistMessage: You are not allowed to join this server. Goodbye!
+        permissionDenied: Sorry, you don't have enough permissions
+
+//@TODO make nodes descriptions
 
 ## Generic <a name="Generic"></a> <a href="#Index">(top)</a>
 <table width="100%">
