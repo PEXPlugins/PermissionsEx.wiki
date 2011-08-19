@@ -135,7 +135,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
-    <td>Player can held <code>&lt;itemid&gt;</code> in hand</td>
+    <td>Player can held <code>&lt;itemid&gt;</code> in hand. You need <code>itemRestrictions: true</code> to make it work.</td>
 </tr>
 </table>
 
