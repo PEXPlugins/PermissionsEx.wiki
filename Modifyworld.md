@@ -45,9 +45,9 @@ Modifyworld are disabled by default, to enable check _plugins/Modifyworld/config
 </ul>
 
 ## Configuration
-Modifyworld configuration are stored in plugins/Modifyworld/config.yml  
+Modifyworld configuration are stored in plugins/Modifyworld/config.yml 
+ 
 By default it look like:
-
     enable: false
     informPlayers: false
     whitelist: false
