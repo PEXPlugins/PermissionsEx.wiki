@@ -33,7 +33,7 @@ This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace
 _Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
 
 **IMPORTANT NOTICE**  
-Modifyworld are disabled by default, to enable check _plugins/Modifyworld/config.yml_
+Modifyworld are disabled by default, to enable check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 
 ## Contents<a name="Index"></a>
 <ul>
