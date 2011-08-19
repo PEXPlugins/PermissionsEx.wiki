@@ -68,7 +68,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.login</code></td>
-    <td>can be used to allow/disallow a user/group to join your server. Confirmed to be working only on servers with <code>online-mode=true</code></td>
+    <td>Allow/disallow a user/group to join your server. You need </code>whitelist: true</code> to make it work.</td>
 </tr>
 <tr>
     <td><code>modifyworld.chat</code></td>
