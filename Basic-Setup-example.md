@@ -5,7 +5,7 @@ In this Tutorial i'll not explain everything because you already should have the
 
 ### Preparations
 *   Install ([[Installation]]) and configure ([[Configuration]]) PermissionsEx
-*   Activate [[ModifyWorld-Feature]] as described in [[Configuration]] section (<code>permissions.modifyworld.enable: true</code>)
+*   Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
 *   Start your server instance
 *   Via console create a group called "Admins". Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
 *   Start your Minecraft client and connect to your server
