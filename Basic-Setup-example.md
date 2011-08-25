@@ -19,7 +19,7 @@ In this Tutorial i'll not explain everything because you already should have the
 *   "Member" is Trusted group. Those players can modify the world and have a colored prefix "&0(&8M&7ember&0)&7 "
 *   "VIP" inherits "Member". Those players will have a prefix "&0(&eVIP&0)&7 ". You can add special attributes to this Group if you like  
 *   "Moderator" is a spererate group. This group has its own permissions and does not inherit any group. This prevents you from doing stuff like "Members" shouldn't be able to use teleport but "Moderators" should.
-(e.g. <code>-modifyworld.mobtarget.creeper</code>)
+(e.g. <code>-modifyworld.mobtarget.monster.creeper</code>)
 *   "Admins" are Superusers. They get a fancy prefix like "&0(&4Admins&0)&7 ".
 *   Remove <code>modifyworld.&#42;</code> permission from "default" group
 *   Add <code>modifyworld.chat</code> permission to "default" group
