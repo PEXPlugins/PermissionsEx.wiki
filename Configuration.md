@@ -113,7 +113,7 @@ Hint: there can only be one default group set to true! All playerName's or Group
 
 ### SQL backend configuration
 
-SQL backend configuration nodes are inside <code>permissiosn.backend.sql</code>
+SQL backend configuration nodes are inside <code>permissions.backend.sql</code>
 <table width="100%">
 <tr>
     <th width="40%">Node</td>
