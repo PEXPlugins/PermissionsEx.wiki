@@ -2,7 +2,7 @@
 To migrate from Permissions 3.x to PEX you should downgrade your configs to Permissions 2.x schema:  
 
 You should merge &lt;world&gt;/users.yml and &lt;world&gt;/groups.yml into one file &lt;world&gt;.yml  
-and put both files into plugins/Permissions/ directory.
+and put into plugins/Permissions/ directory.
 
 After that you can migrate the same way as described in Permissions 2.x section.
 
