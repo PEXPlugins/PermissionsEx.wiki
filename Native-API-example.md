@@ -12,7 +12,7 @@ if(Bukkit.getServer().getPluginManager().isPluginEnabled("PermissionsEx")){
     }
 } else {
    Logger.getLogger("Minecraft").warning("PermissionsEx plugin are not found.");
-}
+} //Written by: t3hk0d3
 </pre>  
 
 
@@ -56,7 +56,7 @@ public void SetPermission(String Permission, String Name, String world, boolean 
 				}
 			}
 		}
-	}
+	} //Written by: Killie01
 </pre>
   
 <table width="100%"><tr><td>Previous: [[Advanced Setup example]]</td></tr></table>
