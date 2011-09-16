@@ -60,4 +60,4 @@ This concludes the Advanced PermissionsEx Setup tutorial.
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net  
 
-<table width="100%"><tr><td>Previous: [[Basic Setup example]], Next: [[Native API example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Basic Setup example]], Next: [[Migrate-from-Permissions]]</td></tr></table>
