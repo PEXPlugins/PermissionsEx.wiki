@@ -32,4 +32,4 @@ Recommended: Use command <code>pex config "permissions.backend" sql</code>.
 
 If you dont have the required permissions set up please migrate manually by changeing config node <code>permissions.backend</code> in conifg.yml to <code>sql</code>.  
 
-<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Commands]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Advanced-Setup-example]], Next: [[Commands]]</td></tr></table>
