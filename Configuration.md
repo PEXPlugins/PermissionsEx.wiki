@@ -46,7 +46,7 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
 </tr>
 <tr>
     <td><code>permissions.modifyworld.enable</code></td>
-    <td>Enable/disable the [[ModifyWorld Feature]] false means disabled, true means enabled</td>
+    <td>Enable/disable [[ModifyWorld]] false means disabled, true means enabled</td>
 </tr>
 <tr>
     <td><code>permissions.modifyworld.itemRestrictions</code></td>
