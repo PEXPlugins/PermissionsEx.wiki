@@ -59,4 +59,4 @@ public void SetPermission(String Permission, String Name, String world, boolean 
 	} //Written by: Killie01
 </pre>
   
-<table width="100%"><tr><td>Previous: [[Advanced Setup example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Modifyworld]]</td></tr></table>
