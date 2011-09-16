@@ -3,7 +3,7 @@
 If you have successfully installed PEX you may want to know how to configure PEX.
 Well, step by step first of all some background info.
 <ul>
-<li>You dont have to edit anything if you dont want to use the [[ModifyWorld-Feature]] and sql backend</li>
+<li>You dont have to edit anything if you dont want to use the [[ModifyWorld]] and sql backend</li>
 <li>If the previous argument matches your needs then skip right to the next section [[Commands]]</li>
 <li>After server restart configuration files would be automatically deployed by plugin.
 Check <em>plugins/PermissionsEx/</em> directory.</li>
@@ -166,4 +166,4 @@ and "permissions.backends.sql.uri" to something like "sqlite:databasename".
 
 After server restart/reload in your minecraft server directory (or where your CraftBukkit jar is located) a file named "_\<databasename\>.db_" will be created. **Do not remove this file accidentally.**
 
-<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Migrate from Permissions]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Basic-Setup-example]]</td></tr></table>
