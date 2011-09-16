@@ -268,4 +268,4 @@ By default it look like:
 </tr>
 </table>
 
-<table width="100%"><tr><td>Previous: [[Ranks (Promotion and Demotion)]], Next: [[Basic Setup example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Chat-Manager]], Next: [[Basic Setup example]]</td></tr></table>
