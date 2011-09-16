@@ -36,4 +36,4 @@ Now CityA and CityB can't interfere.
 
 See [[Basic Setup example]] or [[Advanced Setup example]] for more details.
 
-<table width="100%"><tr><td>Previous: [[Commands]], Next: [[ModifyWorld-Feature]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Commands]], Next: [[Chat-Manager]]</td></tr></table>
