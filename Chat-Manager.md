@@ -86,3 +86,5 @@ ChatManager also have time placeholders which given from php date() function. Bu
 <td><code>%A</code></td><td>Uppercase Ante meridiem and Post meridiem: <code>AM or PM</code></td></tr>
 </tbody>
 </table>
+
+<table width="100%"><tr><td>Previous: [[Ranks-(Promotion-and-Demotion)]], Next: [[Modifyworld]]</td></tr></table>
