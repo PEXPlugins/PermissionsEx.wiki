@@ -21,28 +21,15 @@ Here is a Method that can do both add/remove for both users/groups:
 
 <pre>
 public void SetPermission(String Permission, String Name, String world, boolean Allow, boolean isUser){
-		if(isUser){
-			if(Allow){
-				if(!pex.getUser(Name).has(Permission, world)){
-					pex.getUser(Name).addPermission(Permission, world);
-				}
-			} else {
-				if(pex.getUser(Name).has(Permission, world)) {
-					pex.getUser(Name).removePermission(Permission, world);
-				}
-			}
-	        } else {
-			if(Allow) {
-				if(!pex.getGroup(Name).has(Permission, world)) {
-					pex.getGroup(Name).addPermission(Permission, world);
-				}
-			} else {
-				if(pex.getGroup(Name).has(Permission, world)) {
-					pex.getGroup(Name).removePermission(Permission, world);
-				}
-			}
-		}
-	} //Written by: Killie01
+  		PermissionsEntity entity = isUser ? pex.getUser(Name) : pex.getGroup(Name);
+
+		if(Allow && !pex.getUser(Name).has(Permission, world)){
+			entity.addPermission(Permission, world);
+		} else if (!Allow) {
+			entity.removePermission(Permission, world);
+                }
+
+	} //Written by: Killie01, refactoring by t3hk0d3
 </pre>
   
 <table width="100%"><tr><td>Previous: [[Modifyworld]]</td></tr></table>
