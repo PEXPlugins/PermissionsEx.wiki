@@ -20,38 +20,24 @@ Want to edit Permissions of Users/Groups?
 Here is a Method that can do both add/remove for both users/groups:
 
 <pre>
-public void SetPermission(String Permission, String Name, String world, boolean Allow, boolean isUser)
-	{
-		if(isUser)
-		{
-			if(Allow)
-			{
-				if(!pex.getUser(Name).has(Permission, world))
-				{
+public void SetPermission(String Permission, String Name, String world, boolean Allow, boolean isUser){
+		if(isUser){
+			if(Allow){
+				if(!pex.getUser(Name).has(Permission, world)){
 					pex.getUser(Name).addPermission(Permission, world);
 				}
-			}
-			else
-			{
-				if(pex.getUser(Name).has(Permission, world))
-				{
+			} else {
+				if(pex.getUser(Name).has(Permission, world)) {
 					pex.getUser(Name).removePermission(Permission, world);
 				}
 			}
-	        }
-		else
-		{
-			if(Allow)
-			{
-				if(!pex.getGroup(Name).has(Permission, world))
-				{
+	        } else {
+			if(Allow) {
+				if(!pex.getGroup(Name).has(Permission, world)) {
 					pex.getGroup(Name).addPermission(Permission, world);
 				}
-			}
-			else
-			{
-				if(pex.getGroup(Name).has(Permission, world))
-				{
+			} else {
+				if(pex.getGroup(Name).has(Permission, world)) {
 					pex.getGroup(Name).removePermission(Permission, world);
 				}
 			}
