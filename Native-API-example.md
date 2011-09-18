@@ -27,7 +27,7 @@ public void SetPermission(String Permission, String Name, String world, boolean 
 			entity.addPermission(Permission, world);
 		} else if (!Allow) {
 			entity.removePermission(Permission, world);
-                }
+		}
 
 } //Written by: Killie01, refactoring by t3hk0d3
 </pre>
