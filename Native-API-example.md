@@ -29,7 +29,7 @@ public void SetPermission(String Permission, String Name, String world, boolean 
 			entity.removePermission(Permission, world);
                 }
 
-	} //Written by: Killie01, refactoring by t3hk0d3
+} //Written by: Killie01, refactoring by t3hk0d3
 </pre>
   
 <table width="100%"><tr><td>Previous: [[Modifyworld]]</td></tr></table>
