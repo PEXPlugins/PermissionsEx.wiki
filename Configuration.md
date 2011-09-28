@@ -88,6 +88,9 @@ Here is an example:
                 world:
                     permissions:
                     - test.*
+                    group:
+                    - testers
+                    prefix: '&5[YARR]&f'
     groups:
         default:
             default: true
@@ -106,6 +109,10 @@ Here is an example:
             - admins
             options:
                 test.test: '9000'
+        worlds:
+            nether:
+                inheritance:
+                - world
 
 This file layout should be self-explanatory. Furthermore you dont have to worry about it as you dont need to edit it by hand normally. (Only if you want to change the Default's group name.)
 
