@@ -104,15 +104,20 @@ Here is an example:
             - -punish.noobs
             options:
                 test.test: '100500'
+            worlds:
+                nether:
+                    permissions:
+                    - nocheat.fly
+                    prefix: '&7[ADMIN FROM HELL]'
         testers:
             inheritance:
             - admins
             options:
                 test.test: '9000'
-        worlds:
-            nether:
-                inheritance:
-                - world
+    worlds:
+        nether:
+            inheritance:
+            - world
 
 This file layout should be self-explanatory. Furthermore you dont have to worry about it as you dont need to edit it by hand normally. (Only if you want to change the Default's group name.)
 
