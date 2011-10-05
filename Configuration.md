@@ -12,37 +12,73 @@ Check <em>plugins/PermissionsEx/</em> directory.</li>
 
 ### Configuration file
 All configuration options of PEX stored in **_config.yml_** file, example structure:
-
-    permissions:
-        basedir: plugins/PermissionsEx
-        backend: file
-        backends:
-            file:
-                file: permissions.yml
-        modifyworld:
-            enable: true
-            itemRestrictions: false
-        informplayers:
-            modifyworld: true
-            changes: true
+<pre>permissions:
+    backends:
+        file:
+            file: permissions.yml
+    backend: file
+    superperms:
+        disable-unmatched: false
+        enable: true
+        matched-permissions: true
+        debug: false
+        raw-permissions: true
+    createUserRecords: false
+    allowOps: false
+    debug: false
+    basedir: plugins\PermissionsEx
+    modifyworld:
+        enable: true
+        itemRestrictions: false
+    informplayers:
+        modifyworld: true
+        changes: true</pre>
 
 ### Configuration file description table
+Unless specified, possible values are <code>true</code> or <code>false</code>
 <table width="100%">
 <tr>
     <th width="40%">Node</td>
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>permissions.basedir</code></td>
-    <td>Plugin's base directory. Better don't touch this option, unless you know what are you doing.</td>
+    <td><code>permissions.backends</code></td>
+    <td>The backends node holds all information used in permissions.backend (see sql or file backend section)</td>
 </tr>
 <tr>
     <td><code>permissions.backend</code></td>
     <td>current selected backend. Possible values: <code>file</code> or <code>sql</code></td>
 </tr>
 <tr>
-    <td><code>permissions.backends</code></td>
-    <td>The backends node helds all information used in permissions.backend (see sql or file backend section)</td>
+    <td><code>permissions.superperms</code></td>
+    <td>The superperms node holds the settings for the super permissions support</td>
+</tr>
+<tr>
+    <td><code>permissions.superperms.disable-unmatched</code></td>
+</tr>
+<tr>
+    <td><code>permissions.superperms.enable</code></td>
+    <td>SuperPermissions support</tr>
+<tr>
+    <td><code>permissions.superperms.matched-permissions</code></td></tr>
+<tr>
+    <td><code>permissions.superperms.debug</code></td></tr>
+<tr>
+    <td><code>permissions.superperms.raw-permissions</code></td>
+</tr>
+<tr>
+    <td><code>permissions.createUserRecords</code></td>
+</tr>
+<tr>
+    <td><code>permissions.allowOps</code></td>
+</tr>
+<tr>
+    <td><code>permissions.debug</code></td>
+    <td>Enables or disables PEX permissions debug mode</td>
+</tr>
+<tr>
+    <td><code>permissions.basedir</code></td>
+    <td>Plugin's base directory. Better don't touch this option, unless you know what are you doing.</td>
 </tr>
 <tr>
     <td><code>permissions.modifyworld.enable</code></td>
@@ -95,6 +131,7 @@ Here is an example:
         default:
             default: true
             permissions:
+            - -modifyworld.blocks.interact.23
             - modifyworld.*
         admins:
             inheritance:
@@ -119,7 +156,15 @@ Here is an example:
             inheritance:
             - world
 
-This file layout should be self-explanatory. Furthermore you dont have to worry about it as you dont need to edit it by hand normally. (Only if you want to change the Default's group name.)
+This file layout should be self-explanatory if you have ever used the old Permissions 2.x or 3.x plugins.
+
+PEX reads the file in a 'top to bottom' manner when checking if a user has the correct permission to do something.  Similar to a network firewall, once it finds a node that matches what it is looking for, it stops searching.
+
+So using the above sample config, if a player tried to open a dispenser (data value 23), the first match would be <code>-modifyworld.blocks.interact.23</code>, which would disallow access.
+
+If the same player tried to open a chest (data value 54), the <code>modifyworld.*</code> would match and the player would be allowed.
+
+However, if the two lines were reversed (<code>modifyworld.*</code> came **before** the <code>-modifyworld.blocks.interact.23</code>), the player would be allowed to open the dispenser as <code>modifyworld.*</code> is the first line to satisfy the permissions search PEX has done.
 
 Hint: there can only be one default group set to true! All playerName's or GroupName's are case-sensitive.
 
