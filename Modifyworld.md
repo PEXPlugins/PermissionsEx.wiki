@@ -6,7 +6,7 @@ E.g. a new player joins your server and you didn't noticed it cause you where af
 
 This requires that you have at least read the [[Basic Setup example]] which includes a basic structured group layout that only allows the default group to chat. 
 
-Per default PEX doesn't restrict the default group. This is by intention you should define it to your needs before just using it and get used to the command layout.  
+By default PEX doesn't restrict the default group. This is by intention you should define it to your needs before just using it and get used to the command layout.  
 
 That said take a look to the INDEX of the configureable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Configuration]] section.
 
@@ -14,7 +14,7 @@ That said take a look to the INDEX of the configureable modifyworld restriction 
 
 * Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes
 
-* To use multiple items on a single line, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
+* Per the features page, you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
 
 **IMPORTANT NOTICES**  
 
