@@ -1,39 +1,27 @@
-<pre>
-The Modifyworld is the most powerful PermissionsEx feature. If you set
-<code>permissions.modifyworld.enable</code> to <code>true</code> you decide what a user or group  
-can modify in your world!  
+The Modifyworld is a very powerful PermissionsEx feature. If you set <code>permissions.modifyworld.enable</code> to <code>true</code> you decide what a user or group can modify in your world with very fine grained control!  
 
-If you enable <code>itemRestrictions</code> as well in your configuration  
-you have full controll over the players abilities.
+If you enable <code>itemRestrictions</code> as well in your configuration you have full controll over the players abilities.
 
-E.g. a new player joins your server and you didn't noticed it cause you where afk  
-he cannot do anything unless you decide it.  
+E.g. a new player joins your server and you didn't noticed it cause you where afk he cannot do anything unless you decide it.  
 
-This requires that you have at least read the [[Basic Setup example]]  
-which includes a basic structured group layout that only allows the default group  
-to chat. 
+This requires that you have at least read the [[Basic Setup example]] which includes a basic structured group layout that only allows the default group to chat. 
 
-Per default PEX doesn't restrict the default group. This is by intention you should  
-define it to your needs before just using it and get used to the command layout.  
+Per default PEX doesn't restrict the default group. This is by intention you should define it to your needs before just using it and get used to the command layout.  
 
-That said take a look to the INDEX of the configureable modifyworld restriction nodes table.  
-This requires that you have read the [[Commands]] and [[Configuration]] section.
+That said take a look to the INDEX of the configureable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Configuration]] section.
 
-<b>Important notice:</b> Thanks to Bukkit user @Tang we where notified about one issue with  
-modifyworld.blocks.place.&lt;blockid&gt;
+**Hints**
 
-If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
-node for the user he should be allowed to place blocks onto or just all by using the wildcard char  
-"modifyworld.blocks.interact.&#42;" or the user cannot place blocks on ground even if he has the right  
-to place a block.  
-  
-This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
-</pre>
+* Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes
 
-_Hint: Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes_  
+* To use multiple items on a single line, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
 
-**IMPORTANT NOTICE**  
-Modifyworld are disabled by default, to enable check _plugins/Modifyworld/config.yml_ (look Configuration section below)
+**IMPORTANT NOTICES**  
+
+* Thanks to Bukkit user @Tang we where notified about one issue with modifyworld.blocks.place.&lt;blockid&gt;:  If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
+node for the user he should be allowed to place blocks onto or just all by using the wildcard char "modifyworld.blocks.interact.&#42;" or the user cannot place blocks on ground even if he has the right to place a block.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
+
+* Modifyworld is disabled by default.  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 
 ## Contents<a name="Index"></a>
 <ul>
