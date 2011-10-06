@@ -21,8 +21,9 @@ Here is a Method that can do both add/remove for both users/groups:
 
 <pre>
 public void SetPermission(String Permission, String Name, String world, boolean Allow, boolean isUser){
+  		PermissionManager pex = PermissionsEx.getPermissionManager();
   		PermissionsEntity entity = isUser ? pex.getUser(Name) : pex.getGroup(Name);
-
+    
 		if(Allow && !pex.getUser(Name).has(Permission, world)){
 			entity.addPermission(Permission, world);
 		} else if (!Allow) {
