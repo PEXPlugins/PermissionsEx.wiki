@@ -234,7 +234,15 @@ By default it look like:
     <td><code>monster.slime</code></td>
     <td>Slime</td>
 </tr>
+<tr>
+    <td colspan="2"><strong>Environment</strong></td>
+</tr>
+<tr>
+    <td><code>starvation</code></td>
+    <td>Num nums, or lack there of</td>
+</tr>
 </table>
+
 
 ## Vehicles <a name="Vehicles"></a> <a href="#Index">(top)</a></h3>
 <table width="100%">
