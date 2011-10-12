@@ -135,7 +135,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.damage.deal.&lt;entityName&gt;</code></td>
-    <td>Player can deal damage to <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper, cow, pig, etc)</td>
+    <td>Player can deal damage to <code>&lt;entityName&gt;</code> (e.g. skeleton, spider, creeper, cow, pig, minecart, etc)</td>
 </tr>
 <tr>
     <td><code>modifyworld.damage.take.&lt;entityName&gt;</code></td>
