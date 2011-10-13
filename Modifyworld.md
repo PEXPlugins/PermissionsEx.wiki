@@ -241,6 +241,26 @@ By default it look like:
     <td><code>starvation</code></td>
     <td>Num nums, or lack there of</td>
 </tr>
+<tr>
+    <td><code>fire</code></td>
+    <td>Initial fire damage</td>
+</tr>
+<tr>
+    <td><code>firetick</code></td>
+    <td>Damage from fire over time.</td>
+</tr>
+<tr>
+    <td><code>projectile.arrow</code></td>
+    <td>Arrows shot at player</td>
+</tr>
+<tr>
+    <td><code>drowning</code></td>
+    <td>Failing to grab a breath of fresh air</td>
+</tr>
+<tr>
+    <td><code>fall</code></td>
+    <td>Jumping without a parachute</td>
+</tr>
 </table>
 
 
