@@ -65,7 +65,7 @@ Unless specified, possible values are <code>true</code> or <code>false</code>
     <td><code>permissions.superperms.debug</code></td></tr>
 <tr>
     <td><code>permissions.superperms.raw-permissions</code></td>
-    <td>Enables uploading of ALL user permissions into SuperPerms.  This was temporary hack for the SuperPerms API before a method to obtain all registered superperms permissions was added.  This option is now obsolete.</td>
+    <td>Enables uploading of ALL user permissions into SuperPerms.  This was temporary hack for the SuperPerms API before a method to obtain all registered superperms permissions was added to Bukkit.  This option is now obsolete.</td>
 </tr>
 <tr>
     <td><code>permissions.createUserRecords</code></td>
