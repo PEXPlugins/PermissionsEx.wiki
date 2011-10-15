@@ -32,7 +32,7 @@ Recommended: Use command <code>pex config "permissions.backend" sql</code>.
 
 If you dont have the required permissions set up please migrate manually by changeing config node <code>permissions.backend</code> in conifg.yml to <code>sql</code>.  
 
-#### Errors
+## Errors
 If you run the <code>pex backend p2compat</code> command and receive an error like this:
 
     [INFO] [PermissionsEx] Initializing p2compat backend
