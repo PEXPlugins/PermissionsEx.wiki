@@ -17,7 +17,7 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
         file:
             file: permissions.yml
         p2compat:
-            directory: plugins/Permissions2
+            directory: plugins/Permissions
     backend: file
     superperms:
         disable-unmatched: false
