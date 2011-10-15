@@ -35,14 +35,13 @@ If you dont have the required permissions set up please migrate manually by chan
 #### Errors
 If you run the <code>pex backend p2compat</code> command and receive an error like this:
 
-<code>[INFO] [PermissionsEx] Initializing p2compat backend
-
-[INFO] Error during backend initialization.
-
-[SEVERE] java.lang.RuntimeException: Specified directory doesn't exist. Check "permissions.backends.p2compat.directory" param.</code>
+    [INFO] [PermissionsEx] Initializing p2compat backend
+    [INFO] Error during backend initialization.
+    [SEVERE] java.lang.RuntimeException: Specified directory doesn't exist. Check "permissions.backends.p2compat.directory" param.
 
 Check the directory that PEX is looking for by running the PEX config command:
-<code>pex config permissions.backends.p2compat.directory</code>
+    pex config permissions.backends.p2compat.directory
+
 This will show the directory that PEX is looking for.  If it is listed as null or the wrong directory for where the old config files are, you can set the directory it looks for by adding the path to the end of the line.
 
 For example, <code>pex config permissions.backends.p2compat.directory plugins/Permissions</code> will tell the p2compat backend to look for a directory named Permissions in your plugin directory.
