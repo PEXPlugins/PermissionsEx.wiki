@@ -16,6 +16,8 @@ All configuration options of PEX stored in **_config.yml_** file, example struct
     backends:
         file:
             file: permissions.yml
+        p2compat:
+            directory: plugins/Permissions2
     backend: file
     superperms:
         disable-unmatched: false
@@ -48,6 +50,10 @@ Unless specified, possible values are <code>true</code> or <code>false</code>
 <tr>
     <td><code>permissions.backend</code></td>
     <td>current selected backend. Possible values: <code>file</code> or <code>sql</code></td>
+</tr>
+<tr>
+    <td><code>permissions.backends.p2compat.directory</code></td>
+    <td>Directory to look in for old Permissions files.  Used only when p2compat is enabled during conversion.  See [[Migrate from Permissions]] for more details.</td>
 </tr>
 <tr>
     <td><code>permissions.superperms</code></td>
