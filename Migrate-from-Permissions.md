@@ -34,6 +34,7 @@ If you dont have the required permissions set up please migrate manually by chan
 
 #### Errors
 If you run the <code>pex backend p2compat</code> command and receive an error like this:
+
 <code>[INFO] [PermissionsEx] Initializing p2compat backend
 [INFO] Error during backend initialization.
 [SEVERE] java.lang.RuntimeException: Specified directory doesn't exist. Check "permissions.backends.p2compat.directory" param.</code>
