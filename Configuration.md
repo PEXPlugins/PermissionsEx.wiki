@@ -75,9 +75,11 @@ Unless specified, possible values are <code>true</code> or <code>false</code>
 </tr>
 <tr>
     <td><code>permissions.createUserRecords</code></td>
+    <td>Automatically adds users to the default groups that are not already in the permissions.yml file.
 </tr>
 <tr>
     <td><code>permissions.allowOps</code></td>
+    <td>Gives all permissions to ops as defined in the ops.txt file in the minecraft server directory</td>
 </tr>
 <tr>
     <td><code>permissions.debug</code></td>
