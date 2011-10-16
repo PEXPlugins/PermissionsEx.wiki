@@ -61,17 +61,21 @@ Unless specified, possible values are <code>true</code> or <code>false</code>
 </tr>
 <tr>
     <td><code>permissions.superperms.disable-unmatched</code></td>
+    <td></td>
 </tr>
 <tr>
     <td><code>permissions.superperms.enable</code></td>
-    <td>SuperPermissions support</tr>
+    <td>Enable/disable SuperPermissions support</tr>
 <tr>
-    <td><code>permissions.superperms.matched-permissions</code></td></tr>
+    <td><code>permissions.superperms.enable-wildcards</code></td>
+    <td>(Previously named matched-permissions)</td>
+</tr>
 <tr>
     <td><code>permissions.superperms.debug</code></td></tr>
+    <td></td>
 <tr>
-    <td><code>permissions.superperms.raw-permissions</code></td>
-    <td>Enables uploading of ALL user permissions into SuperPerms.  This was temporary hack for the SuperPerms API before a method to obtain all registered superperms permissions was added to Bukkit.  This option is now obsolete.</td>
+    <td><code>permissions.superperms.compatibility-mode</code></td>
+    <td>(Previously named raw-permissions) Enables uploading of ALL user permissions into SuperPerms.  This is a temporary hack for the SuperPerms API before a method to obtain all registered SuperPerms permissions was added to Bukkit.  Any nodes that need to be obtained must be prefixed with superperms. for this to work.  (Per t3hk0d3, this option is now obsolete.)</td>
 </tr>
 <tr>
     <td><code>permissions.createUserRecords</code></td>
