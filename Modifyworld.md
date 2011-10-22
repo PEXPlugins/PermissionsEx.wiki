@@ -63,6 +63,14 @@ By default it look like:
     <td>Player can write messages in public chat</td>
 </tr>
 <tr>
+    <td><code>modifyworld.sneak</code></td>
+    <td>Player can crouch (left Shift)</td>
+</tr>
+<tr>
+    <td><code>modifyworld.sprint</code></td>
+    <td>Player can sprint (double W tap)</td>
+</tr>
+<tr>
     <td><code>modifyworld.chat.private</code></td>
     <td>Player can send private messages (using /tell)</td>
 </tr>
