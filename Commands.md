@@ -1,9 +1,10 @@
 <pre>
-PEX provides a rich command system, which gives you the ability to control almost every aspect of PEX.
-Also Help plugin support is implemented. Just type /help PermissionsEx.
+PEX provides a rich command system, which gives you the ability to control almost every aspect of PEX from the server console or while in game.
 
-Please note all commands you use like "user &lt;user&gt; prefix [newprefix]" [newprefix] value has to be covered
-in double quotes if you intend to use spaces.
+Help plugin support is also implemented (if installed, of course). Just type /help PermissionsEx.
+
+**Please note that with commands like "user &lt;user&gt; prefix [newprefix]", the [newprefix] value has to be enclosed **
+**in double quotes if you intend to use spaces.**
 
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
@@ -31,39 +32,39 @@ in double quotes if you intend to use spaces.
     <td>Display help</td>
 </tr>
 <tr>
+    <td>pex toggle debug</td>
+    <td>permissions.manage</td>
+    <td>Enable/disable debug mode (Caution: This will produce <b>a lot</b> of entries in your server.log file.  Use this only for debugging!)</td>
+</tr>
+<tr>
     <td>pex reload</td>
     <td>permissions.manage.reload</td>
-    <td>Reload pex environment</td>
+    <td>Reload the pex environment</td>
 </tr>
 <tr>
     <td>pex config &lt;node&gt; [value]</td>
     <td>permissions.manage.config</td>
-    <td>Print &lt;node&gt; value from plugin configuration. Specify [value] to set new value</td>
+    <td>Print &lt;node&gt; value from plugin configuration. Specify [value] to set a new value</td>
 </tr>
 <tr>
     <td>pex backend</td>
     <td>permissions.manage.backend</td>
-    <td>Print currently used backend</td>
+    <td>Print the currently used backend</td>
 </tr>
 <tr>
     <td>pex backend &lt;backend&gt;</td>
     <td>permissions.manage.backend</td>
-    <td>Change permission backend on the fly (Use with caution! Note: this will only swap backend on-the-fly without saving to config or converting anything. This is for testing only.)</td>
+    <td>Change the permissions backend on-the-fly (Use with caution!)  Note that this will only change the backend on-the-fly, it will not save the change in the config file, nor will it convert anything. This is for testing only.)</td>
 </tr>
 <tr>
     <td>pex hierarchy</td>
     <td>permissions.manage.users</td>
-    <td>Print complete user/group hierarchy</td>
+    <td>Print the complete user/group hierarchy</td>
 </tr>
 <tr>
     <td>pex dump &lt;backend&gt; &lt;filename&gt;</td>
     <td>permissions.manage.dump</td>
-    <td>Dump users/groups to selected <backend> format</td>
-</tr>
-<tr>
-    <td>pex toggle debug</td>
-    <td>permissions.manage</td>
-    <td>Enable/disable debug mode (Caution: This will produce many log entries in your server.log file. Use this only for debugging!)</td>
+    <td>Dump the users/groups list to the selected <backend> format</td>
 </tr>
 </table>
   
@@ -77,17 +78,17 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex worlds</td>
     <td>permissions.manage.worlds</td>
-    <td>Print server worlds</td>
+    <td>Print the worlds PEX and the server know of</td>
 </tr>
 <tr>
     <td>pex world &lt;world&gt;</td>
     <td>permissions.manage.worlds</td>
-    <td>Print &lt;world&gt; inheritance info</td>
+    <td>Print the &lt;world&gt; inheritance info</td>
 </tr>
 <tr>
     <td>pex world &lt;world&gt; inherit &lt;parentWorlds&gt;</td>
     <td>permissions.manage.worlds.inheritance</td>
-    <td>Set parent worlds for &lt;world&gt;. &lt;parentWorlds&gt; can be just one world, or comma-separated list of worlds.</td>
+    <td>Set the parent worlds for &lt;world&gt;. &lt;parentWorlds&gt; can be just one world, or a comma-separated list of worlds.</td>
 </tr>
 </table>
 
@@ -101,17 +102,17 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex users list</td>
     <td>permissions.manage.users</td>
-    <td>List all registered users</td>
+    <td>List all users defined in the permissions file</td>
 </tr>
 <tr>
     <td>pex users</td>
     <td>permissions.manage.users</td>
-    <td>List all registered users (users list alias)</td>
+    <td>List all users defined in the permissions file (alias to <code>users list</code>)</td>
 </tr>
 <tr>
     <td>pex user</td>
     <td>permissions.manage.users</td>
-    <td>List all registered users (users alias)</td>
+    <td>List all users defined in the permissions file (alias to <code>users</code>)</td>
 </tr>
 </table>
 
@@ -123,49 +124,50 @@ in double quotes if you intend to use spaces.
     <th>Description</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt;</td>
-    <td>permissions.manage.users.permissions</td>
-    <td>List &lt;user&gt; permissions (user &lt;user&gt; list alias)</td>
-</tr>
-<tr>
-    <td>pex user &lt;user&gt; list [world]</td>
-    <td>permissions.manage.users.permissions</td>
-    <td>List &lt;user&gt; permissions. Specify [world] to list users permission in world</td>
-</tr>
-<tr>
     <td>pex user &lt;user&gt; prefix [newprefix]</td>
     <td>permissions.manage.users</td>
-    <td>Get or set &lt;user&gt; prefix</td>
+    <td>Get or set the prefix for &lt;user&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; suffix [newsuffix]</td>
     <td>permissions.manage.users</td>
-    <td>Get or set &lt;user&gt; suffix</td>
+    <td>Get or set the suffix for &lt;user&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; delete</td>
     <td>permissions.manage.users</td>
-    <td>Remove the &lt;user&gt; from pex</td>
+    <td>Remove &lt;user&gt; from the permissions file</td>
+</tr>
+<tr>
+    <td>pex user &lt;user&gt; list [world]</td>
+    <td>permissions.manage.users.permissions</td>
+    <td>List the permissions for &lt;user&gt; .  Shows the permissions assigned to the user directly as well as those assigned via the group the user is a member of.<br>
+Specify [world] to list the users permission for a single world</td>
+</tr>
+<tr>
+    <td>pex user &lt;user&gt;</td>
+    <td>permissions.manage.users.permissions</td>
+    <td>List the permissions for &lt;user&gt;  (alias  to <code>user &lt;user&gt; list</code>)</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; add &lt;permission&gt; [world]</td>
     <td>permissions.manage.users.permissions</td>
-    <td>Add permission to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</td>
+    <td>Add &lt;permission&gt; to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; remove &lt;permission&gt; [world]</td>
     <td>permissions.manage.users.permissions</td>
-    <td>Remove permission from user. Specify [world] to remove permission only from [world]</td>
+    <td>Remove &lt;permission&gt; from &lt;user&gt;. Specify [world] to remove permission only from [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; timed add &lt;permission&gt; [lifetime] [world]</td>
     <td>permissions.manage.users.permissions.timed</td>
-    <td>Add timed <permissions> to <user> with [lifetime] in [world]</td>
+    <td>Add timed &lt;permission&gt; to &lt;user&gt; for [lifetime] in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; timed remove &lt;permission&gt; [lifetime] [world]</td>
     <td>permissions.manage.users.permissions.timed</td>
-    <td>Remove timed <permissions> from <user> in [world]</td>
+    <td>Remove timed &lt;permission&gt; from &lt;user&gt; for [lifetime] in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
@@ -194,7 +196,7 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex user &lt;user&gt; group set &lt;group&gt;</td>
     <td>permissions.manage.membership</td>
-    <td>Set &lt;user&gt; group to &lt;group&gt;. Note: This can be used to set user's membership only to &lt;group&gt;</td>
+    <td>Set &lt;user&gt; group to &lt;group&gt;.  Note that this command removes the user from any other groups they are a member of.</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group remove &lt;group&gt;</td>
@@ -213,12 +215,12 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex default group [world]</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>Print default group for specified world</td>
+    <td>Print the default group for specified world.  If [world] is not specified, it will apply to the global config.</td>
 </tr>
 <tr>
     <td>pex set default group &lt;group&gt; [world]</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>Set default group for specified world</td>
+    <td>Set the default group for specified world.  If [world] is not specified, it will apply to the global config.</td>
 </tr>
 </table>
 
@@ -237,27 +239,27 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex groups</td>
     <td>permissions.manage.groups</td>
-    <td>List all registered groups (groups list alias)</td>
+    <td>List all registered groups (alias to <code>groups list</code>)</td>
 </tr>
 <tr>
     <td>pex group</td>
     <td>permissions.manage.groups</td>
-    <td>List all registered groups (groups list alias)</td>
+    <td>List all registered groups (alias to <code>groups list</code>)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; prefix [newprefix]</td>
     <td>permissions.manage.groups</td>
-    <td>Get or set &lt;group&gt; prefix</td>
+    <td>Get or set the prefix for &lt;group&gt; </td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; suffix [newsuffix]</td>
     <td>permissions.manage.groups</td>
-    <td>Get or set &lt;group&gt; suffix</td>
+    <td>Get or set the suffix for &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; create [parents]</td>
     <td>permissions.manage.groups.create</td>
-    <td>Create &lt;group&gt;. Specify [parents] to set inheriting groups</td>
+    <td>Create &lt;group&gt;. Specify [parents] to set the groups it inherits from</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; delete</td>
@@ -267,32 +269,32 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex group &lt;group&gt; parents list</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>List parents for &lt;group&gt;</td>
+    <td>List the parents for &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; parents set &lt;parents&gt;</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>Set parent(s) for &lt;group&gt; (single or comma-separated list)</td>
+    <td>Set the parent(s) for &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt;</td>
     <td>permissions.manage.groups.permissions</td>
-    <td>List all &lt;group&gt; permissions (group &lt;group&gt; list alias)</td>
+    <td>List all &lt;group&gt; permissions (alias to <code>group &lt;group&gt; list</code>)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; list [world]</td>
     <td>permissions.manage.groups.permissions</td>
-    <td>List all &lt;group&gt; permissions. Specify [world] to list group's permissions for [world]</td>
+    <td>List all permissions for &lt;group&gt;. Specify [world] to list the group's permissions for [world]</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; add &lt;permission&gt; [world]</td>
     <td>permissions.manage.groups.permissions</td>
-    <td>Add permission to &lt;group&gt;</td>
+    <td>Add &lt;permission&gt; to &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; remove &lt;permission&gt; [world]</td>
     <td>permissions.manage.groups.permissions</td>
-    <td>Remove permission from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</td>
+    <td>Remove &lt;permission&gt; from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; timed add &lt;permission&gt; [lifetime] [world]</td>
@@ -336,12 +338,12 @@ in double quotes if you intend to use spaces.
 <tr>
     <td>pex promote &lt;user&gt; [ladder]</td>
     <td>permissions.user.promote.&lt;ladder&gt;</td>
-    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified <code>default</code> would be used.</td>
+    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified, the default ladder will be used.</td>
 </tr>
 <tr>
     <td>pex demote &lt;user&gt; [ladder]</td>
     <td>permissions.user.demote.&lt;ladder&gt;</td>
-    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified <code>default</code> would be used.</td>
+    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified, the default ladder will be used.</td>
 </tr>
 </table>
 
