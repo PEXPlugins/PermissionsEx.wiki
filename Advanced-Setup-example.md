@@ -58,6 +58,75 @@ Easy to use with <code>/pex promote VIPPlayerName</code> or <code>/pex demote VI
 
 This concludes the Advanced PermissionsEx Setup tutorial.  
 
+### File Backend
+Here is the new version of the permissions.yml after using the above commands.  Again, note the capitalization and indentation of the various headings.
+<pre>groups:
+    default:
+        default: true
+        options:
+            rank: '1000'
+        permissions:
+        - modifyworld.chat
+    Member:
+        prefix: '&0(&8M&7ember&0)&7 '
+        permissions:
+        - modifyworld.*
+        options:
+            rank: '900'
+    VIP:
+        prefix: '&0(&eVIP&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.monster.creeper
+        - modifyworld.*
+        options:
+            rank: '800'
+    Moderator:
+        prefix: '&0(&1Moderator&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.*
+        - modifyworld.*
+        options:
+            rank: '100'
+    Admins:
+        prefix: '&0(&4Admins&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.*
+        - '*'
+        options:
+            rank: '0'
+    VIPArea:
+        inheritance:
+        - VIP
+        options:
+            rank: '810'
+    VIPAreaCitizen:
+        inheritance:
+        - VIP
+        options:
+            rank: '850'
+    VIPAreaBuilder:
+        inheritance:
+        - VIP
+        options:
+            rank: '840'
+    VIPAreaMod:
+        inheritance:
+        - VIP
+        options:
+            rank: '830'
+    VIPAreaOwner:
+        inheritance:
+        - VIP
+        options:
+            rank: '820'
+users:
+    AnotherPlayer:
+        group:
+        - default
+    YourPlayerName:
+        group:
+        - Admins</pre>
+
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net  
 
 <table width="100%"><tr><td>Previous: [[Basic Setup example]], Next: [[Migrate-from-Permissions]]</td></tr></table>
