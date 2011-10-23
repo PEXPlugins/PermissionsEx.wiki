@@ -56,18 +56,18 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 </tr>
 <tr>
     <td><code>permissions.superperms.disable-unmatched</code></td>
-    <td>**NEEDS A DESCRIPTION**</td>
+    <td><b>NEEDS AN EXPLANATION</b></td>
 </tr>
 <tr>
     <td><code>permissions.superperms.enable</code></td>
     <td>Enable/disable SuperPermissions support</tr>
 <tr>
     <td><code>permissions.superperms.enable-wildcards</code></td>
-    <td>(Previously named matched-permissions) **NEEDS A DESCRIPTION**</td>
+    <td>(Previously named matched-permissions) <b>NEEDS A EXPLANATION</b></td>
 </tr>
 <tr>
     <td><code>permissions.superperms.debug</code></td>
-    <td>**NEEDS A DESCRIPTION**</td>
+    <td><b>NEEDS A EXPLANATION</b></td>
 </tr>
 <tr>
     <td><code>permissions.superperms.compatibility-mode</code></td>
