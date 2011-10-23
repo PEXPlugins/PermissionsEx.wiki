@@ -1,9 +1,9 @@
 # Initial Configuration  
 <pre>
 If you have successfully installed PEX you may want to know how to configure PEX.
-Well, step by step first of all some background info.
+First of all, some background info.
 <ul>
-<li>You dont have to edit anything if you dont want to use the [[ModifyWorld]] and sql backend</li>
+<li>You don't have to edit anything if you don't want to use the [[ModifyWorld]] and/or SQL backend</li>
 <li>If the previous argument matches your needs then skip right to the next section [[Commands]]</li>
 <li>After server restart configuration files would be automatically deployed by plugin.
 Check <em>plugins/PermissionsEx/</em> directory.</li>
