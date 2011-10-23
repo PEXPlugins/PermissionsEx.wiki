@@ -112,19 +112,19 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 PEX provides two backends: file or sql.  
 File-backend is used by default.
 
-You can switch the backend by hand using "_permissions.backend_" configuration node:  
-_Recommended_: use /pex backend file|sql (see [[Commands]] for further details)
+You can switch the backend manually by using "_permissions.backend_" configuration node:  
+<code>/pex backend file|sql</code> (see [[Commands]] for further details)
 
     backend: file
     or  
     backend: sql
 
 ### File backend configuration
-All permissions info are stored in the _**permissions.yml**_ file (filename is also adjustable - _permissions.backends.file.file_ param)
+All permissions info is stored in the _**permissions.yml**_ file (filename is also adjustable - _permissions.backends.file.file_ param)
 
-Here is an example:  
+Here is an example permissions.yml:  
 
-    users:
+<pre>users:
         t3hk0d3:
             group: default
             permissions:
@@ -163,11 +163,11 @@ Here is an example:
     worlds:
         nether:
             inheritance:
-            - world
+            - world</pre>
 
 This file layout should be self-explanatory if you have ever used the old Permissions 2.x or 3.x plugins.
 
-PEX reads the file in a 'top to bottom' manner when checking if a user has the correct permission to do something.  Similar to a network firewall, once it finds a node that matches what it is looking for, it stops searching.
+**PEX reads the file in a 'top to bottom' manner when checking if a user has the correct permission to do something.  Similar to a network firewall, once it finds a node that matches what it is looking for, it stops searching.**
 
 So using the above sample config, if a player tried to open a dispenser (data value 23), the first match would be <code>-modifyworld.blocks.interact.23</code>, which would disallow access.
 
@@ -175,7 +175,7 @@ If the same player tried to open a chest (data value 54), the <code>modifyworld.
 
 However, if the two lines were reversed (<code>modifyworld.*</code> came **before** the <code>-modifyworld.blocks.interact.23</code>), the player would be allowed to open the dispenser as <code>modifyworld.*</code> is the first line to satisfy the permissions search PEX has done.
 
-Hint: there can only be one default group set to true! All playerName's or GroupName's are case-sensitive.
+_**There can only be one default group set to true! All playerName's or GroupName's are case-sensitive.**_
 
 ### SQL backend configuration
 
@@ -186,19 +186,23 @@ SQL backend configuration nodes are inside <code>permissions.backend.sql</code>
     <th>Description</td>
 </tr>
 <tr>
-    <td>uri</td>
-    <td>Database connection string, DSN, there is many way it can be called.<br/>
-    It's very driver specific, for MySQL it should be like this: <code>mysql://&lt;hostname&gt;/&lt;database&gt;</code</td>
+    <td>driver</td><td>Database driver.  (It can also be driver class name)<br/>Possible values: <code>mysql</code>, <code>sqlite</code>, or <code>org.sqlite.JDBC</code>.<br/>Currently only <code>mysql</code> and <code>sqlite</code>  are fully supported or tested.</td>
 </tr>
-<tr><td>driver</td><td>Database driver, also it can be driver class name.<br/>Possible values: <code>mysql</code>, <code>sqlite</code>, or <code>org.sqlite.JDBC</code>.<br/>Currently only <code>mysql</code> and <code>sqlite</code> fully supported or tested.</td></tr>
-<tr><td>user</td><td>Database user name. If database doesn't require username you can just remove this option.</td></tr>
-<tr><td>password</td><td>Database password for specified user. If database doesn't require username you can just remove this option.</td></tr>
+<tr>
+    <td>uri</td>
+    <td>Database connection string (the DSN) is very driver specific.  For example, MySQL would be like this: <code>mysql://&lt;hostname&gt;/&lt;database&gt;</code</td></tr>
+<tr>
+  <td>user</td><td>Database user name.  If the database doesn't require username you can just remove this option.</td>
+</tr>
+<tr>
+  <td>password</td><td>Database password for specified user. If database doesn't require username you can just remove this option.</td>
+</tr>
 </table>
 
 #### MySQL
 SQL Backend configuration example using MySQL:
 
-    permissions:
+<pre>    permissions:
         basedir: plugins/PermissionsEx
         backend: sql
         backends:
@@ -206,21 +210,21 @@ SQL Backend configuration example using MySQL:
                 driver: mysql
                 uri: mysql://localhost/databasename
                 user: username
-                password: password
+                password: password</pre>
 
-You need is to change host, database name, database user and password. In most cases host is "localhost".  
+You may need to change the hostname, database name, database username and password.  In many cases, the hostname is "localhost" (assuming that the database server is on the same machine as the minecraft server.  Check with your server host or network/systems admin for confirmation).  
 
-PEX will automatically deploy database tables and initial groups and permissions on startup.
+PEX will automatically create the database tables and initial groups and permissions on startup if they are not already present.
 
 **Do not delete initial data if you are not 100% sure what you are doing.**
 
 #### SQLite
-SQLite configuration is practically the same as mentioned in the SQL section, but there a small difference.
+SQLite configuration is almost the same as mentioned in the SQL section, but there are a few differences:
 
 You need to set "permissions.backends.sql.driver" to "sqlite"  
 and "permissions.backends.sql.uri" to something like "sqlite:databasename".  
 
-    permissions:
+<pre>    permissions:
         basedir: plugins/PermissionsEx
         backend: sql
         backends:
@@ -228,8 +232,8 @@ and "permissions.backends.sql.uri" to something like "sqlite:databasename".
                 driver: sqlite
                 uri: sqlite:databasename
                 user: username
-                password: password
+                password: password</pre>
 
-After server restart/reload in your minecraft server directory (or where your CraftBukkit jar is located) a file named "_\<databasename\>.db_" will be created. **Do not remove this file accidentally.**
+After server restart/reload in your minecraft server directory (or where your CraftBukkit jar is located), a file named "_\<databasename\>.db_" will be created. **Do not remove this file accidentally, it is the database file.**
 
 <table width="100%"><tr><td>Previous: [[Installation]], Next: [[Basic-Setup-example]]</td></tr></table>
