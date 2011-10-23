@@ -1,18 +1,18 @@
-The Modifyworld is a very powerful PermissionsEx feature. If you set <code>permissions.modifyworld.enable</code> to <code>true</code> you decide what a user or group can modify in your world with very fine grained control!  
+Modifyworld is a very powerful PermissionsEx feature.  If you set <code>permissions.modifyworld.enable</code> to <code>true</code> you can decide what a user or group can or can't do in your world with very fine grained control!  
 
-If you enable <code>itemRestrictions</code> as well in your configuration you have full controll over the players abilities.
+If you enable <code>itemRestrictions</code> in your configuration as well, you will have full control over the players inventory as well.
 
-E.g. a new player joins your server and you didn't noticed it cause you where afk he cannot do anything unless you decide it.  
+For example, a new player joins your server and you didn't notice it because you where afk.  With the right permissions configuration for ModifyWorld, they will be unable to do anything unless you promote or change their group!
 
-This requires that you have at least read the [[Basic Setup example]] which includes a basic structured group layout that only allows the default group to chat. 
+This section **requires** that you have **at least read the [[Basic Setup example]]**, which includes a basic structured group layout that allows the default group to only chat. 
 
-By default PEX doesn't restrict the default group. This is by intention you should define it to your needs before just using it and get used to the command layout.  
+By default, PEX doesn't restrict the default group.  This is by design.  You should change the default group according to your needs before using it to get used to the command layout.
 
-That said take a look to the INDEX of the configureable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Configuration]] section.
+That said, take a look to the INDEX of the configurable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Configuration]] section.
 
 **Hints**
 
-* Negate a node to disallow a feature to a user/group. Use the wildcard symbol * for variables to allow all subnodes
+* Negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
 
 * Per the features page, you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
 
@@ -21,7 +21,7 @@ That said take a look to the INDEX of the configureable modifyworld restriction 
 * Thanks to Bukkit user @Tang we where notified about one issue with modifyworld.blocks.place.&lt;blockid&gt;:  If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
 node for the user he should be allowed to place blocks onto or just all by using the wildcard char "modifyworld.blocks.interact.&#42;" or the user cannot place blocks on ground even if he has the right to place a block.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
 
-* Modifyworld is disabled by default.  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
+* <b>Modifyworld is disabled by default.</b>  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 
 ## Contents<a name="Index"></a>
 <ul>
@@ -35,16 +35,16 @@ node for the user he should be allowed to place blocks onto or just all by using
 ## Configuration
 Modifyworld configuration are stored in plugins/Modifyworld/config.yml 
  
-By default it look like:  
+An example default ModifyWorld config file:  
 
-    enable: false
+<pre>    enable: false
     informPlayers: false
     whitelist: false
     itemRestrictions: false
     messages:
         prohibitedItem: You have prohibited item "%s".
         whitelistMessage: You are not allowed to join this server. Goodbye!
-        permissionDenied: Sorry, you don't have enough permissions
+        permissionDenied: Sorry, you don't have enough permissions</pre>
 
 //@TODO make nodes descriptions
 
@@ -60,15 +60,15 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.chat</code></td>
-    <td>Player can write messages in public chat</td>
+    <td>Allow a player to write messages in public chat</td>
 </tr>
 <tr>
     <td><code>modifyworld.sneak</code></td>
-    <td>Player can crouch (left Shift)</td>
+    <td>Player can crouch (check your Minecraft client config for the key)</td>
 </tr>
 <tr>
     <td><code>modifyworld.sprint</code></td>
-    <td>Player can sprint (double W tap)</td>
+    <td>Player can sprint (double tap your forward key)</td>
 </tr>
 <tr>
     <td><code>modifyworld.chat.private</code></td>
@@ -81,7 +81,7 @@ By default it look like:
 <tr>
     <td><code>modifyworld.bucket.empty.&lt;fluid&gt;</code></td>
     <td>Player can empty buckets.<br/>
-<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
+    <code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.fill.&lt;fluid&gt;</code></td>
@@ -100,16 +100,15 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.blocks.destroy.&lt;blockid&gt;</code></td>
-    <td>Player can break <code>&lt;blockid&gt;</code>. Also it's possible to specify <code>&lt;blockid&gt;</code> by name, example: <code>modifyworld.blocks.destroy.stone</code></td>
+    <td>Player can break <code>&lt;blockid&gt;</code>. It's also possible to specify <code>&lt;blockid&gt;</code> by name.  Example: <code>modifyworld.blocks.destroy.stone</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.place.&lt;blockid&gt;</code></td>
-    <td>Player can place <code>&lt;blockid&gt;</code>. 
-<b>NOTICE</b> This permission require <code>modifyworld.blocks.interact.&lt;blockid&gt;</code> to work properly.</td>
+    <td>Player can place <code>&lt;blockid&gt;</code>.  <b>NOTICE:</b> This permission requires <code>modifyworld.blocks.interact.&lt;blockid&gt;</code> to work properly.</td>
 </tr>
 <tr>
     <td><code>modifyworld.blocks.interact.&lt;blockid&gt;</code></td>
-    <td>Player can interact with <code>&lt;blockid&gt;</code> (use lever, press button, etc)</td>
+    <td>Player can interact with <code>&lt;blockid&gt;</code> (use levers, press buttons, etc.)</td>
 </tr>
 </table>
 
@@ -131,7 +130,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
-    <td>Player can held <code>&lt;itemid&gt;</code> in hand. You need <code>itemRestrictions: true</code> to make it work.</td>
+    <td>Player can hold <code>&lt;itemid&gt;</code> in hand.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
 </tr>
 </table>
 
@@ -159,7 +158,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.tame.&lt;entityName&gt;</code></td>
-    <td>Player can tame <code>&lt;entityName&gt;</code>. This permission won't give you ability to tame animals or mobs not provided by gameplay. This means what currently only <code>animal.wolf</code> would work.</td>
+    <td>Player can tame <code>&lt;entityName&gt;</code>. This permission won't give you ability to tame animals or mobs that are not normally tameable (no pet creepers).  Currently, this means only <code>animal.wolf</code> has any effect.</td>
 </tr>
 </table>
 
@@ -170,7 +169,7 @@ By default it look like:
     <th>Description</td>
 </tr>
 <tr>
-    <td colspan="2"><strong>Players and Wolfs</strong></td>
+    <td colspan="2"><strong>Players and Wolves</strong></td>
 </tr>
 <tr>
     <td><code>player.&lt;playerName&gt;</code></td>
@@ -205,7 +204,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>animal.chicken</code></td>
-    <td>Ko-ko-ko</td>
+    <td>cluck-cluck</td>
 </tr>
 <tr>
     <td><code>animal.sheep</code></td>
@@ -280,7 +279,7 @@ By default it look like:
 </tr>
 <tr>
     <td><code>modifyworld.vehicle.destroy</code></td>
-    <td>Player can damage vehicles</td>
+    <td>Player can damage vehicles (minecarts for example)</td>
 </tr>
 <tr>
     <td><code>modifyworld.vehicle.enter</code></td>
