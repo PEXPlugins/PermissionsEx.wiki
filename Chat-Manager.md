@@ -125,9 +125,7 @@ ChatManager also has time placeholders which are based on the php date() functio
 <table width="100%">
 <thead>
 <tr>
-  <th>&nbsp;</th>
-  <th>Description</th>
-  <th>&nbsp;</th>
+  <th>Code</th>
   <th>Description</th>
 </tr>
 </thead>
