@@ -1,36 +1,38 @@
 ### Migrate from Permissions 3.x
-To migrate from Permissions 3.x to PEX you should downgrade your configs to Permissions 2.x schema:  
+To migrate from Permissions 3.x to PEX you will need to convert your configs to a Permissions 2.x schema:  
 
-You should merge &lt;world&gt;/users.yml and &lt;world&gt;/groups.yml into one file &lt;world&gt;.yml  
-and put into plugins/Permissions/ directory.
+Basically, You should merge &lt;world&gt;/users.yml and &lt;world&gt;/groups.yml into one file &lt;world&gt;.yml  
+and save it into plugins/Permissions/ directory.
 
 After that you can migrate the same way as described in Permissions 2.x section.
 
 ### Migrate from Permissions 2.x
 
-type in console: 
+Run the following commands in the console:
 
-    pex backend p2compat
-    pex dump file permissions.yml
-    pex backend file
+1. <code>pex backend p2compat</code>
+1. <code>pex dump file permissions.yml</code>
+1. <code>pex backend file</code>
 
 Please make sure that everything was imported correctly using the <code>pex hierarchy</code> command.
 
-Thats all.
+### Migrate to a SQL backend
 
-### Migrate to sql backend execute the following in console:
+Run the following commands in the console:
 
-    pex backend p2compat
-    pex dump sql "permissions.sql"
+1. <code>pex backend p2compat</code>
+1. <code>pex dump sql "permissions.sql"</code>
 
-Upload this file to sql server manually, configure sql backend. After a successful import execute  
-<code>pex backend sql</code> command.
+Upload this file to your SQL server and configure the SQL backend entries in the config.yml as described in the 'MYSQL/SQL Backend configuration' section of the [[Configuration]] page.
+
+After a successful import, run from the console:
+<code>pex backend sql</code>
 
 Check if everything was correctly imported using the <code>pex hierarchy</code> command.
 
-Recommended: Use command <code>pex config "permissions.backend" sql</code>.
+Recommended: Use the <code>pex config "permissions.backend" sql</code> command to verify that the backend is using the SQL server.
 
-If you dont have the required permissions set up please migrate manually by changeing config node <code>permissions.backend</code> in conifg.yml to <code>sql</code>.  
+If you don't have the required permissions set up please migrate manually by changing the config node <code>permissions.backend</code> in config.yml to <code>sql</code>.  Again, see the SQL Backend configuration' section of the [[Configuration]] page for more information.
 
 ## Errors
 If you run the <code>pex backend p2compat</code> command and receive an error like this:
