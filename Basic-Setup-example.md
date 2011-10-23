@@ -115,6 +115,50 @@ Note: for this setp you have to create a virtual user or tell a friend to join y
   <li>if the player was another player check if every group is acting like it should (see checklist)</li>
 </ul>
 
+### File Backend
+For reference, following the tutorial above will result in the following permissions.yml file:
+<code>groups:
+    default:
+        default: true
+        options:
+            rank: '1000'
+        permissions:
+        - modifyworld.chat
+    Member:
+        prefix: '&0(&8M&7ember&0)&7 '
+        permissions:
+        - modifyworld.*
+        options:
+            rank: '900'
+    VIP:
+        prefix: '&0(&eVIP&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.monster.creeper
+        - modifyworld.*
+        options:
+            rank: '800'
+    Moderator:
+        prefix: '&0(&1Moderator&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.*
+        - modifyworld.*
+        options:
+            rank: '100'
+    Admins:
+        prefix: '&0(&4Admins&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.*
+        - '*'
+        options:
+            rank: '0'
+users:
+    AnotherPlayer:
+        group:
+        - default
+    YourPlayerName:
+        group:
+        - Admins</code>
+
 This concludes this tutorial. You may want to continue now with the [[Advanced Setup example]] where you will learn how to subgroup your groups.  
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
