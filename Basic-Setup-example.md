@@ -116,8 +116,8 @@ Note: for this setp you have to create a virtual user or tell a friend to join y
 </ul>
 
 ### File Backend
-For reference, following the tutorial above will result in the following permissions.yml file:
-<code>groups:
+For reference, following the tutorial above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
+<pre>groups:
     default:
         default: true
         options:
@@ -157,7 +157,7 @@ users:
         - default
     YourPlayerName:
         group:
-        - Admins</code>
+        - Admins</pre>
 
 This concludes this tutorial. You may want to continue now with the [[Advanced Setup example]] where you will learn how to subgroup your groups.  
 
