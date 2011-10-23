@@ -40,7 +40,7 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 </tr>
 <tr>
     <td><code>permissions.backends</code></td>
-    <td>The backends node holds all the information used in permissions.backend (see sql or [[Initial configuration#File backend configuration]]file backend section)</td>
+    <td>The backends node holds all the information used in permissions.backend (see the 'SQL backend configuration' or File backend configuration' section)</td>
 </tr>
 <tr>
     <td><code>permissions.backend</code></td>
