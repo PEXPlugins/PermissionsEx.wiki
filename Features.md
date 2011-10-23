@@ -2,7 +2,7 @@
 <ul>
 <li>Native SuperPermission support with no bridge needed!</li>
 <li>Multiple types of backends supported. Currently included backends: File (YAML) and SQL (MySQL, SQLite).  It's also possible to add your own.</li>
-<li>YAML backend, with a new config scheme design.  Now all user, groups and their permissions are stored in one file - permission.yml.  The file name used is adjustable as well. (see [[Configuration]])</li>
+<li>YAML backend, with a new config scheme design.  Now all user, groups and their permissions are stored in one file - permission.yml.  The file name used can be changed as well. (see [[Configuration]])</li>
 <li>SQL backend, most delicious.  Currently MySQL and SQLite is supported, but other DB-Servers (like Postgres) are possible.  PEX deploys the DB scheme (tables and initial data) automatically.  This means that you only need to provide data on how to connect to the database, everything else will PEX handle by itself.</li>
 <li>Flexible architecture and API - you can change a lot programmatically. (see [[Native API example]])</li>
 <li>Compatibility layer with TheYeti's Permissions (2.7.4) (implemented as a separate plugin).  Most plugins that use Permissions 2.x will also work with the PEX Compatibility Layer plugin. (see [[Migrate from Permissions]])</li>
