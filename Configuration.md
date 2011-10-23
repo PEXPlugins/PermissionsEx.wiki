@@ -30,10 +30,9 @@ All configuration options of PEX stored in **_config.yml_** file.  This is an ex
 </pre>
 
 ### Configuration file description table
-Unless specified, possible values are <code>true</code> or <code>false</code>.  Adding any entries in the default config that are not already in there need to be in the proper format and indentation.  For example:
-<pre>    modifyworld:
-        enable: true
-        itemRestrictions: true</pre>
+Unless specified, possible values are <code>true</code> or <code>false</code>.
+
+**Adding any entries in the default config that are not already in there need to be in the proper format and indentation.**
 <table width="100%">
 <tr>
     <th width="40%">Node</td>
