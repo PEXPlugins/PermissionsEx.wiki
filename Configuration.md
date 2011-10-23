@@ -40,15 +40,15 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 </tr>
 <tr>
     <td><code>permissions.backends</code></td>
-    <td>The backends node holds all information used in permissions.backend (see sql or file backend section)</td>
+    <td>The backends node holds all the information used in permissions.backend (see sql or [[Initial configuration#File backend configuration]]file backend section)</td>
 </tr>
 <tr>
     <td><code>permissions.backend</code></td>
-    <td>current selected backend. Possible values: <code>file</code> or <code>sql</code></td>
+    <td>Current selected backend. Possible values: <code>file</code> or <code>sql</code></td>
 </tr>
 <tr>
     <td><code>permissions.backends.p2compat.directory</code></td>
-    <td>Directory to look in for old Permissions files.  Used only when p2compat is enabled during conversion.  See [[Migrate from Permissions]] for more details.</td>
+    <td>Directory to look in for old Permissions files.  Used only when p2compat is enabled/installed during conversion.  See [[Migrate from Permissions]] for more details.</td>
 </tr>
 <tr>
     <td><code>permissions.superperms</code></td>
