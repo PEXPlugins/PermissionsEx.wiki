@@ -5,7 +5,7 @@ First of all, some background info.
 <ul>
 <li>You don't have to edit anything if you don't want to use the [[ModifyWorld]] and/or SQL backend</li>
 <li>If the previous argument matches your needs then skip right to the next section [[Commands]]</li>
-<li>After server restart configuration files would be automatically deployed by plugin.
+<li>After server restart, configuration files will be automatically deployed by plugin.
 Check <em>plugins/PermissionsEx/</em> directory.</li>
 </ul>
 </pre>
