@@ -11,33 +11,29 @@ Check <em>plugins/PermissionsEx/</em> directory.</li>
 </pre>
 
 ### Configuration file
-All configuration options of PEX stored in **_config.yml_** file, example structure:
+All configuration options of PEX stored in **_config.yml_** file.  This is an example structure of a default config:
 <pre>permissions:
     backends:
         file:
             file: permissions.yml
-        p2compat:
-            directory: plugins/Permissions
     backend: file
     superperms:
+        enable-wildcards: true
         disable-unmatched: false
         enable: true
-        matched-permissions: true
         debug: false
-        raw-permissions: true
+        compatibility-mode: false
     createUserRecords: false
     allowOps: false
     debug: false
     basedir: plugins\PermissionsEx
-    modifyworld:
-        enable: true
-        itemRestrictions: false
-    informplayers:
-        modifyworld: true
-        changes: true</pre>
+</pre>
 
 ### Configuration file description table
-Unless specified, possible values are <code>true</code> or <code>false</code>
+Unless specified, possible values are <code>true</code> or <code>false</code>.  Adding any entries in the default config that are not already in there need to be in the proper format and indentation.  For example:
+<pre>    modifyworld:
+        enable: true
+        itemRestrictions: true</pre>
 <table width="100%">
 <tr>
     <th width="40%">Node</td>
