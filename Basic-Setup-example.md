@@ -1,8 +1,3 @@
-<pre>
-If you have not already done so it is highly recommended that you have read all previous sections carefully.  
-In this Tutorial i'll not explain everything because you already should have the knowledge to do it by yourself.
-</pre>
-
 ### Preparations
 *   Install ([[Installation]]) and configure ([[Configuration]]) PermissionsEx
 *   Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
