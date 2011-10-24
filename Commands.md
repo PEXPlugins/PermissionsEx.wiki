@@ -1,4 +1,3 @@
-<pre>
 PEX provides a rich command system, which gives you the ability to control almost every aspect of PEX from the server console or while in game.
 
 Help plugin support is also implemented (if installed, of course). Just type /help PermissionsEx.
