@@ -36,6 +36,6 @@ Same thing for CityB.
 
 Now CityA and CityB can't interfere with each other or any other ladders you might want.
 
-See [[Basic Setup example]] or [[Advanced Setup example]] for more details.
+See [[Basic Permissions Setup]] or [[Advanced Permissions Setup]] for more details.
 
 <table width="100%"><tr><td>Previous: [[Commands]], Next: [[Chat-Manager]]</td></tr></table>
