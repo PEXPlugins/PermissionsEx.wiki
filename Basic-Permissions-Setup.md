@@ -41,7 +41,7 @@ Member -> VIP -> Moderator -> Admins
 <code>/pex group Moderator set rank 100</code>  
 <code>/pex group Admins set rank 0</code>  
 
-Rank 100 is now the highest promotion status. Be aware that you can't promote a user to your own group (in this exacmple Admins rank 0). This will prevent you from accidently promoting a user to Admins. If you wish to set his/her group to Admins then set it directly through command <code>/pex user PlayerName group set Admins</code>.  
+Rank 100 is now the highest promotion status.  Be aware that you can't promote a user to your own group (in this example, Admins, rank 0).  This will prevent you from accidentally promoting a user to Admins. If you wish to set his/her group to Admins then set it directly through command <code>/pex user PlayerName group set Admins</code>.  
 
 ### Add fancy prefixes!
 <code>/pex group Member prefix "&0(&8M&7ember&0)&7 "</code>  
