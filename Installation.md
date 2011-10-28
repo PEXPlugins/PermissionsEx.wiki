@@ -6,7 +6,7 @@
 *    Modifyworld.jar is the <a href="Modifyworld">Modifyworld</a> feature plugin, it's necessary if you are planning to use Modifyworld.
 *    ChatManager.jar is the <a href="Chat-Manager">ChatManager</a> feature plugin, it's necessary if you are planning to use ChatManager.
 
-PEX will automatically create the default configuration files.  You don't have to edit those generated config files unless you want to use the MySQL connector or you want to configure everything by hand.  See [[Configuration]] for further details.
+PEX will automatically create the default configuration files.  You don't have to edit those generated config files unless you want to use the MySQL connector or you want to configure everything by hand.  See [[Plugin Configuration]] for further details.
 
 **Please make sure that no other permission plugins are present or you will probably run into problems.**
 
