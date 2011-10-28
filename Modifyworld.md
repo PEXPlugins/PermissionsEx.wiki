@@ -4,11 +4,11 @@ If you enable <code>itemRestrictions</code> in your configuration as well, you w
 
 For example, a new player joins your server and you didn't notice it because you where afk.  With the right permissions configuration for ModifyWorld, they will be unable to do anything unless you promote or change their group!
 
-This section **requires** that you have **at least read the [[Basic Setup example]]**, which includes a basic structured group layout that allows the default group to only chat. 
+This section **requires** that you have **at least read the [[Basic Permissions Setup]]**, which includes a basic structured group layout that allows the default group to only chat. 
 
 By default, PEX doesn't restrict the default group.  This is by design.  You should change the default group according to your needs before using it to get used to the command layout.
 
-That said, take a look to the INDEX of the configurable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Configuration]] section.
+That said, take a look to the INDEX of the configurable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Plugin Configuration]] section.
 
 **Hints**
 
