@@ -23,7 +23,7 @@ Run the following commands in the console:
 1. <code>pex backend p2compat</code>
 1. <code>pex dump sql "permissions.sql"</code>
 
-Upload this file to your SQL server and configure the SQL backend entries in the config.yml as described in the 'MYSQL/SQL Backend configuration' section of the [[Configuration]] page.
+Upload this file to your SQL server and configure the SQL backend entries in the config.yml as described in the 'MYSQL/SQL Backend configuration' section of the [[Plugin Configuration]] page.
 
 After a successful import, run from the console:
 <code>pex backend sql</code>
@@ -32,7 +32,7 @@ Check if everything was correctly imported using the <code>pex hierarchy</code> 
 
 Recommended: Use the <code>pex config "permissions.backend" sql</code> command to verify that the backend is using the SQL server.
 
-If you don't have the required permissions set up please migrate manually by changing the config node <code>permissions.backend</code> in config.yml to <code>sql</code>.  Again, see the SQL Backend configuration' section of the [[Configuration]] page for more information.
+If you don't have the required permissions set up please migrate manually by changing the config node <code>permissions.backend</code> in config.yml to <code>sql</code>.  Again, see the SQL Backend configuration' section of the [[Plugin Configuration]] page for more information.
 
 ## Errors
 If you run the <code>pex backend p2compat</code> command and receive an error like this:
@@ -48,4 +48,4 @@ This will show the directory that PEX is looking for.  If it is listed as null o
 
 For example, <code>pex config permissions.backends.p2compat.directory plugins/Permissions</code> will tell the p2compat backend to look for a directory named Permissions in your plugin directory.
 
-<table width="100%"><tr><td>Previous: [[Advanced-Setup-example]], Next: [[Commands]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Advanced Permissions Setup]], Next: [[Commands]]</td></tr></table>
