@@ -16,8 +16,8 @@
 *   "Moderator" is a spererate group. This group has its own permissions and does not inherit any group. This prevents you from doing stuff like "Members" shouldn't be able to use teleport but "Moderators" should.
 (e.g. <code>-modifyworld.mobtarget.monster.creeper</code>)
 *   "Admins" are Superusers. They get a fancy prefix like "&0(&4Admins&0)&7 ".
-*   Remove <code>modifyworld.&#42;</code> permission from "default" group
-*   Add <code>modifyworld.chat</code> permission to "default" group
+*   **OPTIONAL**: Remove <code>modifyworld.&#42;</code> permission from "default" group
+*   **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "default" group
 *   Testing your environment
 
 ### Setup a basic and simple permissions infrastructure
@@ -50,6 +50,7 @@ Rank 100 is now the highest promotion status. Be aware that you can't promote a 
   
 ### Add permissions to each group
 If you not already have done so remove defaults modifyworld.&#42; permission.  If you have not enabled [[ModifyWorld]], the `modifyworld.*` lines can be skipped.
+
 <code>/pex group default remove modifyworld.&#42;</code>  
 <code>/pex group default add modifyworld.chat</code>  
 <code>/pex group Member add modifyworld.&#42;</code>  
