@@ -7,14 +7,14 @@ But PEX is more!  It offers different backends, powerful structured in-game comm
 This page should contain everything you need to use PermissionsEx.  If you have any questions feel free to join our channel #permissionsex on irc.esper.net
 
 ### Contents
-* [[Features]]  
+* [[Features]]
 * [[Installation]]
-* [[Configuration]] 
-* [[Basic Setup example]]  
-* [[Advanced Setup example]]  
-* [[Migrate from Permissions]]  
-* [[Commands]]
+* [[Migrate from Permissions]]
+* [[Configuration]]
+* [[Basic Setup example]]
+* [[Advanced Setup example]]
 * [[Ranks (Promotion and Demotion)]]
+* [[Commands]]
 * [[Chat Manager]]
-* [[Modifyworld]]  
-* [[Native API example]]  
+* [[Modifyworld]]
+* [[Native API example]]
