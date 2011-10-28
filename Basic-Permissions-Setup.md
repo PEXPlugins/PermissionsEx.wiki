@@ -1,6 +1,6 @@
 ### Preparations
 *   Install ([[Installation]]) and configure ([[Plugin Configuration]]) PermissionsEx
-*   Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
+*   **OPTIONAL**: Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
 *   Start your server instance
 *   Via console create a group called "Admins". Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
 *   Start your Minecraft client and connect to your server
@@ -49,7 +49,7 @@ Rank 100 is now the highest promotion status. Be aware that you can't promote a 
 <code>/pex group Admins prefix "&0(&4Admins&0)&7 "</code>  
   
 ### Add permissions to each group
-If you not already have done so remove defaults modifyworld.&#42; permission  
+If you not already have done so remove defaults modifyworld.&#42; permission.  If you have not enabled [[ModifyWorld]], the `modifyworld.*` lines can be skipped.
 <code>/pex group default remove modifyworld.&#42;</code>  
 <code>/pex group default add modifyworld.chat</code>  
 <code>/pex group Member add modifyworld.&#42;</code>  
