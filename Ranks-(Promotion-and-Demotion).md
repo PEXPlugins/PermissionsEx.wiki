@@ -26,7 +26,7 @@ For example, pretend you have two communities called CityA and CityB.
 
 Cities have own leader (Mayor), own officials (Sheriff), regular members (Citizen) and recruits (Recruit, the lowest rank).  Only Mayors should have the ability to promote or demote members.  For that we need two identical ladders "CityA" and "CityB".
 
-To setup ladders at first you need to create for each rank own group: CityA-Mayor, CityA-Sheriff, CityA-Member, and CityA-Recruit. Same thing for CityB.
+Ladders require a group for each rank.  For example: CityA-Mayor, CityA-Sheriff, CityA-Member, and CityA-Recruit.  Same thing for CityB.
 
 You can assign the ranks using the <code>pex group <group> rank <rank> <ladder></code> commands.  Example:  
 <code>pex group CityA-Major rank 100 CityA</code>  
