@@ -10,4 +10,4 @@ PEX will automatically create the default configuration files.  You don't have t
 
 **Please make sure that no other permission plugins are present or you will probably run into problems.**
 
-<table width="100%"><tr><td>Previous: [[Features]], Next: [[Configuration]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Features]], Next: [[Plugin Configuration]]</td></tr></table>
