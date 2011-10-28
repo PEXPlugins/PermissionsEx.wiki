@@ -238,4 +238,4 @@ and "permissions.backends.sql.uri" to something like "sqlite:databasename".
 
 After server restart/reload in your minecraft server directory (or where your CraftBukkit jar is located), a file named "_\<databasename\>.db_" will be created. **Do not remove this file accidentally, it is the database file.**
 
-<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Basic-Setup-example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Basic Permissions Setup]]</td></tr></table>
