@@ -157,4 +157,4 @@ This concludes this tutorial. You may want to continue now with the [[Advanced P
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
 
-<table width="100%"><tr><td>Previous: [[Configuration]], Next: [[Advanced Setup example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Plugin Configuration]], Next: [[Advanced Permissions Setup]]</td></tr></table>
