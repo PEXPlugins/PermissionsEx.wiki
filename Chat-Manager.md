@@ -36,7 +36,7 @@ global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 </tbody>
 </table>
 
-**NOTE: If you remove the &lt; and &gt; from the lines for the messages, the new message format must be in quotes as YAML can not parse the % characters.  `<%prefix%player%suffix> &e%message` becomes `"%prefix%player%suffix &e%message"`**
+**NOTE: If you remove the &lt; and &gt; from the lines for the messages, the new message format must be in quotes as YAML can not parse the % characters.  For example, `<%prefix%player%suffix> &e%message` becomes `"%prefix%player%suffix &e%message"`**
 
 ### User/Group options
 It's also possible to specify user/group specific settings.  For example, for only specific groups, you can enable Ranged Mode, change their chat range, or specify their message format. They are almost identical to Configuration properties.
