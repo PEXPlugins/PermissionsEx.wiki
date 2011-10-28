@@ -1,7 +1,9 @@
 # Initial Configuration  
-<pre>
+
 If you have successfully installed PEX you may want to know how to configure PEX.
+
 First of all, some background info.
+
 <ul>
 <li>You don't have to edit anything if you don't want to use the [[ModifyWorld]] and/or SQL backend</li>
 <li>If the previous argument matches your needs then skip right to the next section [[Commands]]</li>
