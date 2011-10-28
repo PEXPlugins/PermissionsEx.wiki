@@ -10,12 +10,11 @@
 ### Goals
 *   Setup a basic and simple permissions infrastructure
 *   Create additional groups: Member, VIP, Moderator
-*   "Default" is able to chat but cannot modify anything and doesnt have a prefix
-*   "Member" is Trusted group. Those players can modify the world and have a colored prefix "&0(&8M&7ember&0)&7 "
-*   "VIP" inherits "Member". Those players will have a prefix "&0(&eVIP&0)&7 ". You can add special attributes to this Group if you like  
-*   "Moderator" is a spererate group. This group has its own permissions and does not inherit any group. This prevents you from doing stuff like "Members" shouldn't be able to use teleport but "Moderators" should.
-(e.g. <code>-modifyworld.mobtarget.monster.creeper</code>)
-*   "Admins" are Superusers. They get a fancy prefix like "&0(&4Admins&0)&7 ".
+*   "Default" is able to chat but cannot modify anything and doesn't have a prefix
+*   "Member" is Trusted group.  Those players can modify the world and have a colored prefix "&0(&8M&7ember&0)&7 "
+*   "VIP" inherits "Member".  Those players will have a prefix "&0(&eVIP&0)&7 ".  You can add special attributes or permissions to this Group if you like.
+*   "Moderator" is a separate group.  This group has its own permissions and does not inherit any group.  This prevents you from doing stuff like "Members" shouldn't be able to use or have happen, but "Moderators" should.  (e.g. <code>-modifyworld.mobtarget.monster.creeper</code>)
+*   "Admins" are Superusers.  They get a fancy prefix like "&0(&4Admins&0)&7 ".
 *   **OPTIONAL**: Remove <code>modifyworld.&#42;</code> permission from "default" group
 *   **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "default" group
 *   Testing your environment
@@ -24,6 +23,8 @@
 If you haven't done this already create the "Admins" group via console with <code>pex group Admins create</code> and add "&#42;" permission to this group with <code>pex group Admins add "&#42;"</code>. Add yourself to this group with <code>pex user YourPlayerName group set Admins</code>.  
 
 Now connect to your server and create groups Member, VIP and Moderator.
+
+Note:  The following assumes that you are entering the commands from in-game.  All these commands can also be used from the console, just remove the / at the beginning of the line.
 
 ### Create additional groups: Member, VIP, Moderator
 <code>/pex group Member create</code>  
