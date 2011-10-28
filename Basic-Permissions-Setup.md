@@ -1,5 +1,5 @@
 ### Preparations
-*   Install ([[Installation]]) and configure ([[Configuration]]) PermissionsEx
+*   Install ([[Installation]]) and configure ([[Plugin Configuration]]) PermissionsEx
 *   Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
 *   Start your server instance
 *   Via console create a group called "Admins". Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
