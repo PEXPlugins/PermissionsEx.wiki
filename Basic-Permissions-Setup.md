@@ -20,7 +20,7 @@
 *   Testing your environment
 
 ### Setup a basic and simple permissions infrastructure
-If you haven't done this already create the "Admins" group via console with <code>pex group Admins create</code> and add "&#42;" permission to this group with <code>pex group Admins add "&#42;"</code>. Add yourself to this group with <code>pex user YourPlayerName group set Admins</code>.  
+Create the "Admins" group via the console with <code>pex group Admins create</code>, then add "&#42;" permission to this group with <code>pex group Admins add "&#42;"</code>.  Add yourself to this group with <code>pex user YourPlayerName group set Admins</code> as well.
 
 Now connect to your server and create groups Member, VIP and Moderator.
 
@@ -65,55 +65,52 @@ If you not already have done so remove defaults modifyworld.&#42; permission.  I
 Now test your environment and switch to your server console
 
 ### Testing your environment (Checklist)
-**Console**: <code>/pex user YourPlayerName group set default</code>
+<code>/pex user YourPlayerName group set default</code>
 <ul>
    <li>Check if you can chat</li>
-   <li>Check if the right prefix is shown in chatwindow</li>
+   <li>Check if the right prefix is shown in the chat window</li>
    <li>Try to destroy a block</li>
-   <li>Run into a creeper! (Don't be afraid he will not be able to target you, plus you cannot harm a creeper)</li>
+   <li>Run into a creeper! (Don't be afraid, it will not be able to target you, nor can you harm it)</li>
 </ul>
 
-**Console**: <code>/pex user YourPlayerName group set Member</code>
+<code>/pex user YourPlayerName group set Member</code>
 <ul>
   <li>Check if you can chat</li>
-  <li>Check if the right prefix is shown in chatwindow</li>
-  <li>Check if you can send private messages through /tell (if using CommandBook)</li>
+  <li>Check if the right prefix is shown in chat window</li>
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
 </ul>
 
-**Console**: <code>/pex user YourPlayerName group set VIP</code>
+<code>/pex user YourPlayerName group set VIP</code>
 <ul>
   <li>Check if you can chat</li>
-  <li>Check if the right prefix is shown in chatwindow</li>
-  <li>Check if you can send private messages through /tell (if using CommandBook)</li>
+  <li>Check if the right prefix is shown in chat window</li>
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
-  <li>Run into a creeper! (Don't be afraid he will not be able to target you, but you are able to damage em How unfair! :3)</li>
-  <li>Maybe you want let pay those creepers for destroing your house countless times ;)</li>
+  <li>Run into a creeper! (Don't be afraid, it will not be able to target you, but you are able to damage them.  How unfair! :3)</li>
+  <li>Time to "pay-back" those creepers for destroying your house countless times! ;)</li>
 </ul>
 
-**Console**: <code>/pex user YourPlayerName group set Admins</code>
+<code>/pex user YourPlayerName group set Admins</code>
 <ul>
   <li>Check if you can chat</li>
-  <li>Check if the right prefix is shown in chatwindow</li>
-  <li>Check if you can send private messages through /tell (if using CommandBook)</li>
+  <li>Check if the right prefix is shown in chat window</li>
   <li>Check if you can modify the world like breaking a block (outside your spawn area ^^)</li>
   <li>Check if you are now able to do everything</li>
   <li>Check if you will be targeted by any mobs (shouldn't work ^^)</li>
 </ul>
 
-Note: for this setp you have to create a virtual user or tell a friend to join your server.  
+Note: For this step, you will be creating a "virtual" user.  Or have a friend join the server and use them as the test subject (It's for Science!)
 
-**Console**: <code>/pex user AnotherPlayer group set default</code>
+<code>/pex user AnotherPlayer group set default</code>
 <ul>
-  <li>check if the promotion/demotion queue is working</li>
-  <li>execute in-game <code>/pex promote AnotherPlayer</code> as long as pex tells you "cannot promote AnotherPlayer" (you shouldn't be able to promote em to your group Admins), check rankorder</li>
-  <li>execute in-game <code>/pex demote AnotherPlayer</code> until he is in default group, check rankorder</li>
-  <li>if the player was virtual remove em afterwards with <code>/pex user AnotherPlayer delete</li>
-  <li>if the player was another player check if every group is acting like it should (see checklist)</li>
+  <li>Check if the promotion/demotion queue is working</li>
+  <li>Execute in-game <code>/pex promote AnotherPlayer</code> as long as pex tells you "cannot promote AnotherPlayer" (you shouldn't be able to promote em to your group Admins), check rankorder</li>
+  <li>Execute in-game <code>/pex demote AnotherPlayer</code> until they are in the default group, check rankorder</li>
+  <li>If the player was virtual, remove them afterwards with <code>/pex user AnotherPlayer delete</li> if you so desire.
+  <li>If the player was real, check every group to verify that it is working as it should (see the Goals list)</li>
 </ul>
 
 ### File Backend
-For reference, following the tutorial above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
+For reference, following the example above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
 <pre>groups:
     default:
         default: true
@@ -156,7 +153,7 @@ users:
         group:
         - Admins</pre>
 
-This concludes this tutorial. You may want to continue now with the [[Advanced Setup example]] where you will learn how to subgroup your groups.  
+This concludes this tutorial. You may want to continue now with the [[Advanced Permissions Setup]] example where you will learn how to subgroup your groups.  
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
 
