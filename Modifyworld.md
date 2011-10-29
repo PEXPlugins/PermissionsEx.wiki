@@ -20,6 +20,7 @@ That said, take a look to the INDEX of the configurable modifyworld restriction 
 
 * Thanks to Bukkit user @Tang we where notified about one issue with modifyworld.blocks.place.&lt;blockid&gt;:  If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
 node for the user he should be allowed to place blocks onto or just all by using the wildcard char "modifyworld.blocks.interact.&#42;" or the user cannot place blocks on ground even if he has the right to place a block.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
+* In some situations where you are allowing only certain interactions, placements, etc, the allow nodes need to have the item id **AND** the item name for it to work.  Example:  - modifyworld.blocks.interact.54 will not work, but  - modifyworld.blocks.interact.(54|chest) will (or you can use two separate lines, one for 54 and one for chest).  This behavior will hopefully be changed in the next release.
 
 * <b>Modifyworld is disabled by default.</b>  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 
