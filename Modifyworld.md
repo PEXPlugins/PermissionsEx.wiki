@@ -37,16 +37,62 @@ Modifyworld configuration are stored in plugins/Modifyworld/config.yml
  
 An example default ModifyWorld config file:  
 
-<pre>    enable: false
-    informPlayers: false
-    whitelist: false
-    itemRestrictions: false
-    messages:
-        prohibitedItem: You have prohibited item "%s".
-        whitelistMessage: You are not allowed to join this server. Goodbye!
-        permissionDenied: Sorry, you don't have enough permissions</pre>
+<pre>enable: false
+informPlayers: true
+whitelist: false
+itemRestrictions: true
+messages:
+    prohibitedItem: You have prohibited item "%s".
+    whitelistMessage: You are not allowed to join this server. Goodbye!
+    permissionDenied: Sorry, you don't have enough permissions
+whitelist: false
+</pre>
 
-//@TODO make nodes descriptions
+### Configuration properties
+<table width="100%">
+<thead>
+<tr>
+  <th width="20%">Property</th><th>Default Value</th><th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>informPlayers</td>
+  <td>false</td>
+  <td>Informs players if/when their permissions change</td>
+</tr>
+<tr>
+  <td>enable</td>
+  <td>false</td>
+  <td>Enables or disables ModifyWorld</td>
+</tr>
+<tr>
+  <td>itemRestrictions</td>
+  <td>false</td>
+  <td>Enable/disable item restrictions.  If this is enabled, items not configured to be allowed will be removed from the players inventory as soon as they attempt to hold it</td>
+</tr>
+<tr>
+  <td>messages.prohibitedItem</td>
+  <td>You have prohibited item "%s".</td>
+  <td>Message sent to players who have disallowed item(s)</td>
+</tr>
+<tr>
+  <td>messages.whitelistMessage</td>
+  <td>You are not allowed to join this server. Goodbye!</td>
+  <td>Message sent to clients not on the whitelist</td>
+</tr>
+<tr>
+  <td>messages.permissionDenied</td>
+  <td>Sorry, you don't have enough permissions</td>
+  <td>What is sent to players trying to do something they are not allowed to</td>
+</tr>
+<tr>
+  <td>whitelist</td>
+  <td>false</td>
+  <td>Enable/disable the whitelisting feature</td>
+</tr>
+</tbody>
+</table>
 
 ## Generic <a name="Generic"></a> <a href="#Index">(top)</a>
 <table width="100%">
