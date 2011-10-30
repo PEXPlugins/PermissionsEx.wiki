@@ -153,6 +153,72 @@ users:
         group:
         - Admins</pre>
 
+And this is how the file looks to PEX after being parsed.  **Use an on-line YAML checker to verify your permissions file looks similar.  If it does not, PEX will not work as expected and may throw all kinds of exception errors!**
+<pre>{
+  "users": {
+    "AnotherPlayer": {
+      "group": [
+        "default"
+      ]
+    }, 
+    "YourPlayerName": {
+      "group": [
+        "Admins"
+      ]
+    }
+  }, 
+  "groups": {
+    "default": {
+      "default": true, 
+      "options": {
+        "rank": "1000"
+      }, 
+      "permissions": [
+        "modifyworld.chat"
+      ]
+    }, 
+    "Member": {
+      "prefix": "&0(&8M&7ember&0)&7 ", 
+      "options": {
+        "rank": "900"
+      }, 
+      "permissions": [
+        "modifyworld.*"
+      ]
+    }, 
+    "VIP": {
+      "prefix": "&0(&eVIP&0)&7 ", 
+      "options": {
+        "rank": "800"
+      }, 
+      "permissions": [
+        "-modifyworld.mobtarget.monster.creeper", 
+        "modifyworld.*"
+      ]
+    }, 
+    "Moderator": {
+      "prefix": "&0(&1Moderator&0)&7 ", 
+      "options": {
+        "rank": "100"
+      }, 
+      "permissions": [
+        "-modifyworld.mobtarget.*", 
+        "modifyworld.*"
+      ]
+    }, 
+    "Admins": {
+      "prefix": "&0(&4Admins&0)&7 ", 
+      "options": {
+        "rank": "0"
+      }, 
+      "permissions": [
+        "-modifyworld.mobtarget.*", 
+        "*"
+      ]
+    }
+  }
+}</pre>
+
 This concludes this tutorial. You may want to continue now with the [[Advanced Permissions Setup]] example where you will learn how to subgroup your groups.  
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
