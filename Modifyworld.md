@@ -304,6 +304,10 @@ whitelist: false
     <td>Damage from fire over time.</td>
 </tr>
 <tr>
+    <td><code>blockexplosion</code></td>
+    <td>Damage from TNT explosion.</td>
+</tr>
+<tr>
     <td><code>projectile.arrow</code></td>
     <td>Arrows shot at player</td>
 </tr>
