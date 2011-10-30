@@ -122,6 +122,111 @@ users:
     YourPlayerName:
         group:
         - Admins</pre>
+And this is how the file looks to PEX after being parsed.  **Use an on-line YAML checker to verify your permissions file looks similar.  If it does not, PEX will not work as expected and may throw all kinds of exception errors!**
+<pre>{
+  "users": {
+    "AnotherPlayer": {
+      "group": [
+        "default"
+      ]
+    }, 
+    "YourPlayerName": {
+      "group": [
+        "Admins"
+      ]
+    }
+  }, 
+  "groups": {
+    "Member": {
+      "prefix": "&0(&8M&7ember&0)&7 ", 
+      "options": {
+        "rank": "900"
+      }, 
+      "permissions": [
+        "modifyworld.*"
+      ]
+    }, 
+    "VIPAreaCitizen": {
+      "options": {
+        "rank": "850"
+      }, 
+      "inheritance": [
+        "VIP"
+      ]
+    }, 
+    "VIPAreaOwner": {
+      "options": {
+        "rank": "820"
+      }, 
+      "inheritance": [
+        "VIP"
+      ]
+    }, 
+    "default": {
+      "default": true, 
+      "options": {
+        "rank": "1000"
+      }, 
+      "permissions": [
+        "modifyworld.chat"
+      ]
+    }, 
+    "VIP": {
+      "prefix": "&0(&eVIP&0)&7 ", 
+      "options": {
+        "rank": "800"
+      }, 
+      "permissions": [
+        "-modifyworld.mobtarget.monster.creeper", 
+        "modifyworld.*"
+      ]
+    }, 
+    "Moderator": {
+      "prefix": "&0(&1Moderator&0)&7 ", 
+      "options": {
+        "rank": "100"
+      }, 
+      "permissions": [
+        "-modifyworld.mobtarget.*", 
+        "modifyworld.*"
+      ]
+    }, 
+    "Admins": {
+      "prefix": "&0(&4Admins&0)&7 ", 
+      "options": {
+        "rank": "0"
+      }, 
+      "permissions": [
+        "-modifyworld.mobtarget.*", 
+        "*"
+      ]
+    }, 
+    "VIPAreaBuilder": {
+      "options": {
+        "rank": "840"
+      }, 
+      "inheritance": [
+        "VIP"
+      ]
+    }, 
+    "VIPAreaMod": {
+      "options": {
+        "rank": "830"
+      }, 
+      "inheritance": [
+        "VIP"
+      ]
+    }, 
+    "VIPArea": {
+      "options": {
+        "rank": "810"
+      }, 
+      "inheritance": [
+        "VIP"
+      ]
+    }
+  }
+}</pre>
 
 If you have any further questions that isn't included in the next section, feel free to ask in #permissionsex on esper.net
 
