@@ -308,7 +308,7 @@ Specify [world] to list the users permission for a single world</td>
 <tr>
     <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
     <td>permissions.manage.groups.permissions</td>
-    <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Specify [world] if the option should be set only in [world]</td>
+    <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] if the option should be set only in [world]</td>
 </tr>
 </table>
 
