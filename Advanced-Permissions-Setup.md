@@ -89,7 +89,7 @@ Here is the new version of the permissions.yml after using the above commands.  
         - -modifyworld.mobtarget.*
         - '*'
         options:
-            rank: '0'
+            rank: '1'
     VIPArea:
         inheritance:
         - VIP
