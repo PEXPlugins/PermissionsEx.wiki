@@ -2,6 +2,8 @@ The promotion system is based on group ranks.  The higher the number assigned to
 
 Use _/pex promote \<user\>_ and _/pex demote \<user\>_ to quickly modify your user's permissions.
 
+Ranks are a special option; they cannot be less than 1. A rank can be cleared by setting it to 0.
+
 Example permissions.yml output:
 
 <pre>groups:
@@ -17,7 +19,7 @@ Example permissions.yml output:
                 rank: '100'
         admin:
             options:
-                rank: '0'</pre>
+                rank: '1'</pre>
 
 ## Ranking ladders
 Ranking ladders are kind of ranking spaces. This allow you to have separate communities.
