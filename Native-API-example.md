@@ -8,7 +8,7 @@ if(Bukkit.getServer().getPluginManager().isPluginEnabled("PermissionsEx")){
     if(permissions.has(player, "yourplugin.permission")){
     // yay!
     } else {
-    // houston, we have a problems :)
+    // houston, we have a problem :)
     }
 } else {
    Logger.getLogger("Minecraft").warning("PermissionsEx plugin are not found.");
