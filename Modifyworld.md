@@ -47,6 +47,10 @@ messages:
     whitelistMessage: You are not allowed to join this server. Goodbye!
     permissionDenied: Sorry, you don't have enough permissions
 whitelist: false
+use-material-names: true
+check-metadata: true
+drop-restricted-item: false
+item-use-check: false
 </pre>
 
 ### Configuration properties
