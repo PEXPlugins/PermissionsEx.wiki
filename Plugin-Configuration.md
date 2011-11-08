@@ -69,10 +69,6 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
     <td>Enable/disable parent node emulation. This will allow to use parent nodes defined by plugins.</td>
 </tr>
 <tr>
-    <td><code>permissions.superperms.enable</code></td>
-    <td>Enable/disable SuperPermissions support</td>
-</tr>
-<tr>
     <td><code>permissions.createUserRecords</code></td>
     <td>Automatically adds users to the default groups that are not already in the permissions.yml file.
 </tr>
@@ -174,7 +170,7 @@ If the same player tried to open a chest (data value 54), the <code>modifyworld.
 
 However, if the two lines were reversed (<code>modifyworld.*</code> came **before** the <code>-modifyworld.blocks.interact.23</code>), the player would be allowed to open the dispenser as <code>modifyworld.*</code> is the first line to satisfy the permissions search PEX has done.
 
-_**There can only be one default group set to true! All playerName's or GroupName's are case-sensitive.**_
+_**There can only be one default group set to true! All player names and group names are case-sensitive.**_
 
 ### SQL backend configuration
 
@@ -191,10 +187,10 @@ SQL backend configuration nodes are inside <code>permissions.backend.sql</code>
     <td>uri</td>
     <td>Database connection string (the DSN) is very driver specific.  For example, MySQL would be like this: <code>mysql://&lt;hostname&gt;/&lt;database&gt;</code</td></tr>
 <tr>
-  <td>user</td><td>Database user name.  If the database doesn't require username you can just remove this option.</td>
+  <td>user</td><td>Database user name.  If database doesn't require a username you can just remove this option.</td>
 </tr>
 <tr>
-  <td>password</td><td>Database password for specified user. If database doesn't require username you can just remove this option.</td>
+  <td>password</td><td>Database password for specified user. If database doesn't require a username you can just remove this option.</td>
 </tr>
 </table>
 
@@ -215,7 +211,7 @@ You may need to change the hostname, database name, database username and passwo
 
 PEX will automatically create the database tables and initial groups and permissions on startup if they are not already present.
 
-**Do not delete initial data if you are not 100% sure what you are doing.**
+**Do not delete the initial data if you are not 100% sure of what you are doing.**
 
 #### SQLite
 SQLite configuration is almost the same as mentioned in the SQL section, but there are a few differences:
