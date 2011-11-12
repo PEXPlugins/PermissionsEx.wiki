@@ -139,6 +139,10 @@ item-use-check: false
     <td>Player can fill buckets<br/>
 <code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
 </tr>
+<tr>
+    <td><code>modifyworld.digestion</code></td>
+    <td>Allows players' energy bar to deplete. A popular application of this would be to do    -modifyworld.digestion to disable energy consumption whilst still enabling modifyworld.*</td>
+</tr>
 </table>
 
 ## Blocks <a name="Blocks"></a> <a href="#Index">(top)</a>
