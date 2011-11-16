@@ -69,8 +69,11 @@ If not specified than values from configuration file would be used.
 
 ### Permissions
 ChatManager also has a few permissions:
-<table width="50%">
-<thead><tr><th width="40%">Permission</th><th>Description</th></tr></thead>
+<thead>
+<tr>
+    <th>Permission</th><th>Description</th>
+</tr>
+</thead>
 <tbody>
 <tr>
   <td>chatmanager.chat.global</td>
