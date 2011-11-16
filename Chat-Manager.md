@@ -41,7 +41,7 @@ global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 ### User/Group options
 It's also possible to specify user/group specific settings.  For example, for only specific groups, you can enable Ranged Mode, change their chat range, or specify their message format. They are almost identical to Configuration properties.
 If not specified than values from configuration file would be used.
-
+<table width="100%">
 <thead>
 <tr>
   <th>Option</th><th>Description</th>
@@ -69,6 +69,7 @@ If not specified than values from configuration file would be used.
 
 ### Permissions
 ChatManager also has a few permissions:
+<table width="100%">
 <thead>
 <tr>
     <th>Permission</th><th>Description</th>
