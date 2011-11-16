@@ -42,8 +42,11 @@ global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 It's also possible to specify user/group specific settings.  For example, for only specific groups, you can enable Ranged Mode, change their chat range, or specify their message format. They are almost identical to Configuration properties.
 If not specified than values from configuration file would be used.
 
-<table width="50%">
-<thead><tr><th width="40%">Option</th><th>Description</th></tr></thead>
+<thead>
+<tr>
+  <th>Option</th><th>Description</th>
+</tr>
+</thead>
 <tbody>
 <tr>
   <td>force-ranged-mode</td>
