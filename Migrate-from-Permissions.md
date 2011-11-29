@@ -10,6 +10,7 @@ After that you can migrate the same way as described in Permissions 2.x section.
 
 Run the following commands in the console:
 
+1. <code>pex config permissions.backends.p2compat.directory plugins/Permissions</code>  (Or wherever your Permissions plugin lives)
 1. <code>pex backend p2compat</code>
 1. <code>pex dump file permissions.yml</code>
 1. <code>pex backend file</code>
