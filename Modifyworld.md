@@ -96,6 +96,11 @@ item-use-check: false
   <td>false</td>
   <td>Enable/disable the whitelisting feature</td>
 </tr>
+<tr>
+  <td>use-material-names</td>
+  <td>true</td>
+  <td>If true, modifyworld will use item names (dirt) instead of item numbers (3) when checking the permission nodes</td>
+</tr>
 </tbody>
 </table>
 
