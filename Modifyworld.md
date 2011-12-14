@@ -193,7 +193,7 @@ item-use-check: false
     <td>Player can hold <code>&lt;itemid&gt;</code> in hand.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
 </tr>
 <tr>
-    <td><code>modifyworld.items.use.&lt;itemid&gt;</code></td>
+    <td><code>modifyworld.item.use.&lt;itemid&gt;</code></td>
     <td>Player can use <code>&lt;itemid&gt;</code>.  <code>item-use-check: true</code> need to be set for this to work.</td>
 </tr>
 </table>
