@@ -120,11 +120,11 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>modifyworld.sneak</code></td>
-    <td>Player can crouch (check your Minecraft client config for the key)</td>
+    <td>Player can crouch (check your Minecraft client config for the key) <b><i>NOTE: Per http://github.com/t3hk0d3/PermissionsEx/issues/78, the node is here but it doesn't not work due to a lack of support in Bukkit</b></i></td>
 </tr>
 <tr>
     <td><code>modifyworld.sprint</code></td>
-    <td>Player can sprint (double tap your forward key) <b><i>NOTE: Per https://github.com/t3hk0d3/PermissionsEx/issues/78, the node is here but it doesn't not work due to a lack of support in Bukkit</b></i></td>
+    <td>Player can sprint (double tap your forward key) <b><i>NOTE: Per http://github.com/t3hk0d3/PermissionsEx/issues/78, the node is here but it doesn't not work due to a lack of support in Bukkit</b></i></td>
 </tr>
 <tr>
     <td><code>modifyworld.chat.private</code></td>
