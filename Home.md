@@ -18,3 +18,4 @@ This page should contain everything you need to use PermissionsEx.  If you have 
 * [[Chat Manager]]
 * [[Modifyworld]]
 * [[Native API example]]
+* [[Troubleshooting and FAQ]]
