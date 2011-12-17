@@ -8,7 +8,9 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
 </pre>
+
 ## Contents <a name="wiki-index"></a>
+
 * <a href="#utility-commands">Utility commands</a>
 * <a href="#world-management">World-inheritance management</a>
 * <a href="#user-commands">User commands</a>
@@ -159,14 +161,14 @@ Specify [world] to list the users permission for a single world</td>
     <td>Remove &lt;permission&gt; from &lt;user&gt;. Specify [world] to remove permission only from [world]</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt; timed add &lt;permission&gt; <lifetime in seconds> [world]</td>
+    <td>pex user &lt;user&gt; timed add &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
     <td>permissions.manage.users.permissions.timed</td>
-    <td>Add timed &lt;permission&gt; to &lt;user&gt; for <lifetime in seconds> in [world] <code></td>
+    <td>Add timed &lt;permission&gt; to &lt;user&gt; for &lt;lifetime in seconds&gt; in [world] <code></td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt; timed remove &lt;permission&gt; <lifetime in seconds> [world]</td>
+    <td>pex user &lt;user&gt; timed remove &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
     <td>permissions.manage.users.permissions.timed</td>
-    <td>Remove timed &lt;permission&gt; from &lt;user&gt; for <lifetime in seconds> in [world]</td>
+    <td>Remove timed &lt;permission&gt; from &lt;user&gt; for &lt;lifetime in seconds&gt; in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
