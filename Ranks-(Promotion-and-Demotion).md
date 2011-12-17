@@ -37,7 +37,24 @@ You can assign the ranks using the <code>pex group <group> rank <rank> <ladder><
 Same thing for CityB.
 
 Now CityA and CityB can't interfere with each other or any other ladders you might want.
-
+<pre>
+groups:
+    CityA-Major:
+        options:
+            rank: '100'
+            rank-ladder: CityA
+    CityB-Major:
+        options:
+            rank: '100'
+            rank-ladder: CityB
+    CityA-Sheriff:
+        options:
+            rank: '200'
+            rank-ladder: CityA
+    CityB-Sheriff:
+        options:
+            rank: '200'
+            rank-ladder: CityB</pre>
 See [[Basic Permissions Setup]] or [[Advanced Permissions Setup]] for more details.
 
 <table width="100%"><tr><td>Previous: [[Commands]], Next: [[Chat-Manager]]</td></tr></table>
