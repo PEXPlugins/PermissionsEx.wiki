@@ -318,11 +318,11 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>lava</code></td>
-    <td>Lava damage</td>
+    <td>Lava damage. Add firetick too for full protection.</td>
 </tr>
 <tr>
     <td><code>firetick</code></td>
-    <td>Damage from fire over time.</td>
+    <td>Damage from touching fire (or after stepping into lava) over time.</td>
 </tr>
 <tr>
     <td><code>blockexplosion</code></td>
