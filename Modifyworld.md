@@ -317,6 +317,10 @@ item-use-check: false
     <td>Initial fire damage</td>
 </tr>
 <tr>
+    <td><code>lava</code></td>
+    <td>Lava damage</td>
+</tr>
+<tr>
     <td><code>firetick</code></td>
     <td>Damage from fire over time.</td>
 </tr>
