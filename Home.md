@@ -12,7 +12,7 @@ This page should contain everything you need to use PermissionsEx.  If you have 
 * [[Migrate from Permissions]]
 * [[Plugin Configuration]]
 * [[Basic Permissions Setup]]
-* [[Advanced Permissions Setup]]
+* [[Advanced Permissions Setup (Inheritance)]]
 * [[Ranks (Promotion and Demotion)]]
 * [[Commands]]
 * [[Chat Manager]]
