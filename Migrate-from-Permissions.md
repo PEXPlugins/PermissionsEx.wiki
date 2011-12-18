@@ -49,4 +49,4 @@ This will show the directory that PEX is looking for.  If it is listed as null o
 
 For example, <code>pex config permissions.backends.p2compat.directory plugins/Permissions</code> will tell the p2compat backend to look for a directory named Permissions in your plugin directory.
 
-<table width="100%"><tr><td>Previous: [[Advanced Permissions Setup]], Next: [[Commands]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Advanced Permissions Setup (Inheritance)]], Next: [[Commands]]</td></tr></table>
