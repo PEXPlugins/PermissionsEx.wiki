@@ -6,8 +6,8 @@ This tutorial requires that you have successfully completed the [[Basic Permissi
 * Setup an Advanced PermissionsEx environment
 * Make use of subgrouping
 
-### What is subgrouping?
-In the [[Basic Permissions Setup]] we have learned how to setup simple groups. Now we want to have multiple main groups that will contain all needed permissions (PermissionHolders). All childrens (subgroups) will have additional rights depending on their needs.
+### What is subgrouping, AKA inheritance?
+In the [[Basic Permissions Setup]] we have learned how to setup simple groups. Now we want to have multiple main groups that will contain all needed permissions (PermissionHolders). All children (subgroups) will have additional rights depending on their needs.
 
 ### What do we need?
 We make use of the [[Ranks (Promotion and Demotion)]]-System and [[Commands]] section.  The purpose of setting three digit rank numbers was because we can now apply higher rank numbers to the parents children (highest rank number means lowest rank)
@@ -52,7 +52,24 @@ Now that you have a group called "VIPArea" with rank 810, the promotion queue wi
 
 This is easy to use with <code>/pex promote VIPPlayerName</code> or <code>/pex demote VIPPlayerName</code>
 
-This concludes the Advanced PermissionsEx Setup tutorial.  
+### Important Note When Using a File Backend Configuration
+When PEX evaluates permissions, it will evaluate the current group permissions first before permissions that have been inherited from parent groups.  For example, consider this group setting:
+<pre>    Moderator:
+        prefix: '&0(&1Moderator&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.*
+        - modifyworld.*
+        options:
+            rank: '100'
+    Admins:
+        prefix: '&0(&4Admins&0)&7 '
+        inheritance:
+        - Moderator
+        permissions:
+        - '*'</pre>
+Place a player in the admins group and have a creeper attempt to target them (modifyworld.mobtarget.monster.creeper).  PEX and modifyworld will check for the node and find * first as the player is a member of the admins group, which has the * node (match everything).  Per the file backend notes on the [[Plugin Configuration]] page, PEX will find the first matching node (*) and stop there, never finding the -modifyworld.mobtarget.* node.
+
+This concludes the Advanced PermissionsEx Setup (Inheritance) tutorial.  
 
 ### File Backend
 Here is the new version of the permissions.yml after using the above commands.  Again, note the capitalization and indentation of the various headings.
