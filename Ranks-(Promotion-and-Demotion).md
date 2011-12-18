@@ -55,6 +55,6 @@ groups:
         options:
             rank: '200'
             rank-ladder: CityB</pre>
-See [[Basic Permissions Setup]] or [[Advanced Permissions Setup]] for more details.
+See [[Basic Permissions Setup]] or [[Advanced Permissions Setup (Inheritance)]] for more details.
 
 <table width="100%"><tr><td>Previous: [[Commands]], Next: [[Chat-Manager]]</td></tr></table>
