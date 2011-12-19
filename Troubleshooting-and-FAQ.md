@@ -9,6 +9,7 @@ Start with the page http://wiki.bukkit.org/Setting_up_a_server, or check with yo
 
 ## PEX denies access to a node that is in the correct group
 (Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
+
 When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
 <pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
 Sporadisk's permissions:
