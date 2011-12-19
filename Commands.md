@@ -337,14 +337,14 @@ Specify [world] to list the users permission for a single world</td>
     <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
-    <td>pex promote &lt;user&gt; [ladder]</td>
-    <td>permissions.user.promote.&lt;ladder&gt;</td>
-    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified, the default ladder will be used.</td>
+    <td>pex promote &lt;user&gt; &lt;ladder&gt;</td>
+    <td>permissions.user.promote.&lt;ladder&gt; (if there is only one ladder, it will be named default)</td>
+    <td>Promote &lt;user&gt; on &lt;ladder&gt;. If &lt;ladder&gt; is not specified, the default ladder (named default) will be used.</td>
 </tr>
 <tr>
-    <td>pex demote &lt;user&gt; [ladder]</td>
-    <td>permissions.user.demote.&lt;ladder&gt;</td>
-    <td>Promote &lt;user&gt; on [ladder]. If [ladder] is not specified, the default ladder will be used.</td>
+    <td>pex demote &lt;user&gt; &lt;ladder&gt; </td>
+    <td>permissions.user.demote.&lt;ladder&gt; (if there is only one ladder, it will be named default)</td>
+    <td>Promote &lt;user&gt; on &lt;ladder&gt;. If &lt;ladder&gt; is not specified, the default ladder (named default) will be used.</td>
 </tr>
 </table>
 
