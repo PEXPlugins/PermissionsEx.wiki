@@ -70,7 +70,7 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 </tr>
 <tr>
     <td><code>permissions.createUserRecords</code></td>
-    <td>Automatically adds users to the default groups that are not already in the permissions.yml file.
+    <td>Automatically adds users to the permissions settings if they are not already listed and assigns them to the default group.</td>
 </tr>
 <tr>
     <td><code>permissions.allowOps</code></td>
