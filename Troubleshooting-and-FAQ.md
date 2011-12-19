@@ -7,6 +7,15 @@ There is nothing special about a minecraft server host.  You can quite easily se
 
 Start with the page http://wiki.bukkit.org/Setting_up_a_server, or check with your favorite search engine for further instructions.
 
+## PEX denies access to a node that is in the correct group
+(Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
+When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
+<pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
+Sporadisk's permissions:
+   multiverse.access.Kelewan</pre>
+
+This means that permission configs with uppercase characters that worked in other plugins, or in PEX versions prior to 1.16, are now unable to be matched.  The fix/workaround is to make all the nodes in your permissions settings lowercase.
+
 ## Asking For Help
 The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
