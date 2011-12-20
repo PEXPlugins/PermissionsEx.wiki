@@ -120,59 +120,64 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 ## User's permission management <a name="wiki-users-permission-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
+    <td>pex user</td>
+    <td>permissions.manage.users</td>
+    <td>List the registered users</td>
+</tr>
+<tr>
+    <td>pex user &lt;user&gt;</td>
+    <td>permissions.manage.users.permissions.&lt;user&gt;</td>
+    <td>List the permissions for &lt;user&gt;  (alias  to <code>user &lt;user&gt; list</code>)</td>
+</tr>
+<tr>
     <th width="35%">Command</td>
     <th width="25%">Permission</td>
     <th>Description</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; prefix [newprefix]</td>
-    <td>permissions.manage.users</td>
+    <td>permissions.manage.users.prefix.&lt;user&gt;</td>
     <td>Get or set the prefix for &lt;user&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; suffix [newsuffix]</td>
-    <td>permissions.manage.users</td>
+    <td>permissions.manage.users.suffix.&lt;user&gt;</td>
     <td>Get or set the suffix for &lt;user&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; delete</td>
-    <td>permissions.manage.users</td>
+    <td>permissions.manage.users.&lt;user&gt;</td>
     <td>Remove &lt;user&gt; from the permissions file</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; list [world]</td>
-    <td>permissions.manage.users.permissions</td>
+    <td>permissions.manage.users.permissions.&lt;user&gt;</td>
     <td>List the permissions for &lt;user&gt; .  Shows the permissions assigned to the user directly as well as those assigned via the group the user is a member of.<br>
 Specify [world] to list the users permission for a single world</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt;</td>
-    <td>permissions.manage.users.permissions</td>
-    <td>List the permissions for &lt;user&gt;  (alias  to <code>user &lt;user&gt; list</code>)</td>
-</tr>
-<tr>
     <td>pex user &lt;user&gt; add &lt;permission&gt; [world]</td>
-    <td>permissions.manage.users.permissions</td>
+    <td>permissions.manage.users.permissions.&lt;user&gt;</td>
     <td>Add &lt;permission&gt; to &lt;user&gt;. Specify [world] to grant/deny permission only in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; remove &lt;permission&gt; [world]</td>
-    <td>permissions.manage.users.permissions</td>
+    <td>permissions.manage.users.permissions.&lt;user&gt;</td>
     <td>Remove &lt;permission&gt; from &lt;user&gt;. Specify [world] to remove permission only from [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; timed add &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
-    <td>permissions.manage.users.permissions.timed</td>
+    <td>permissions.manage.users.permissions.timed.&lt;user&gt;</td>
     <td>Add timed &lt;permission&gt; to &lt;user&gt; for &lt;lifetime in seconds&gt; in [world] <code></td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; timed remove &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
-    <td>permissions.manage.users.permissions.timed</td>
+    <td>permissions.manage.users.permissions.timed.&lt;user&gt;</td>
     <td>Remove timed &lt;permission&gt; from &lt;user&gt; for &lt;lifetime in seconds&gt; in [world]</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
-    <td>permissions.manage.users.permissions</td>
+    <td>permissions.manage.users.permissions.&lt;user&gt;</td>
     <td>Set &lt;option&gt; to &lt;value&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] to set &lt;option&gt; only in [world]</td>
 </tr>
 </table>
