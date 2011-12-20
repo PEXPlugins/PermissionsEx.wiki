@@ -238,83 +238,83 @@ Specify [world] to list the users permission for a single world</td>
     <th>Description</td>
 </tr>
 <tr>
-    <td>pex groups list</td>
-    <td>permissions.manage.groups</td>
-    <td>List all registered groups</td>
+    <td>pex group</td>
+    <td>permissions.manage.groups.list</td>
+    <td>List all registered groups (alias to <code>groups list</code>)</td>
 </tr>
 <tr>
     <td>pex groups</td>
-    <td>permissions.manage.groups</td>
+    <td>permissions.manage.groups.list</td>
     <td>List all registered groups (alias to <code>groups list</code>)</td>
 </tr>
 <tr>
-    <td>pex group</td>
-    <td>permissions.manage.groups</td>
-    <td>List all registered groups (alias to <code>groups list</code>)</td>
+    <td>pex groups list</td>
+    <td>permissions.manage.groups.list</td>
+    <td>List all registered groups</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; prefix [newprefix]</td>
-    <td>permissions.manage.groups</td>
+    <td>permissions.manage.groups.prefix.&lt;group&gt;</td>
     <td>Get or set the prefix for &lt;group&gt; </td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; suffix [newsuffix]</td>
-    <td>permissions.manage.groups</td>
+    <td>permissions.manage.groups.suffix.&lt;group&gt;</td>
     <td>Get or set the suffix for &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; create [parents]</td>
-    <td>permissions.manage.groups.create</td>
+    <td>permissions.manage.groups.create.&lt;group&gt;</td>
     <td>Create &lt;group&gt;. Specify [parents] to set the groups it inherits from</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; delete</td>
-    <td>permissions.manage.groups.remove</td>
+    <td>permissions.manage.groups.remove.&lt;group&gt;</td>
     <td>Remove &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; parents list</td>
-    <td>permissions.manage.groups.inheritance</td>
+    <td>permissions.manage.groups.inheritance.&lt;group&gt;</td>
     <td>List the parents for &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; parents set &lt;parents&gt;</td>
-    <td>permissions.manage.groups.inheritance</td>
+    <td>permissions.manage.groups.inheritance.&lt;group&gt;</td>
     <td>Set the parent(s) for &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt;</td>
-    <td>permissions.manage.groups.permissions</td>
+    <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>List all &lt;group&gt; permissions (alias to <code>group &lt;group&gt; list</code>)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; list [world]</td>
-    <td>permissions.manage.groups.permissions</td>
+    <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>List all permissions for &lt;group&gt;. Specify [world] to list the group's permissions for [world]</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; add &lt;permission&gt; [world]</td>
-    <td>permissions.manage.groups.permissions</td>
+    <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>Add &lt;permission&gt; to &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; remove &lt;permission&gt; [world]</td>
-    <td>permissions.manage.groups.permissions</td>
+    <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>Remove &lt;permission&gt; from &lt;group&gt;. Specify [world] if this permission should be removed only in [world]</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; timed add &lt;permission&gt; [lifetime] [world]</td>
-    <td>permissions.manage.groups.permissions.timed</td>
+    <td>permissions.manage.groups.permissions.timed.&lt;group&gt;</td>
     <td>Add timed &lt;permission&gt; to &lt;group&gt; with [lifetime] in [world]</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; timed remove &lt;permission&gt; [world]</td>
-    <td>permissions.manage.groups.permissions.timed</td>
+    <td>permissions.manage.groups.permissions.timed.&lt;group&gt;</td>
     <td>Remove timed &lt;permission&gt; for &lt;group&gt; in [world]</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
-    <td>permissions.manage.groups.permissions</td>
+    <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] if the option should be set only in [world]</td>
 </tr>
 </table>
@@ -328,17 +328,17 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; users</td>
-    <td>permissions.manage.memebership</td>
+    <td>permissions.manage.memebership.&lt;group&gt;</td>
     <td>List all users in &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; user add &lt;user&gt;</td>
-    <td>permissions.manage.memebership</td>
+    <td>permissions.manage.memebership.&lt;group&gt;</td>
     <td>Add &lt;user&gt; to &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; user remove &lt;user&gt;</td>
-    <td>permissions.manage.memebership</td>
+    <td>permissions.manage.memebership.&lt;group&gt;</td>
     <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
