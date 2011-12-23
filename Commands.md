@@ -191,22 +191,22 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group list</td>
-    <td>permissions.manage.membership</td>
+    <td>permissions.manage.membership.&lt;user&gt;</td>
     <td>List all groups the &lt;user&gt; is currently in</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group add &lt;group&gt;</td>
-    <td>permissions.manage.membership</td>
+    <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Add &lt;user&gt; to &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group set &lt;group&gt;</td>
-    <td>permissions.manage.membership</td>
+    <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Set &lt;user&gt; group to &lt;group&gt;.  Note that this command removes the user from any other groups they are a member of.</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group remove &lt;group&gt;</td>
-    <td>permissions.manage.membership</td>
+    <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Remove &lt;user&gt; from &lt;group&gt;</td>
 </tr>
 </table>
