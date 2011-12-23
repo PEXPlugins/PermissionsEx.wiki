@@ -12,7 +12,7 @@
 <li>Permissions based upon regular expressions.  This mean you can use regular expressions.  Example: modifyworld.blocks.(destroy|place).(3|12) - this permission allow place or destroy only sand (12) or dirt (3) blocks. Note that there is still limitation on dot usage in your regexps - dots are escaped by default.</li>
 <li>Multi-World permissions. Just don't specify the world and permissions will work in any world (global permissions).</li>
 <li>Easy migration from Permissions 2.x (Permissions 3 requires manually converting the file back to a Permissions 2.x format)! Converter for both YAML and SQL are embedded into PermissionsCompat. Just use simple instructions as described in [[Migrate from Permissions]].</li>
-<li>Perfomance friendly.  Low-level caching helps alot when you have 100+ online users :)</li>
+<li>Perfomance friendly.  Low-level caching helps a lot when you have 100+ online users :)</li>
 <li>Promotion/Demotion system.  You can assign ranks to groups and promote/demote users to higher/lower ranked group.</li>
 <li>More to come ... stay tuned</li>
 </ul>
