@@ -41,6 +41,12 @@ Help plugin support is also implemented (if installed, of course). Just type /he
     <td>pex user &lt;user&gt; toggle debug</td>
     <td></td>
     <td>Enable/disable debug mode on a specific user (Caution: This only enables logging for a single user, but can still generate lots of entries in your server.log file)</td>
+</tr>
+<tr>
+     <td>pex user &lt;user&gt; check &lt;permission&gt;</td>
+     <td></td>
+     <td>Checks 1 specific permission against 1 specific user</td>
+</tr>
 <tr>
     <td>pex reload</td>
     <td>permissions.manage.reload</td>
