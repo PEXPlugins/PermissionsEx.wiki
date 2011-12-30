@@ -38,7 +38,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
     <td>Enable/disable debug mode (Caution: This will produce <b>a lot</b> of entries in your server.log file.  Use this only for debugging!)</td>
 </tr>
 <tr>
-    <td>pex user &lt;name&gt; toggle debug</td>
+    <td>pex user &lt;user&gt; toggle debug</td>
     <td></td>
     <td>Enable/disable debug mode on a specific user (Caution: This only enables logging for a single user, but can still generate lots of entries in your server.log file)</td>
 <tr>
