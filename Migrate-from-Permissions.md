@@ -12,7 +12,7 @@
 ***NOTE: This migration will not always seamlessly convert a Permissions 2/3 file into one that will work with PEX.  Some manual fine tuning will more than likely be needed!***
 
 ### Permissions 3.x Notes
-To migrate from Permissions 3.x to PEX you will need to convert your configs to a Permissions 2.x file format.  Basically, You should merge your users.yml and groups.yml file for each world you have into a single file and save it into plugins/Permissions/ directory.
+To migrate from Permissions 3.x to PEX you will need to convert your configs to a Permissions 2.x file format.  Basically, You should merge your users.yml and groups.yml file for each world you have into a single file named after the world you are importing and save it into plugins/Permissions/ directory.
 
 ### Migration Steps <a name="migrate-from-p2-3-steps"></a> <a href="#index">(top)</a>
 Run the following commands in the console:
