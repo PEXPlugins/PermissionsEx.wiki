@@ -7,7 +7,8 @@
 * <a href="#migrating-between-backends">Migrating Between Backends</a>
 
 ## Migrate from Permissions 2.x/3.x <a name="migrate-from-p2-3"></a> <a href="#index">(top)</a>
-**Backup your current permissions files before proceeding just in case you run into problems!
+**Backup your current permissions files before proceeding just in case you run into problems!**
+
 **In all cases, it is strongly recommended to check if everything was correctly imported/migrated using the ```pex hierarchy``` command.**
 
 ***NOTE: This migration will not always seamlessly convert a Permissions 2/3 file into one that will work with PEX.  Some manual fine tuning will more than likely be needed!***
