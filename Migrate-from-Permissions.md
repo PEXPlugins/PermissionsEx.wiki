@@ -1,42 +1,55 @@
-### Migrate from Permissions 3.x
-To migrate from Permissions 3.x to PEX you will need to convert your configs to a Permissions 2.x schema:  
+# Contents <a name="wiki-index"></a>
+* <a href="#migrate-from-p2-3">Migrate from Permissions 2.x/3.x</a>
+  * <a href="#migrate-from-p2-3-steps">Migration Steps</a>
+      * <a href="#migrate-from-p2-3-file-backend">Migration to a file backend</a>
+      * <a href="#migrate-from-p2-3-sql-backend">Migration to a SQL backend</a>
+* <a href="#migration-error-troubleshooting">Migration Error Troubleshooting</a>
+* <a href="#migrating-between-backends">Migrating Between Backends</a>
 
-Basically, You should merge &lt;world&gt;/users.yml and &lt;world&gt;/groups.yml into one file &lt;world&gt;.yml  
-and save it into plugins/Permissions/ directory.
+## Migrate from Permissions 2.x/3.x <a name="migrate-from-p2-3"></a> <a href="#index">(top)</a>
+**In all cases, it is strongly recommended to check if everything was correctly imported/migrated using the ```pex hierarchy``` command.**
 
-After that you can migrate the same way as described in Permissions 2.x section.
+***NOTE: This migration will not always seamlessly convert a Permissions 2/3 file into one that will work with PEX.  Some manual fine tuning will more than likely be needed!***
 
-### Migrate from Permissions 2.x
+### Permissions 3.x Notes
+To migrate from Permissions 3.x to PEX you will need to convert your configs to a Permissions 2.x file format.  Basically, You should merge your users.yml and groups.yml file for each world you have into a single file and save it into plugins/Permissions/ directory.
 
+### Migration Steps <a name="migrate-from-p2-3-steps"></a> <a href="#index">(top)</a>
 Run the following commands in the console:
 
-1. <code>pex config permissions.backends.p2compat.directory plugins/Permissions</code>  (Or wherever your OLD Permissions plugin lives, not PermissionsEx)
-1. <code>pex backend p2compat</code>
-1. <code>pex dump file permissions.yml</code>
-1. <code>pex backend file</code>
+1. ```pex config permissions.backends.p2compat.directory plugins/Permissions```  (Or wherever your OLD Permissions plugin lives, not PermissionsEx)
+2. ```pex backend p2compat```
 
-Please make sure that everything was imported correctly using the <code>pex hierarchy</code> command.
+What these commands did:
+1. Set the 'compatability directory' to the plugins/Permissions directory
+2. Set PEX to use the permissions 2 compatability backend
 
-### Migrate to a SQL backend
+The next steps taken depends on what backend you wish to use.
 
-Run the following commands in the console:
+#### Migration to a file backend <a name="migrate-from-p2-3-file-backend"></a> <a href="#index">(top)</a>
+3. ```pex dump file permissions.yml```
+4. ```pex backend file```
 
-1. <code>pex backend p2compat</code>
-1. <code>pex dump sql "permissions.sql"</code>
+What these commands did:
+3. Dump the permissions hierachy in memory into the PEX file backend format
+4. Switch the backend from the permissions 2 compatability to the native PEX file backend
 
-Upload this file to your SQL server and configure the SQL backend entries in the config.yml as described in the 'MYSQL/SQL Backend configuration' section of the [[Plugin Configuration]] page.
+#### Migration to a SQL backend  <a name="migrate-from-p2-3-sql-backend"></a> <a href="#index">(top)</a>
+(This section assumes that you have a working MySQL or SQLite server and have followed the [[Plugin-Configuration]] page for configuring PEX to use a SQL backend.)
 
-After a successful import, run from the console:
-<code>pex backend sql</code>
+3. ```pex dump sql "permissions.sql"```
+4. Shut down your server.
+5. Import the permissions.sql file into your SQL server
+6. If PEX is already configured to use a SQL backend, restart your server.
 
-Check if everything was correctly imported using the <code>pex hierarchy</code> command.
+Or if you have not configured PEX to use the SQL backend yet *and have the proper entries in the config.yml for a SQL backend*, run ```pex backend sql``` from the console to have PEX switch backends.
 
-Recommended: Use the <code>pex config "permissions.backend" sql</code> command to verify that the backend is using the SQL server.
+**Recommended:** Use the ```pex config "permissions.backend" sql``` command to verify that the backend is using the SQL server.
 
-If you don't have the required permissions set up please migrate manually by changing the config node <code>permissions.backend</code> in config.yml to <code>sql</code>.  Again, see the SQL Backend configuration' section of the [[Plugin Configuration]] page for more information.
+If you don't have the required permissions set up please migrate manually by changing the config node ```permissions.backend``` in config.yml to ```sql```.  Again, see the SQL Backend configuration' section of the [[Plugin Configuration]] page for more information.
 
-## Errors
-If you run the <code>pex backend p2compat</code> command and receive an error like this:
+## Migration Error Troubleshooting <a name="migration-error-troubleshooting"></a> <a href="#index">(top)</a>
+If you run the ```pex backend p2compat``` command and receive an error like this:
 
     [INFO] [PermissionsEx] Initializing p2compat backend
     [INFO] Error during backend initialization.
@@ -47,6 +60,9 @@ Check the directory that PEX is looking for by running the PEX config command:
 
 This will show the directory that PEX is looking for.  If it is listed as null or the wrong directory for where the old config files are, you can set the directory it looks for by adding the path to the end of the line.
 
-For example, <code>pex config permissions.backends.p2compat.directory plugins/Permissions</code> will tell the p2compat backend to look for a directory named Permissions in your plugin directory.
+For example, ```pex config permissions.backends.p2compat.directory plugins/Permissions``` will tell the p2compat backend to look for a directory named Permissions in your plugin directory.
+
+## Migrating Between Backends
+Using the same ```pex dump``` commands used for the migration from Permissions 2 and 3, one can migrate from the file backend to the SQL backend and back.  Just skip the ```pex backend p2compat``` command and follow the steps listed in the <a href="#migrate-from-p2-3-file-backend">Migration to a file backend</a> or <a href="#migrate-from-p2-3-sql-backend">Migration to a SQL backend</a> sections.
 
 <table width="100%"><tr><td>Previous: [[Advanced Permissions Setup (Inheritance)]], Next: [[Commands]]</td></tr></table>
