@@ -130,6 +130,11 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 ## User's permission management <a name="wiki-users-permission-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
+    <th width="35%">Command</td>
+    <th width="25%">Permission</td>
+    <th>Description</td>
+</tr>
+<tr>
     <td>pex user</td>
     <td>permissions.manage.users</td>
     <td>List the registered users</td>
@@ -138,11 +143,6 @@ Help plugin support is also implemented (if installed, of course). Just type /he
     <td>pex user &lt;user&gt;</td>
     <td>permissions.manage.users.permissions.&lt;user&gt;</td>
     <td>List the permissions for &lt;user&gt;  (alias  to <code>user &lt;user&gt; list</code>)</td>
-</tr>
-<tr>
-    <th width="35%">Command</td>
-    <th width="25%">Permission</td>
-    <th>Description</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; prefix [newprefix]</td>
