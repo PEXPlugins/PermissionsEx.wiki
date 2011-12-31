@@ -1,6 +1,16 @@
 ChatManager - a new add-on, introduced in PEX 1.13. ChatManager offers a reliable, "out of the box" functionality of a conventional chat plugin like a iChat or HeroChat. Flexible chat customization, per user/group message format, ranged chat with global chat mode. Of course ChatManager has basic features, like chat colours and prefixes/suffixes..
 
-## Configuration  
+## Contents <a name="wiki-index"></a>
+
+* <a href="#Configuration">Configuration</a>
+* <a href="#Configuration-properties">Configuration properties</a>
+* <a href="#User/Group-options">User/Group options</a>
+* <a href="#Permissions">Permissions</a>
+* <a href="#Ranged-Mode">Ranged Mode</a>
+* <a href="#Message-Format-Placeholders">Message Format Placeholders</a>
+* <a href="#Time-placeholders">Time placeholders</a>
+
+## Configuration <a name="Configuration"></a> <a href="#index">(top)</a>
 **ChatManager is disabled by default**
 To enable it, you have to place the ChatManager.jar file in your plugins directory, as well as edit the <code>plugins/ChatManager/config.yml</code>file.  An example:
 
@@ -10,7 +20,7 @@ chat-range: 100.0
 message-format: '<%prefix%player%suffix> %message'
 global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 
-### Configuration properties
+### Configuration properties <a name="Configuration-properties"></a> <a href="#index">(top)</a>
 <table width="100%">
 <thead><tr><th width="20%">Property</th><th>Default Value</th><th>Description</th></tr></thead>
 <tbody>
@@ -38,7 +48,7 @@ global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 
 **NOTE: If you remove the &lt; and &gt; from the lines for the messages, the new message format must be in quotes as YAML can not parse the % characters.  For example, `<%prefix%player%suffix> &e%message` becomes `"%prefix%player%suffix &e%message"`**
 
-### User/Group options
+### User/Group options <a name="User-Group-options"></a> <a href="#index">(top)</a>
 It's also possible to specify user/group specific settings.  For example, for only specific groups, you can enable Ranged Mode, change their chat range, or specify their message format. They are almost identical to Configuration properties.
 If not specified than values from configuration file would be used.
 <table width="100%">
@@ -67,7 +77,7 @@ If not specified than values from configuration file would be used.
 </tbody>
 </table>
 
-### Permissions
+### Permissions <a name="Permissions"></a> <a href="#index">(top)</a>
 ChatManager also has a few permissions:
 <table width="100%">
 <thead>
@@ -91,7 +101,7 @@ ChatManager also has a few permissions:
 </tbody>
 </table>
 
-## Ranged Mode <a name="wiki-ranged-mode"></a>
+## Ranged Mode <a name="wiki-ranged-mode"></a> <a name="Ranged-Mode"></a> <a href="#index">(top)</a>
 ChatManager contains a Ranged Mode feature.  When this mode is enabled, any message is limited by the specified range (default range is 100 blocks).  What this means is that a message can be seen only if a player is with the specified range of the player who typed the message (think of someone who too far away to hear someone else talking).  
 
 ChatManager also includes a Global Message feature which requires a special permission (<code>chatmanager.chat.global</code>) node to use this ability.   Global Messages are messages that are not limited by range.
@@ -101,7 +111,7 @@ Example: <code>!Hi everyone, i have good news for you!</code>.
 
 Global Messages also have their own message format and are colured orange by default.  Check <code>global-message-format</code> configuration property for details.
 
-## Message Format Placeholders <a name="wiki-placeholders"></a>
+## Message Format Placeholders <a name="Message-Format-Placeholders"></a> <a href="#index">(top)</a>
 <table width="50%">
 <thead>
 <tr>
@@ -133,7 +143,7 @@ Global Messages also have their own message format and are colured orange by def
 </tbody>
 </table>
 
-### Time placeholders
+### Time placeholders <a name="Time-placeholders"></a> <a href="#index">(top)</a>
 ChatManager also has time placeholders which are based on the php date() function.  Note that only the time related placeholders are implemented.
 <table width="100%">
 <thead>
