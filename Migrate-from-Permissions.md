@@ -7,6 +7,7 @@
 * <a href="#migrating-between-backends">Migrating Between Backends</a>
 
 ## Migrate from Permissions 2.x/3.x <a name="migrate-from-p2-3"></a> <a href="#index">(top)</a>
+**Backup your current permissions files before proceeding just in case you run into problems!
 **In all cases, it is strongly recommended to check if everything was correctly imported/migrated using the ```pex hierarchy``` command.**
 
 ***NOTE: This migration will not always seamlessly convert a Permissions 2/3 file into one that will work with PEX.  Some manual fine tuning will more than likely be needed!***
@@ -17,12 +18,13 @@ To migrate from Permissions 3.x to PEX you will need to convert your configs to 
 ### Migration Steps <a name="migrate-from-p2-3-steps"></a> <a href="#index">(top)</a>
 Run the following commands in the console:
 
-1. ```pex config permissions.backends.p2compat.directory plugins/Permissions```  (Or wherever your OLD Permissions plugin lives, not PermissionsEx)
+1. ```pex config permissions.backends.p2compat.directory plugins/Permissions``` (Or wherever your OLD Permissions plugin lives, not PermissionsEx).
 2. ```pex backend p2compat```
 
 What these commands did:
+
 1. Set the 'compatability directory' to the plugins/Permissions directory
-2. Set PEX to use the permissions 2 compatability backend
+2. Set PEX to use the permissions 2 compatibility backend and read the YAML files found there.
 
 The next steps taken depends on what backend you wish to use.
 
@@ -31,8 +33,8 @@ The next steps taken depends on what backend you wish to use.
 4. ```pex backend file```
 
 What these commands did:
-3. Dump the permissions hierachy in memory into the PEX file backend format
-4. Switch the backend from the permissions 2 compatability to the native PEX file backend
+3. Dump the permissions hierarchy in memory into the PEX file backend format
+4. Switch the backend from the permissions 2 compatibility to the native PEX file backend
 
 #### Migration to a SQL backend  <a name="migrate-from-p2-3-sql-backend"></a> <a href="#index">(top)</a>
 (This section assumes that you have a working MySQL or SQLite server and have followed the [[Plugin-Configuration]] page for configuring PEX to use a SQL backend.)
