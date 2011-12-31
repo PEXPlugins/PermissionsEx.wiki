@@ -12,7 +12,17 @@ Check <em>plugins/PermissionsEx/</em> directory.</li>
 </ul>
 </pre>
 
-### Configuration file
+## Contents <a name="wiki-index"></a>
+* <a href="#pex-configuration-file">Configuration File</a>
+* <a href="#configuration-description">Configuration File Description Table</a>
+* <a href="#backends">Backends</a>
+    * <a href="#file-backend-configuration">File Backend Configuration</a>
+    * <a href="#sql-backend-configuration">SQL Backend Configuration</a>
+        * <a href="#mysql-backend-configuration">SQL Backend Configuration</a>
+        * <a href="#sqlite-backend-configuration">SQLite Backend Configuration</a>
+
+
+### PEX Configuration File <a name="pex-configuration-file"></a> <a href="#index">(top)</a>
 All configuration options of PEX stored in **_config.yml_** file.  This is an example structure of a default config:
 <pre>permissions:
     backends:
@@ -31,7 +41,7 @@ All configuration options of PEX stored in **_config.yml_** file.  This is an ex
     basedir: plugins\PermissionsEx
 </pre>
 
-### Configuration file description table
+### Configuration file description table <a name="configuration-description"></a> <a href="#index">(top)</a>
 Unless specified, possible values are <code>true</code> or <code>false</code>.
 
 **Adding any entries in the default config that are not already in there need to be in the proper format and indentation.**
@@ -102,7 +112,7 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 </tr>
 </table>
 
-## Backends
+## Backends <a name="backends"></a> <a href="#index">(top)</a>
 
 PEX provides two backends: file or sql.  
 File-backend is used by default.
@@ -114,7 +124,7 @@ You can switch the backend manually by using "_permissions.backend_" configurati
     or  
     backend: sql
 
-### File backend configuration
+### File backend configuration <a name="file-backend-configuration"></a> <a href="#index">(top)</a>
 All permissions info is stored in the _**permissions.yml**_ file (filename is also adjustable - _permissions.backends.file.file_ param)
 
 Here is an example permissions.yml:  
@@ -172,7 +182,7 @@ However, if the two lines were reversed (<code>modifyworld.*</code> came **befor
 
 _**There can only be one default group set to true! All player names and group names are case-sensitive.**_
 
-### SQL backend configuration
+### SQL backend configuration <a name="sql-backend-configuration"></a> <a href="#index">(top)</a>
 
 SQL backend configuration nodes are inside <code>permissions.backend.sql</code>
 <table width="100%">
@@ -194,7 +204,7 @@ SQL backend configuration nodes are inside <code>permissions.backend.sql</code>
 </tr>
 </table>
 
-#### MySQL
+#### MySQL <a name="mysql-backend-configuration"></a> <a href="#index">(top)</a>
 SQL Backend configuration example using MySQL:
 
 <pre>    permissions:
@@ -213,7 +223,7 @@ PEX will automatically create the database tables and initial groups and permiss
 
 **Do not delete the initial data if you are not 100% sure of what you are doing.**
 
-#### SQLite
+#### SQLite Backend Configuration <a name="sqlite-backend-configuration"></a> <a href="#index">(top)</a>
 SQLite configuration is almost the same as mentioned in the SQL section, but there are a few differences:
 
 You need to set "permissions.backends.sql.driver" to "sqlite"  
