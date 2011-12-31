@@ -44,7 +44,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 <tr>
      <td>pex user &lt;user&gt; check &lt;permission&gt;</td>
-     <td></td>
+     <td>permissions.manage.&lt;user&gt;</td>
      <td>Checks 1 specific permission against 1 specific user</td>
 </tr>
 <tr>
