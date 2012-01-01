@@ -1,13 +1,24 @@
-### Preparations
+# Contents <a name="wiki-index"></a>
+* <a href="#preparations">Preparation</a>
+  * <a href="#goals">Example Goals</a>
+      * <a href="#basic-setup">Setup a basic and simple permissions infrastructure</a>
+      * <a href="#additional-groups">Create additional groups</a>
+      * <a href="#set-rank-order">Setup rank order</a>
+      * <a href="#prefixes">Add fancy prefixes!</a>
+      * <a href="#group-permissions">Add permissions to each group</a>
+      * <a href="#environment-testing">Testing your environment</a>
+* <a href="#file-backend-example">File Backend Example</a>
+
+## Preparations <a name="preparations"></a> <a href="#index">(top)</a>
 *   Install ([[Installation]]) and configure ([[Plugin Configuration]]) PermissionsEx (**Make sure to read the section about permission order in the [[Plugin Configuration]] section**)
 *   **OPTIONAL**: Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
 *   Start your server instance
-*   Via console create a group called "Admins". Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
+*   Via the console, create a group called "Admins".  Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
 *   Start your Minecraft client and connect to your server
-*   Open up the [[Commands]] section in a seperate window
+*   Open up the [[Commands]] section in a separate window
 *   Read the "Basic PermissionsEx Setup example"
 
-### Goals
+## Goals <a name="goals"></a> <a href="#index">(top)</a>
 *   Setup a basic and simple permissions infrastructure
 *   Create additional groups: Member, VIP, Moderator
 *   "Default" is able to chat but cannot modify anything and doesn't have a prefix
@@ -19,14 +30,14 @@
 *   **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "default" group
 *   Testing your environment
 
-### Setup a basic and simple permissions infrastructure
+### Setup a basic and simple permissions infrastructure <a name="basic-setup"></a> <a href="#index">(top)</a>
 Create the "Admins" group via the console with <code>pex group Admins create</code>, then add "&#42;" permission to this group with <code>pex group Admins add "&#42;"</code>.  Add yourself to this group with <code>pex user YourPlayerName group set Admins</code> as well.
 
 Now connect to your server and create groups Member, VIP and Moderator.
 
 Note:  The following assumes that you are entering the commands from in-game.  All these commands can also be used from the console, just remove the / at the beginning of the line.
 
-### Create additional groups: Member, VIP, Moderator
+### Create additional groups: Member, VIP, Moderator <a name="additional-groups"></a> <a href="#index">(top)</a>
 <code>/pex group Member create</code>  
 <code>/pex group VIP create Member</code>  
 <code>/pex group Moderator create</code>  
@@ -34,7 +45,7 @@ Note:  The following assumes that you are entering the commands from in-game.  A
 Now we are setting ranks ([[Ranks (Promotion and Demotion)]]) to those groups to set the Rank order to  
 Member -> VIP -> Moderator -> Admins  
 
-### Set rankorder
+### Set rank order <a name="set-rank-order"></a> <a href="#index">(top)</a>
 <code>/pex group default set rank 1000</code>  
 <code>/pex group Member set rank 900</code>  
 <code>/pex group VIP set rank 800</code>  
@@ -43,13 +54,13 @@ Member -> VIP -> Moderator -> Admins
 
 Rank 100 is now the highest promotion status.  Be aware that you can't promote a user to your own group (in this example, Admins, rank 0).  This will prevent you from accidentally promoting a user to Admins. If you wish to set his/her group to Admins then set it directly through command <code>/pex user PlayerName group set Admins</code>.  
 
-### Add fancy prefixes!
+### Add fancy prefixes! <a name="prefixes"></a> <a href="#index">(top)</a>
 <code>/pex group Member prefix "&0(&8M&7ember&0)&7 "</code>  
 <code>/pex group VIP prefix "&0(&eVIP&0)&7 "</code>  
 <code>/pex group Moderator prefix "&0(&1Moderator&0)&7 "</code>  
 <code>/pex group Admins prefix "&0(&4Admins&0)&7 "</code>  
   
-### Add permissions to each group
+### Add permissions to each group <a name="group-permissions"></a> <a href="#index">(top)</a>
 If you not already have done so remove defaults modifyworld.&#42; permission.  If you have not enabled [[ModifyWorld]], the `modifyworld.*` lines can be skipped.
 
 <code>/pex group default remove modifyworld.&#42;</code>  
@@ -64,7 +75,7 @@ If you not already have done so remove defaults modifyworld.&#42; permission.  I
 
 Now test your environment and switch to your server console
 
-### Testing your environment (Checklist)
+### Testing your environment (Checklist) <a name="environment-testing"></a> <a href="#index">(top)</a>
 <code>/pex user YourPlayerName group set default</code>
 <ul>
    <li>Check if you can chat</li>
@@ -109,7 +120,7 @@ Note: For this step, you will be creating a "virtual" user.  Or have a friend jo
   <li>If the player was real, check every group to verify that it is working as it should (see the Goals list)</li>
 </ul>
 
-### File Backend
+### File Backend Example<a name="file-backend-example"></a> <a href="#index">(top)</a>
 For reference, following the example above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
 <pre>groups:
     default:
@@ -219,7 +230,7 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
   }
 }</pre>
 
-This concludes this tutorial. You may want to continue now with the [[Advanced Permissions Setup]] example where you will learn how to subgroup your groups.  
+This concludes this tutorial. You may want to continue now with the [[Advanced Permissions Setup (Inheritance)]] example where you will learn how to subgroup your groups.  
 
 If you have any further questions that isn't included in the next section feel free to ask in #permissionsex on esper.net
 
