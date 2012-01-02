@@ -78,7 +78,7 @@ If not specified than values from configuration file would be used.
 </table>
 
 ### Example ###
-<code>/pex group Admins set message-format "&4[admin] &f%player: %message"
+<code>/pex group Admins set message-format "&4[admin] &f%player: %message"</code>
 
 ### Permissions <a name="Permissions"></a> <a href="#index">(top)</a>
 ChatManager also has a few permissions:
