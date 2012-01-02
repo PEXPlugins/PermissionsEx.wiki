@@ -77,6 +77,9 @@ If not specified than values from configuration file would be used.
 </tbody>
 </table>
 
+### Example ###
+<code>/pex group Admins set message-format "&4[admin] &f%player: %message"
+
 ### Permissions <a name="Permissions"></a> <a href="#index">(top)</a>
 ChatManager also has a few permissions:
 <table width="100%">
