@@ -48,7 +48,7 @@ global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 
 **NOTE: If you remove the &lt; and &gt; from the lines for the messages, the new message format must be in quotes as YAML can not parse the % characters.  For example, `<%prefix%player%suffix> &e%message` becomes `"%prefix%player%suffix &e%message"`**
 
-### User/Group options <a name="User-Group-options"></a> <a href="#index">(top)</a>
+### User/Group options <a name="wiki-User/Group-options"></a> <a href="#index">(top)</a>
 It's also possible to specify user/group specific settings.  For example, for only specific groups, you can enable Ranged Mode, change their chat range, or specify their message format. They are almost identical to Configuration properties.
 If not specified than values from configuration file would be used.
 <table width="100%">
