@@ -80,7 +80,7 @@ If not specified than values from configuration file would be used.
 ### Example ###
 <code>/pex group Admins set message-format "&4[admin] &f%player: %message"</code>
 
-This will set <code>message-format</code> for only group __Admins__ (and subgroups) to <code>&4[admin] &f%player: %message</code>.
+This will set <code>message-format</code> for group __Admins__ (and subgroups) only to <code>&4[admin] &f%player: %message</code>.
 
 ### Permissions <a name="Permissions"></a> <a href="#index">(top)</a>
 ChatManager also has a few permissions:
