@@ -205,17 +205,17 @@ Specify [world] to list the users permission for a single world</td>
     <td>List all groups the &lt;user&gt; is currently in</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt; group add &lt;group&gt;</td>
+    <td>pex user &lt;user&gt; group add &lt;group&gt; [world] [lifetime]</td>
     <td>permissions.manage.membership.&lt;group&gt;</td>
-    <td>Add &lt;user&gt; to &lt;group&gt;</td>
+    <td>Add &lt;user&gt; to &lt;group&gt;. Optional param **lifetime** (in seconds) is used to make timed membership.</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt; group set &lt;group&gt;</td>
+    <td>pex user &lt;user&gt; group set &lt;group&gt; [world]</td>
     <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Set &lt;user&gt; group to &lt;group&gt;.  Note that this command removes the user from any other groups they are a member of.</td>
 </tr>
 <tr>
-    <td>pex user &lt;user&gt; group remove &lt;group&gt;</td>
+    <td>pex user &lt;user&gt; group remove &lt;group&gt; [world]</td>
     <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Remove &lt;user&gt; from &lt;group&gt;</td>
 </tr>
