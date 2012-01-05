@@ -272,7 +272,7 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>animal.mushroomcow</code></td>
-    <td>Moo</td>
+    <td>Mooshroom</td>
 </tr>
 <tr>
     <td><code>animal.pig</code></td>
