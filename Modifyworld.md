@@ -256,43 +256,54 @@ item-use-check: false
     <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
 </tr>
 <tr>
+    <td><code>villager</code></td>
+    <td>Not related to Bert</td>
+</tr>
+<tr>
     <td colspan="2"><strong>Animals</strong></td>
-</tr>
-<tr>
-    <td><code>animal.pig</code></td>
-    <td>Pig</td>
-</tr>
-<tr>
-    <td><code>animal.squid</code></td>
-    <td>Squid</td>
-</tr>
-<tr>
-    <td><code>animal.cow</code></td>
-    <td>Mooo</td>
 </tr>
 <tr>
     <td><code>animal.chicken</code></td>
     <td>cluck-cluck</td>
 </tr>
 <tr>
+    <td><code>animal.cow</code></td>
+    <td>Mooo</td>
+</tr>
+<tr>
+    <td><code>animal.mushroomcow</code></td>
+    <td>Moo</td>
+</tr>
+<tr>
+    <td><code>animal.pig</code></td>
+    <td>Pig</td>
+</tr>
+<tr>
     <td><code>animal.sheep</code></td>
     <td>Sheep</td>
 </tr>
 <tr>
+    <td><code>animal.squid</code></td>
+    <td>Squid</td>
+</tr>
+<tr>
     <td colspan="2"><strong>Monsters</strong></td>
+</tr>
+<tr>
+    <td><code>monster.blaze</code></td>
+    <td>Pyros, every one...</td>
+</tr>
+<tr>
+    <td><code>monster.cavespider</code></td>
+    <td>Worse than spiders</td>
 </tr>
 <tr>
     <td><code>monster.creeper</code></td>
     <td>SssssSSSssss</td>
 </tr>
 <tr>
-    <td><code>monster.zombie</code></td>
-    <td>Brainzzzz...</td>
-</tr>
-<tr>
-    <td><code>monster.spider</code></td>
-    <td>Yep, this is Spider, he is annoying.</td>
-</tr>
+    <td><code>monster.enderman</code></td>
+    <td>Don't look at them directly</td>
 <tr>
     <td><code>monster.ghast</code></td>
     <td>AWWWWWWW</td>
@@ -306,8 +317,24 @@ item-use-check: false
     <td>Pig Zombie, omg</td>
 </tr>
 <tr>
+    <td><code>monster.silverfish</code></td>
+    <td>Beware the horde</td>
+</tr>
+<tr>
+    <td><code>monster.skeleton</code></td>
+    <td>Them bones, them dry bones...</td>
+</tr>
+<tr>
     <td><code>monster.slime</code></td>
-    <td>Slime</td>
+    <td>Covers regular slimes and magma cubes</td>
+</tr>
+<tr>
+    <td><code>monster.spider</code></td>
+    <td>Yep, this is Spider, he is annoying.</td>
+</tr>
+<tr>
+    <td><code>monster.zombie</code></td>
+    <td>Brainzzzz...</td>
 </tr>
 <tr>
     <td colspan="2"><strong>Environment</strong></td>
