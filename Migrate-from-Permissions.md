@@ -65,7 +65,7 @@ This will show the directory that PEX is looking for.  If it is listed as null o
 
 For example, ```pex config permissions.backends.p2compat.directory plugins/Permissions``` will tell the p2compat backend to look for a directory named Permissions in your plugin directory.
 
-## Migrating Between Backends
+## Migrating Between Backends <a name="migrating-between-backends"></a> <a href="#index">(top)</a>
 Using the same ```pex dump``` commands used for the migration from Permissions 2 and 3, one can migrate from the file backend to the SQL backend and back.  Just skip the ```pex backend p2compat``` command and follow the steps listed in the <a href="#migrate-from-p2-3-file-backend">Migration to a file backend</a> or <a href="#migrate-from-p2-3-sql-backend">Migration to a SQL backend</a> sections.
 
 <table width="100%"><tr><td>Previous: [[Advanced Permissions Setup (Inheritance)]], Next: [[Commands]]</td></tr></table>
