@@ -260,6 +260,10 @@ item-use-check: false
     <td>Not related to Bert</td>
 </tr>
 <tr>
+    <td><code>snowman</code></td>
+    <td>Not related Frosty</td>
+</tr>
+<tr>
     <td colspan="2"><strong>Animals</strong></td>
 </tr>
 <tr>
