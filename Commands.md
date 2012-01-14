@@ -327,6 +327,11 @@ Specify [world] to list the users permission for a single world</td>
     <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] if the option should be set only in [world]</td>
 </tr>
+<tr>
+    <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
+    <td>permissions.manage.groups.weight.&lt;group&gt;</td>
+    <td>Set group weight for specified group. Less weighted groups are always on top of inheritance list, even if they wasn't inherited directly (ex: inherited by parents of parents of player group). By default group weight is 0.</td>
+</tr>
 </table>
 
 ## Group's user management <a name="wiki-groups-user-management"></a> <a href="#index">(top)</a></h3>
