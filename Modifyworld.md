@@ -102,6 +102,11 @@ item-use-check: false
   <td>If true, modifyworld will use item names (dirt) instead of item numbers (3) when checking the permission nodes</td>
 </tr>
 <tr>
+  <td>check-metadata</td>
+  <td>false</td>
+  <td>If true, modifyworld will test the block data along with the block id.  For example, wool is block id 35.  The white wool has a block data value of 0, while black wool has a block data value of 15.</td>
+</tr>
+<tr>
     <td>item-use-check</td>
     <td>false</td>
     <td>If true, modifyworld will enable the modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt; node and check for rights to use &lt;itemid&gt; on &lt;blockid&gt;.  Note that this is in addition to the modifyworld.interact.&lt;entityName&gt; checks.</td>
