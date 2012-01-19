@@ -151,7 +151,7 @@ item-use-check: false
 <tr>
     <td><code>modifyworld.bucket.fill.&lt;fluid&gt;</code></td>
     <td>Player can fill buckets<br/>
-<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
+<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>air</code> (air is used for milking cows)</td>
 </tr>
 <tr>
     <td><code>modifyworld.digestion</code></td>
