@@ -146,7 +146,7 @@ item-use-check: false
 <tr>
     <td><code>modifyworld.bucket.empty.&lt;fluid&gt;</code></td>
     <td>Player can empty buckets.<br/>
-    <code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
+    <code>&lt;fluid&gt;</code> could be: <code>water</code> or <code>lava</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.fill.&lt;fluid&gt;</code></td>
