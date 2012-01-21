@@ -68,4 +68,6 @@ For example, ```pex config permissions.backends.p2compat.directory plugins/Permi
 ## Migrating Between Backends <a name="migrating-between-backends"></a> <a href="#index">(top)</a>
 Using the same ```pex dump``` commands used for the migration from Permissions 2 and 3, one can migrate from the file backend to the SQL backend and back.  Just skip the ```pex backend p2compat``` command and follow the steps listed in the <a href="#migrate-from-p2-3-file-backend">Migration to a file backend</a> or <a href="#migrate-from-p2-3-sql-backend">Migration to a SQL backend</a> sections.
 
+If you get ugly looking errors when you try to dump the permissions into the sql file, make sure that the rank numbers or any users that start with numbers (or are all numbers) are in single quotes.  Other things to check are lines under options that are a true or false setting.  The true/false needs to be in single quotes as well.
+
 <table width="100%"><tr><td>Previous: [[Advanced Permissions Setup (Inheritance)]], Next: [[Commands]]</td></tr></table>
