@@ -2,33 +2,31 @@ PermissionsEX allows for a great deal of control over your server, especially wi
 
 What follows is an attempt to provide troubleshooting tips and a list of Frequently Asked Questions.
 
-## Have You Tried it with just bukkit and PEX?
-There is nothing special about a minecraft server host.  You can quite easily set up a test server on virtually any machine you have.  Testing with just PEX installed can help quickly narrow down a problem by eliminating the potential of other conflicting plugins that might be blocking PEX or just general incompatibilities (and they do exist).
+## Contents <a name="wiki-index"></a>
+* <a href="#asking-for-help">Asking For Help</a>
+* <a href="#things-to-try">Things To Try Before Posting</a>
+    * <a href="#debug-mode">Debug Mode</a>
+    * <a href="#pex-bukkit-only">Have You Tried it with just bukkit and PEX?</a>
+    * <a href="#pex-deny-node-correct">PEX denies access to a node that is in the correct group</a>
+* <a href="#faq-and-errors">Frequently Asked Questions/Seen Errors</a>
+    * <a href="#scanning-found-t">ERROR: while scanning for the next token found character '\t'</a>
+    * <a href="#perms-mgr-not-accessable">Permissions manager is not accessable</a>
+    * <a href="#unhandled-exception">Unexpected exception while parsing console command</a>
 
-Start with the page http://wiki.bukkit.org/Setting_up_a_server, or check with your favorite search engine for further instructions.
 
-## PEX denies access to a node that is in the correct group
-(Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
-
-When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
-<pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
-Sporadisk's permissions:
-   multiverse.access.Kelewan</pre>
-
-This means that permission configs with uppercase characters that worked in other plugins, or in PEX versions prior to 1.16, are now unable to be matched.  The fix/workaround is to make all the nodes in your permissions settings lowercase.
-
-## Asking For Help
+## Asking For Help <a name="asking-for-help"></a> <a href="#index">(top)</a>
 The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
-* Be specific in what the problem is.  Good info = 'This error appeared when I tried to run the command pex 'reload'.  Bad info = This error appeared when I try to run any command.
+* Be specific in what the problem is.  Good info = 'This error appeared when I tried to run the command pex 'reload'.  Bad info = An error appeared! HELP!
 
 * Link or post to your permissions.yml and config.yml using one of the free services such as pastebin (http://pastebin.com/) or equivalent.
 
 * As with your permissions and config files, link or post your server startup log, starting with the bukkit version line (<code>[INFO] This server is running Craftbukkit version git-Bukkit-1.0.1-R1-b1597jnks (MC: 1.0.1) (Implementing API version 1.0.1-R1)</code>)
 
 * If you don't or can't use pastebin (or equivalent), please oh please, _use code tags so the formatting of the text is preserved!_  Most forum software will remove extra spaces in posts, and the YAML format is _very sensitive_ to spacing!
+## Things To Try Before Posting <a name="things-to-try"></a> <a href="#index">(top)</a>
 
-## Debug mode
+### Debug mode <a name="debug-mode"></a> <a href="#index">(top)</a>
 One of the best ways to troubleshoot a permissions problem with PEX is to turn on debug mode.  In your PEX config.yml, set the following two options:
 * Under the superperms section, set debug: to true
 * Under the main permissions section, set debug: to true
@@ -39,16 +37,31 @@ When you are done, it is recommended to set the main debug line back to false, b
 
 See [[Plugin-Configuration]] for more on the PEX config.yml file
 
-## Frequently Asked Questions/Seen Errors
+### Have You Tried it with just bukkit and PEX? <a name="pex-bukkit-only"></a> <a href="#index">(top)</a>
+There is nothing special about a minecraft server host.  You can quite easily set up a test server on virtually any machine you have.  Testing with just PEX installed can help quickly narrow down a problem by eliminating the potential of other conflicting plugins that might be blocking PEX or just general incompatibilities (and they do exist).
 
-> ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>", line 3, column 1: default: true ^
+Start with the page http://wiki.bukkit.org/Setting_up_a_server, or check with your favorite search engine for further instructions.
+
+### PEX denies access to a node that is in the correct group <a name="pex-deny-node-correct"></a> <a href="#index">(top)</a>
+(Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
+
+When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
+<pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
+Sporadisk's permissions:
+   multiverse.access.Kelewan</pre>
+
+This means that permission configs with uppercase characters that worked in other plugins, or in PEX versions prior to 1.16, are now unable to be matched.  The fix/workaround is to make all the nodes in your permissions settings lowercase.
+
+## Frequently Asked Questions/Seen Errors <a name="faq-and-errors"></a> <a href="#index">(top)</a>
+
+### ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>" <a name="scanning-found-t"></a> <a href="#index">(top)</a>
 
 * This isn't a PEX error, this is a generic YAML error.  PEX uses the YAML file format for it's config file.  YAML is case sensitive ('A' is not the same as 'a') and tabs are **not allowed**.  This error, with the '\t', is saying that you have a tab in your config file.  PEX will unload itself with an error such as this.  Check your config files for tabs (http://yaml-online-parser.appspot.com/ is a great help for doing this).
 
-> [SEVERE] java.lang.RuntimeException: Permissions manager is not accessable. Is the PermissionsEx plugin enabled?
+### [SEVERE] java.lang.RuntimeException: Permissions manager is not accessable. Is the PermissionsEx plugin enabled? <a name="perms-mgr-not-accessable"></a> <a href="#index">
 
 * This is a somewhat generic error that has appear when PEX either unloads itself due to a file configuration problem or another permissions manager has loaded before PEX and has "blocked" PEX from dealing with permissions.  Check your server logs for errors regarding PEX or other permissions managers loading before PEX.
 
-> [WARNING] Unexpected exception while parsing console command org.bukkit.command.CommandException: Unhandled exception executing command 'pex' in plugin PermissionsEx
+### [WARNING] Unexpected exception while parsing console command org.bukkit.command.CommandException: Unhandled exception executing command 'pex' in plugin PermissionsEx <a name="unhandled-exception"></a> <a href="#index">
 
 * This error can appear when running a PEX command and your permissions file is missing a section, such as trying to set a ranking ladder group when you don't have any groups defined.  Make sure you have at least one group defined before doing anything else.
