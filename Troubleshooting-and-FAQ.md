@@ -26,6 +26,7 @@ The people in IRC and the forums are willing to help figure out any problems tha
 * If you don't or can't use pastebin (or equivalent), please oh please, _use code tags so the formatting of the text is preserved!_  Most forum software will remove extra spaces in posts, and the YAML format is _very sensitive_ to spacing!
 
 ## Things To Try Before Posting <a name="things-to-try"></a> <a href="#index">(top)</a>
+
 ### Debug mode <a name="debug-mode"></a> <a href="#index">(top)</a>
 One of the best ways to troubleshoot a permissions problem with PEX is to turn on debug mode.  In your PEX config.yml, set the following two options:
 * Under the superperms section, set debug: to true
