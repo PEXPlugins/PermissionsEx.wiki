@@ -24,8 +24,8 @@ The people in IRC and the forums are willing to help figure out any problems tha
 * As with your permissions and config files, link or post your server startup log, starting with the bukkit version line (<code>[INFO] This server is running Craftbukkit version git-Bukkit-1.0.1-R1-b1597jnks (MC: 1.0.1) (Implementing API version 1.0.1-R1)</code>)
 
 * If you don't or can't use pastebin (or equivalent), please oh please, _use code tags so the formatting of the text is preserved!_  Most forum software will remove extra spaces in posts, and the YAML format is _very sensitive_ to spacing!
-## Things To Try Before Posting <a name="things-to-try"></a> <a href="#index">(top)</a>
 
+## Things To Try Before Posting <a name="things-to-try"></a> <a href="#index">(top)</a>
 ### Debug mode <a name="debug-mode"></a> <a href="#index">(top)</a>
 One of the best ways to troubleshoot a permissions problem with PEX is to turn on debug mode.  In your PEX config.yml, set the following two options:
 * Under the superperms section, set debug: to true
