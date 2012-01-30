@@ -312,7 +312,7 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>monster.enderman</code></td>
-    <td>Don't look at them directly</td>
+    <td>Don't stare, it's rude</td>
 <tr>
     <td><code>monster.ghast</code></td>
     <td>AWWWWWWW</td>
@@ -320,6 +320,10 @@ item-use-check: false
 <tr>
     <td><code>monster.giant</code></td>
     <td>Giant Zombie</td>
+</tr>
+<tr>
+    <td><code>monster.magmacube</code></td>
+    <td>Magma Cube</td>
 </tr>
 <tr>
     <td><code>monster.pigzombie</code></td>
@@ -335,7 +339,7 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>monster.slime</code></td>
-    <td>Covers regular slimes and magma cubes</td>
+    <td>Regular slimes</td>
 </tr>
 <tr>
     <td><code>monster.spider</code></td>
