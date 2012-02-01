@@ -261,7 +261,7 @@ item-use-check: false
     <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
 </tr>
 <tr>
-    <td><code>villager</code></td>
+    <td><code>npc.villager</code></td>
     <td>Not related to Bert</td>
 </tr>
 <tr>
