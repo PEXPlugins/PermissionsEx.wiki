@@ -353,6 +353,10 @@ item-use-check: false
     <td colspan="2"><strong>Environment</strong></td>
 </tr>
 <tr>
+    <td><code>contact</code></td>
+    <td>Damage from a cactus falls under this</td>
+</tr>
+<tr>
     <td><code>starvation</code></td>
     <td>Num nums, or lack there of</td>
 </tr>
