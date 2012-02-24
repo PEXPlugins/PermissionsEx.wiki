@@ -100,6 +100,10 @@ ChatManager also has a few permissions:
   <td>Permission to use color codes in chat message. Example: <code>Hi &5There!</code></td>
 </tr>
 <tr>
+  <td>chatmanager.chat.magic</td>
+  <td>Permission to use the 'magic' &k color code in chat message. Example: <code>&kWTF</code></td>
+</tr>
+<tr>
   <td>chatmanager.override.ranged</td>
   <td>Permission to override/ignore the ranged chat setting.  If this is not explicitly disabled for groups that have * permissions, all chat messages will be sent globally (but will not be coloured as such)</td>
 </tr>
