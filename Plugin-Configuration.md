@@ -241,21 +241,4 @@ and "permissions.backends.sql.uri" to something like "sqlite:databasename".
 
 After server restart/reload in your minecraft server directory (or where your CraftBukkit jar is located), a file named "_\<databasename\>.db_" will be created. **Do not remove this file accidentally, it is the database file.**
 
-#### SQL Aliases ####
-Example:
-<pre>    permissions:
-        basedir: plugins/PermissionsEx
-        backend: sql
-        backends:
-            sql:
-                driver: mysql
-                uri: mysql://localhost/databasename
-                user: username
-                password: password
-                aliases:
-                    table_name: new_table_name
-                    field_name: new_field_name</pre>
-
-In short: PEX would use "new_table_name" instead of "table_name" in queries. Same for fields.
-
 <table width="100%"><tr><td>Previous: [[Installation]], Next: [[Basic Permissions Setup]]</td></tr></table>

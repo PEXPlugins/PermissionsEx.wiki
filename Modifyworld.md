@@ -102,11 +102,6 @@ item-use-check: false
   <td>If true, modifyworld will use item names (dirt) instead of item numbers (3) when checking the permission nodes</td>
 </tr>
 <tr>
-  <td>check-metadata</td>
-  <td>false</td>
-  <td>If true, modifyworld will test the block data along with the block id.  For example, wool is block id 35.  The white wool has a block data value of 0, while black wool has a block data value of 15.</td>
-</tr>
-<tr>
     <td>item-use-check</td>
     <td>false</td>
     <td>If true, modifyworld will enable the modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt; node and check for rights to use &lt;itemid&gt; on &lt;blockid&gt;.  Note that this is in addition to the modifyworld.interact.&lt;entityName&gt; checks.</td>
@@ -146,12 +141,12 @@ item-use-check: false
 <tr>
     <td><code>modifyworld.bucket.empty.&lt;fluid&gt;</code></td>
     <td>Player can empty buckets.<br/>
-    <code>&lt;fluid&gt;</code> could be: <code>water</code> or <code>lava</code></td>
+    <code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.bucket.fill.&lt;fluid&gt;</code></td>
     <td>Player can fill buckets<br/>
-<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>air</code> (air is used for milking cows)</td>
+<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.digestion</code></td>
@@ -261,7 +256,7 @@ item-use-check: false
     <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
 </tr>
 <tr>
-    <td><code>npc.villager</code></td>
+    <td><code>villager</code></td>
     <td>Not related to Bert</td>
 </tr>
 <tr>
@@ -312,7 +307,7 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>monster.enderman</code></td>
-    <td>Don't stare, it's rude</td>
+    <td>Don't look at them directly</td>
 <tr>
     <td><code>monster.ghast</code></td>
     <td>AWWWWWWW</td>
@@ -320,10 +315,6 @@ item-use-check: false
 <tr>
     <td><code>monster.giant</code></td>
     <td>Giant Zombie</td>
-</tr>
-<tr>
-    <td><code>monster.magmacube</code></td>
-    <td>Magma Cube</td>
 </tr>
 <tr>
     <td><code>monster.pigzombie</code></td>
@@ -339,7 +330,7 @@ item-use-check: false
 </tr>
 <tr>
     <td><code>monster.slime</code></td>
-    <td>Regular slimes</td>
+    <td>Covers regular slimes and magma cubes</td>
 </tr>
 <tr>
     <td><code>monster.spider</code></td>
@@ -351,10 +342,6 @@ item-use-check: false
 </tr>
 <tr>
     <td colspan="2"><strong>Environment</strong></td>
-</tr>
-<tr>
-    <td><code>contact</code></td>
-    <td>Damage from a cactus falls under this</td>
 </tr>
 <tr>
     <td><code>starvation</code></td>
@@ -413,4 +400,4 @@ item-use-check: false
 
 NOTE: If you want to have permission to enter or exit a vehicle, you will also need modifyworld.interact.*
 
-<table width="100%"><tr><td>Previous: [[ChatManager]], Next: [[Native-API-example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Chat-Manager]], Next: [[Native-API-example]]</td></tr></table>

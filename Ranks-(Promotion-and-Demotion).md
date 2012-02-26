@@ -1,6 +1,6 @@
 The promotion system is based on group ranks.  The higher the number assigned to <code>rank:</code>, the lower the group.
 
-Use ```/pex promote <user> [ladder]``` and ```/pex demote <user> [ladder]``` to quickly modify your user's permissions.
+Use ```/pex promote <user>``` and ```/pex demote <user>``` to quickly modify your user's permissions.
 
 Ranks are a special option; they cannot be less than 1. A rank can be cleared by setting it to 0.
 
@@ -58,8 +58,8 @@ groups:
             rank: '200'
             rank-ladder: CityB</pre>
 
-**Note:** If a ranking ladder is named, even if it is the only ladder defined, any promotion and demotion commands *must* use the name of the ladder.  So if you have a single ladder but you have given it a name (call it promotion), the command would be ```/pex promote <user> promotion```.
+**Note:** If a ranking ladder is named, even if it is the only ladder defined, any promotion and demotion commands *must* use the name of the ladder.
 
 See [[Basic Permissions Setup]] or [[Advanced Permissions Setup (Inheritance)]] for more details.
 
-<table width="100%"><tr><td>Previous: [[Commands]], Next: [[ChatManager]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Commands]], Next: [[Chat-Manager]]</td></tr></table>
