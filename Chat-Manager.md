@@ -1,5 +1,7 @@
 ChatManager - a new add-on, introduced in PEX 1.13. ChatManager offers a reliable, "out of the box" functionality of a conventional chat plugin like a iChat or HeroChat. Flexible chat customization, per user/group message format, ranged chat with global chat mode. Of course ChatManager has basic features, like chat colours and prefixes/suffixes..
 
+ChatManager now supports Multiverse fancy world aliases in chat!
+
 ## Contents <a name="wiki-index"></a>
 
 * <a href="#Configuration">Configuration</a>
@@ -100,6 +102,10 @@ ChatManager also has a few permissions:
   <td>Permission to use color codes in chat message. Example: <code>Hi &5There!</code></td>
 </tr>
 <tr>
+  <td>chatmanager.chat.magic</td>
+  <td>Permission to use the 'magic' &k color code in chat message. Example: <code>&kWTF</code></td>
+</tr>
+<tr>
   <td>chatmanager.override.ranged</td>
   <td>Permission to override/ignore the ranged chat setting.  If this is not explicitly disabled for groups that have * permissions, all chat messages will be sent globally (but will not be coloured as such)</td>
 </tr>
@@ -117,7 +123,7 @@ Example: <code>!Hi everyone, i have good news for you!</code>.
 Global Messages also have their own message format and are colured orange by default.  Check <code>global-message-format</code> configuration property for details.
 
 ## Message Format Placeholders <a name="Message-Format-Placeholders"></a> <a href="#index">(top)</a>
-<table width="50%">
+<table width="100%">
 <thead>
 <tr>
   <th>Placeholder</th>
@@ -143,7 +149,7 @@ Global Messages also have their own message format and are colured orange by def
 </tr>
 <tr>
   <td><code>%world</code></td>
-  <td>World the sender is in</td>
+  <td>World the sender is in.  If Multiverse is enabled, the colored alias of the world will be used.</td>
 </tr>
 </tbody>
 </table>
