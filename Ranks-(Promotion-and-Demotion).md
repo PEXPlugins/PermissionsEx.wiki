@@ -62,4 +62,4 @@ groups:
 
 See [[Basic Permissions Setup]] or [[Advanced Permissions Setup (Inheritance)]] for more details.
 
-<table width="100%"><tr><td>Previous: [[Commands]], Next: [[Chat-Manager]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Commands]], Next: [[ChatManager]]</td></tr></table>
