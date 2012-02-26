@@ -413,4 +413,4 @@ item-use-check: false
 
 NOTE: If you want to have permission to enter or exit a vehicle, you will also need modifyworld.interact.*
 
-<table width="100%"><tr><td>Previous: [[Chat-Manager]], Next: [[Native-API-example]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[ChatManager]], Next: [[Native-API-example]]</td></tr></table>
