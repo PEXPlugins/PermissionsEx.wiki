@@ -13,7 +13,7 @@
 *   Install ([[Installation]]) and configure ([[Plugin Configuration]]) PermissionsEx (**Make sure to read the section about permission order in the [[Plugin Configuration]] section**)
 *   **OPTIONAL**: Activate [[ModifyWorld]] by editing _plugins/Modifyworld/config.yml_ (set <code>enable: true</code>)
 *   Start your server instance
-*   Via the console, create a group called "Admins".  Add yourself to "Admins" group and add "*" permission (see [[Commands]] section))
+*   Via the console, create a group called "Admins".  Add yourself to "Admins" group and add "pex.&#42;" permission (see [[Commands]] section))
 *   Start your Minecraft client and connect to your server
 *   Open up the [[Commands]] section in a separate window
 *   Read the "Basic PermissionsEx Setup example"
@@ -31,7 +31,7 @@
 *   Testing your environment
 
 ### Setup a basic and simple permissions infrastructure <a name="basic-setup"></a> <a href="#index">(top)</a>
-Create the "Admins" group via the console with <code>pex group Admins create</code>, then add "&#42;" permission to this group with <code>pex group Admins add "&#42;"</code>.  Add yourself to this group with <code>pex user YourPlayerName group set Admins</code> as well.
+Create the "Admins" group via the console with <code>pex group Admins create</code>, then add "pex.&#42;" permission to this group with <code>pex group Admins add "pex.&#42;"</code>.  Add yourself to this group with <code>pex user YourPlayerName group set Admins</code> as well.
 
 Now connect to your server and create groups Member, VIP and Moderator.
 
@@ -61,7 +61,7 @@ Rank 100 is now the highest promotion status.  Be aware that you can't promote a
 <code>/pex group Admins prefix "&0(&4Admins&0)&7 "</code>  
   
 ### Add permissions to each group <a name="group-permissions"></a> <a href="#index">(top)</a>
-If you not already have done so remove defaults modifyworld.&#42; permission.  If you have not enabled [[ModifyWorld]], the `modifyworld.*` lines can be skipped.
+If you not already have done so remove defaults modifyworld.&#42; permission.  If you have not enabled [[ModifyWorld]], the `modifyworld.&#42;` lines can be skipped.
 
 <code>/pex group default remove modifyworld.&#42;</code>  
 <code>/pex group default add modifyworld.chat</code>  
@@ -70,7 +70,7 @@ If you not already have done so remove defaults modifyworld.&#42; permission.  I
 <code>/pex group VIP add "-modifyworld.mobtarget.monster.creeper"</code>  
 <code>/pex group Moderator add "modifyworld.&#42;"</code>  
 <code>/pex group Moderator add "-modifyworld.mobtarget.&#42;"</code>  
-<code>/pex group Admins add "&#42;"</code>  
+<code>/pex group Admins add "pex.&#42;"</code>  
 <code>/pex group Admins add "-modifyworld.mobtarget.&#42;"</code>  
 
 Now test your environment and switch to your server console
@@ -153,7 +153,7 @@ For reference, following the example above will result in the following permissi
         prefix: '&0(&4Admins&0)&7 '
         permissions:
         - -modifyworld.mobtarget.*
-        - '*'
+        - pex.&#42;
         options:
             rank: '0'
 users:
@@ -224,7 +224,7 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
       }, 
       "permissions": [
         "-modifyworld.mobtarget.*", 
-        "*"
+        "pex.*"
       ]
     }
   }
