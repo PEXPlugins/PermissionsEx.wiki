@@ -26,7 +26,7 @@ Giving users the '*' permission is not recommended at all. It causes many plugin
 
 An example of a plugin that will break when '*' is given is VanishNoPacket. You will be allowed the "vanish.silentjoin" permission implicitly which means you will always joined Vanished. This is most likely not the situation you intended.
 
-Instead of using the '*' wildcard, please try to use specific permissions when possible!
+**Instead of using the '*' wildcard, please try to use specific permissions when possible!**
 
 However if you aren't using the '*' permission anywhere, please ask on the forum.
 
