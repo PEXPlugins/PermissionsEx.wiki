@@ -10,12 +10,25 @@ Start with the page http://wiki.bukkit.org/Setting_up_a_server, or check with yo
 ## PEX denies access to a node that is in the correct group
 (Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
 
+**This glitch is now fixed in PermissionsEx 1.19+**
+
 When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
 <pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
 Sporadisk's permissions:
    multiverse.access.Kelewan</pre>
 
 This means that permission configs with uppercase characters that worked in other plugins, or in PEX versions prior to 1.16, are now unable to be matched.  The fix/workaround is to make all the nodes in your permissions settings lowercase.
+
+## Some plugin developer says PEX breaks their plugin
+While we can't guarantee no bugs will ever exist in PEX, the issue that's most likely happening is that you have given your user/group the '*' permission.
+
+Giving users the '*' permission is not recommended at all. It causes many plugins to break because you're allowing permissions that weren't meant to be allowed with a wildcard.
+
+An example of a plugin that will break when '*' is given is VanishNoPacket. You will be allowed the "vanish.silentjoin" permission implicitly which means you will always joined Vanished. This is most likely not the situation you intended.
+
+Instead of using the '*' wildcard, please try to use specific permissions when possible!
+
+However if you aren't using the '*' permission anywhere, please ask on the forum.
 
 ## Asking For Help
 The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
@@ -30,7 +43,9 @@ The people in IRC and the forums are willing to help figure out any problems tha
 
 ## Debug mode
 One of the best ways to troubleshoot a permissions problem with PEX is to turn on debug mode.  In your PEX config.yml, set the following two options:
+
 * Under the superperms section, set debug: to true
+
 * Under the main permissions section, set debug: to true
 
 When these two options are set, PEX will display all permission node checks as they occur, making it much easier to figure out why a user or group is told they don't have permissions.
