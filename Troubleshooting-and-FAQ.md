@@ -30,6 +30,23 @@ An example of a plugin that will break when '*' is given is VanishNoPacket. You 
 
 However if you aren't using the '*' permission anywhere, please ask on the forum.
 
+## The Stargate plugin gives a rude warning when the server starts up!
+This warning is because Stargate is trying to use the ancient Permissions 2.x/3.x player permissions. All modern permission handlers have dropped support for old Permissions bridges and therefore Stargate will be incompatible.
+
+We recommend you try more up-to-date alternatives such as these:
+
+* [Multiverse-Portals](http://dev.bukkit.org/server-mods/multiverse-portals/)
+
+* [Transporter](http://dev.bukkit.org/server-mods/transporter/)
+
+* [World Portal](http://dev.bukkit.org/server-mods/world-portal/)
+
+* [Wormhole X-Treme](http://dev.bukkit.org/server-mods/wormhole_x-treme/)
+
+* [Ancient Gates](http://dev.bukkit.org/server-mods/ancient-gates/)
+
+Alternatively you could suggest to the Stargate author to wormhole to the 21st century and code the plugin properly. :)
+
 ## Asking For Help
 The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
