@@ -45,8 +45,6 @@ We recommend you try more up-to-date alternatives such as these:
 
 * [Ancient Gates](http://dev.bukkit.org/server-mods/ancient-gates/)
 
-Alternatively you could suggest to the Stargate author to wormhole to the 21st century and code the plugin properly. :)
-
 ## Asking For Help
 The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
