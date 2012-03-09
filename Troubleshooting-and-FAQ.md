@@ -57,20 +57,10 @@ If you must use a * node, you can negate the nodes by adding a dash at the begin
 However, if you aren't using the * permission anywhere, please ask on the forum.
 
 ## The Stargate plugin gives a rude warning when the server starts up!
-Stargate is not compatible with PEX by Stargate author decision.   
+Until recently PEX had a case-sensitivity glitch in permission checking, this required Stargate to use the bridge instead of hasPermission.
 More details: https://github.com/TheDgtl/Stargate-Bukkit/commit/f33586ced8600c9847738cae87ac48d216d9e804#-P0
 
-We recommend you try more up-to-date alternatives such as these:
-
-* [Multiverse-Portals](http://dev.bukkit.org/server-mods/multiverse-portals/)
-
-* [Transporter](http://dev.bukkit.org/server-mods/transporter/)
-
-* [World Portal](http://dev.bukkit.org/server-mods/world-portal/)
-
-* [Wormhole X-Treme](http://dev.bukkit.org/server-mods/wormhole_x-treme/)
-
-* [Ancient Gates](http://dev.bukkit.org/server-mods/ancient-gates/)
+The author of Stargate does not personally offer support for PEX, but there is nothing in Stargate that will stop a properly coded Permissions handler from working, this includes PEX.
 
 ## Common errors in the server log/console
 
