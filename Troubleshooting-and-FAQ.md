@@ -57,8 +57,7 @@ If you must use a * node, you can negate the nodes by adding a dash at the begin
 However, if you aren't using the * permission anywhere, please ask on the forum.
 
 ## The Stargate plugin gives a rude warning when the server starts up!
-Stargate is not compatible with PEX by Stargate author decision.
- 
+Stargate is not compatible with PEX by Stargate author decision.   
 More details: https://github.com/TheDgtl/Stargate-Bukkit/commit/f33586ced8600c9847738cae87ac48d216d9e804#-P0
 
 We recommend you try more up-to-date alternatives such as these:
