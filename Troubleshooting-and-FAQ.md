@@ -56,21 +56,6 @@ If you must use a * node, you can negate the nodes by adding a dash at the begin
 
 However, if you aren't using the * permission anywhere, please ask on the forum.
 
-## The Stargate plugin gives a rude warning when the server starts up!
-This warning is because Stargate is trying to use the ancient Permissions 2.x/3.x player permissions. All modern permission handlers have dropped support for old Permissions bridges and therefore Stargate will be incompatible.
-
-We recommend you try more up-to-date alternatives such as these:
-
-* [Multiverse-Portals](http://dev.bukkit.org/server-mods/multiverse-portals/)
-
-* [Transporter](http://dev.bukkit.org/server-mods/transporter/)
-
-* [World Portal](http://dev.bukkit.org/server-mods/world-portal/)
-
-* [Wormhole X-Treme](http://dev.bukkit.org/server-mods/wormhole_x-treme/)
-
-* [Ancient Gates](http://dev.bukkit.org/server-mods/ancient-gates/)
-
 ## Common errors in the server log/console
 
 > [INFO] Server permissions file permissions.yml is empty, ignoring it
