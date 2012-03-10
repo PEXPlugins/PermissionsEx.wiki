@@ -97,7 +97,7 @@ Adding sand (12) to this example, you could use `modifyworld.blocks.(destroy|pla
 Adding this to a group, such as the default group, is as simple as using the `pex group <group> add <node>` command.
 * `pex group default add modifyworld.blocks.(destroy|place).(1-4|12)`
 
-Any extra nodes can be removed with the pex group <group> remove <node>` command.  See [[Commands]] for more on the add/remove commands.
+Any extra nodes can be removed with the `pex group <group> remove <node>` command.  See [[Commands]] for more on the add/remove commands.
 
 As you can see, the ability to use regex in permissions can save _a lot_ of typing.
 
