@@ -34,7 +34,7 @@ All configuration options of PEX stored in **_config.yml_** file.  This is an ex
 ### Configuration file description table <a name="configuration-description"></a> <a href="#index">(top)</a>
 Unless specified, possible values are <code>true</code> or <code>false</code>.
 
-**Make sure, if you add configuration directives that are not already included, that the proper formatting is used!  See [[PEX Basics, PEX File Format (YAML) Section|PEX Basics#pex-yaml-notes]] for details!**
+**Make sure, if you add configuration directives that are not already included, that the proper formatting is used!  See [[PEX Basics, PEX File Format (YAML) Section|Pex-basics#wiki-pex-yaml-notes]] for details!**
 <table width="100%">
 <tr>
     <th width="40%">Node</td>
