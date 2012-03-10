@@ -1,4 +1,4 @@
-ChatManager - a new add-on, introduced in PEX 1.13. ChatManager offers a reliable, "out of the box" functionality of a conventional chat plugin like a iChat or HeroChat. Flexible chat customization, per user/group message format, ranged chat with global chat mode. Of course ChatManager has basic features, like chat colours and prefixes/suffixes..
+ChatManager, introduced in PEX 1.13, offers reliable "out of the box" functionality of a conventional chat plugin like a iChat or HeroChat.  ChatManager offers basic chat customization such as chat colours and prefixes/suffixes, as well as a per user/group message format and a ranged chat with global chat mode.
 
 ChatManager now supports Multiverse fancy world aliases in chat!
 
@@ -14,13 +14,16 @@ ChatManager now supports Multiverse fancy world aliases in chat!
 
 ## Configuration <a name="Configuration"></a> <a href="#index">(top)</a>
 **ChatManager is disabled by default**
-To enable it, you have to place the ChatManager.jar file in your plugins directory, as well as edit the <code>plugins/ChatManager/config.yml</code>file.  An example:
 
+To enable ChatManager after it is installed, you will need to edit the default config.yml in the ChatManager directory and set `enable` to `true`.
+
+An example ChatManager config file:
 <pre>enable: true
-ranged-mode: false
 chat-range: 100.0
-message-format: '<%prefix%player%suffix> %message'
-global-message-format: '<%prefix%player%suffix> &e%message'</pre>
+display-name-format: '%prefix%player%suffix'
+global-message-format: <%prefix%player%suffix> &e%message
+message-format: <%prefix%player%suffix> %message
+ranged-mode: false</pre>
 
 ### Configuration properties <a name="Configuration-properties"></a> <a href="#index">(top)</a>
 <table width="100%">
@@ -47,7 +50,6 @@ global-message-format: '<%prefix%player%suffix> &e%message'</pre>
 </tr>
 </tbody>
 </table>
-
 **NOTE: If you remove the &lt; and &gt; from the lines for the messages, the new message format must be in quotes as YAML can not parse the % characters.  For example, `<%prefix%player%suffix> &e%message` becomes `"%prefix%player%suffix &e%message"`**
 
 ### User/Group options <a name="wiki-User/Group-options"></a> <a href="#index">(top)</a>
@@ -113,7 +115,7 @@ ChatManager also has a few permissions:
 </table>
 
 ## Ranged Mode <a name="wiki-ranged-mode"></a> <a name="Ranged-Mode"></a> <a href="#index">(top)</a>
-ChatManager contains a Ranged Mode feature.  When this mode is enabled, any message is limited by the specified range (default range is 100 blocks).  What this means is that a message can be seen only if a player is with the specified range of the player who typed the message (think of someone who too far away to hear someone else talking).  
+ChatManager contains a Ranged Mode feature.  When this mode is enabled, any message is limited by the specified range (default range is 100 blocks).  What this means is that a message can be seen only if a player is with the specified range of the player who typed the message (think of someone who too far away to hear someone else talking).
 
 ChatManager also includes a Global Message feature which requires a special permission (<code>chatmanager.chat.global</code>) node to use this ability.   Global Messages are messages that are not limited by range.
 
@@ -133,7 +135,7 @@ Global Messages also have their own message format and are colured orange by def
 <tbody>
 <tr>
   <td><code>%message</code></td>
-  <td>Message text</td>             
+  <td>Message text</td>
 </tr>
 <tr>
   <td><code>%player</code></td>
@@ -199,4 +201,4 @@ ChatManager also has time placeholders which are based on the php date() functio
 </tbody>
 </table>
 
-<table width="100%"><tr><td>Previous: [[Ranks-(Promotion-and-Demotion)]], Next: [[Modifyworld]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Commands]], Next: [[Modifyworld]]</td></tr></table>
