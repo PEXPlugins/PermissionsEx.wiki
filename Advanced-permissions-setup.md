@@ -60,7 +60,7 @@ The relevant portion of the permissions file now looks like this:
 
 It's not a large reduction with this example, but if a server has multiple groups with a dozen or more nodes in common with the groups, the file size savings can be considerable.
 
-This inheritance can also be applied at a world level for servers with multiple worlds.  See the [[Multiworld inheritance section|Advanced Permissions Setup#pex-multiworld-inhertiance]] page for more.
+This inheritance can also be applied at a world level for servers with multiple worlds.  See the [[Multiworld inheritance section|Advanced-permissions-setup#wiki-pex-multiworld-inhertiance]] page for more.
 
 ### Regular Expressions <a name="pex-regex"></a> <a href="#index">(top)</a>  
 Regular Expressions, also known as regex or regexp, is a way to 'match' strings of text, such as particular characters, words, or patterns of characters.  PEX supports a subset of regex in it's permission node checks.
