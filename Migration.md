@@ -39,7 +39,7 @@ What these commands did:
 4. Switch the backend from the permissions 2 compatibility to the native PEX file backend
 
 #### Migration to a SQL backend  <a name="migrate-from-p2-3-sql-backend"></a> <a href="#index">(top)</a>
-(This section assumes that you have a working MySQL or SQLite server and have followed the [[Plugin-Configuration]] page for configuring PEX to use a SQL backend.)
+This section assumes that you have a working MySQL or SQLite server.  Please take a look at the [[SQL Back-end section of the Plugin Configuration|Plugin-Configuration#wiki-mysql-backend-configuration]] page for configuring PEX to use a SQL backend.
 
 3. ```pex dump sql "permissions.sql"```
 4. Shut down your server.
