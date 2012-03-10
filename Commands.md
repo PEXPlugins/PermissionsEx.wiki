@@ -1,4 +1,4 @@
-PEX provides a rich command system, which gives you the ability to control almost every aspect of PEX from either the server console or in game.
+PEX provides a rich command system, allowing you to control almost every aspect of PEX from either the server console or in game.
 
 Help plugin support is also implemented (if installed, of course). Just type /help PermissionsEx.
 
@@ -78,7 +78,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
     <td>Dump the users/groups list to the selected <backend> format</td>
 </tr>
 </table>
-  
+
 ## World Inheritance Management <a name="wiki-world-management"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
@@ -363,4 +363,4 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 </table>
 
-<table width="100%"><tr><td>Previous: [[Migrate from Permissions]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Ranks (Promotion and Demotion)]], Next: [[ChatManager]]</td></tr></table>
