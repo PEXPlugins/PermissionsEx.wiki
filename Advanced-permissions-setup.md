@@ -1,0 +1,202 @@
+In this section, we will cover the more advanced features of PEX, such as inheritance, regular expression (regex) support and multi-world permissions.
+
+## Contents <a name="wiki-index"></a>
+* <a href="#pex-inheritance">Permissions Inheritance</a>
+    * <a href="#pex-inheritance-rules">Permissions Inheritance Rules</a>
+    * <a href="#pex-convert">Converting Existing Groups To Use Inheritance</a>
+* <a href="#pex-regex">Regular Expressions</a>
+* <a href="#pex-multiworld">Multiworld</a>
+
+### Permissions Inheritance<a name="pex-inheritance"></a> <a href="#index">(top)</a>
+Many servers are configured to have multiple groups, with each group in the ranking adding new permissions as a player advances.  Permissions inheritance allows the admin to configure this while minimizing the amount of duplicated nodes for each group.
+
+This section assumes that you have successfully completed the [[Basic Permissions Setup]] tutorial.  If you haven't done this yet and you want to start directly with this tutorial, it is not guaranteed that you will understand each step here as this tutorial builds upon the earlier sections.
+
+Using the example from the [[Basic Permissions Setup]], you may have noticed that the Member, VIP and Moderator groups all share a permissions node, the modifyworld.* node.  This is unnecessary with inheritance.
+
+### Permissions Inheritance Rules<a name="pex-inheritance-rules"></a> <a href="#index">(top)</a>
+When dealing with inheritance, PEX follows a few rules:
+
+* Player specific settings (prefix, suffix, permission nodes, etc) are evaluated before group level settings
+* Settings that are part of the group the player is a member of are evaluated before inherited settings
+
+### Converting Existing Groups To Use Inheritance<a name="pex-convert"></a> <a href="#index">(top)</a>
+Converting an existing group to use inheritance is easy with the <code>pex group <group> parents set <parents></code> command.
+
+#### Convert the VIP and Moderator groups
+* <code>pex group VIP parents set Member</code>
+* <code>pex group Moderator parents set VIP</code>
+
+#### Remove the redundant nodes
+* <code>pex group VIP remove modifyworld.*</code>
+* <code>pex group Moderator remove modifyworld.*</code>
+
+At this point, the VIP and Moderator groups still have the same access as before as the VIP group inherits the `modifyworld.*` node from the Member group while adding the `-modifyworld.mobtarget.monster.creeper` node, and the Moderator group inherits it's nodes from the VIP group (including the nodes it inherited from the Member group) while adding the `-modifyworld.mobtarget.*` node.
+
+The relevant portion of the permissions file now looks like this:
+<pre>    Member:
+        prefix: '&0(&8M&7ember&0)&7 '
+        permissions:
+        - modifyworld.*
+        options:
+            rank: '900'
+    VIP:
+        prefix: '&0(&eVIP&0)&7 '
+        inheritance:
+        - Member
+        permissions:
+        - -modifyworld.mobtarget.monster.creeper
+        options:
+            rank: '800'
+    Moderator:
+        prefix: '&0(&1Moderator&0)&7 '
+        inheritance:
+        - VIP
+        permissions:
+        - -modifyworld.mobtarget.*
+        options:
+            rank: '100'</pre>
+
+It's not a large reduction with this example, but if a server has multiple groups with a dozen or more nodes in common with the groups, the file size savings can be considerable.
+
+This inheritance can also be applied at a world level for servers with multiple worlds.  See the [[Multiworld inheritance section|Advanced Permissions Setup#pex-multiworld-inhertiance]] page for more.
+
+### Regular Expressions <a name="pex-regex"></a> <a href="#index">(top)</a>
+Regular Expressions, also known as regex or regexp, is a way to 'match' strings of text, such as particular characters, words, or patterns of characters.  PEX supports a subset of regex in it's permission node checks.
+
+PEX supports open and closed parentheses `( )` for grouping, a pipe `|` for "or", and a dash `-` for through (as in numbers 1 through 5).
+
+To use it, place the conditions/keywords and/or id numbers in a group, separated by a pipe or a dash if wanting to cover multiple numbers in a sequence.
+
+If this is confusing, worry not.  There is a reason why several technical book publishers sell books dedicated to regular expressions.  Fortunately, for the purposes of PEX and permission nodes, it's much simpler to deal with, especially with examples of it in action.
+
+Assume that you have a group that you don't want opening the following:
+
+* Dispensers (23)
+* Chests (54)
+* Furnaces (61 unlit, 62 lit)
+* Jukeboxes (84)
+
+You could have a set of nodes like this:
+<pre>- -modifyworld.blocks.interact.23
+- -modifyworld.blocks.interact.54
+- -modifyworld.blocks.interact.61
+- -modifyworld.blocks.interact.62
+- -modifyworld.blocks.interact.84</pre>
+
+However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line: `- -modifyworld.blocks.interact.(23|54|61|62|84)`
+
+If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.(1-4)`
+
+You can also use 'or' on other parts of the node.
+
+Keeping with the previous example, adding the ability to place the blocks looks like `modifyworld.blocks.(destroy|place).(1-4)`
+Adding sand (12) to this example, you could use `modifyworld.blocks.(destroy|place).(1-4|12)`
+
+Adding this to a group, such as the default group, is as simple as using the `pex group <group> add <node>` command.
+* `pex group default add modifyworld.blocks.(destroy|place).(1-4|12)`
+
+Any extra nodes can be removed with the pex group <group> remove <node>` command.  See [[Commands]] for more on the add/remove commands.
+
+As you can see, the ability to use regex in permissions can save _a lot_ of typing.
+
+### File Back-end Example
+In the interest of completeness, this is the full permissions file after the inheritance and regex commands listed above.
+<pre>groups:
+    default:
+        default: true
+        options:
+            rank: '1000'
+        permissions:
+        - modifyworld.chat
+        - modifyworld.blocks.(destroy|place).(1-4|12)
+    Member:
+        prefix: '&0(&8M&7ember&0)&7 '
+        permissions:
+        - modifyworld.*
+        options:
+            rank: '900'
+    VIP:
+        prefix: '&0(&eVIP&0)&7 '
+        inheritance:
+        - Member
+        permissions:
+        - -modifyworld.mobtarget.monster.creeper
+        options:
+            rank: '800'
+    Moderator:
+        prefix: '&0(&1Moderator&0)&7 '
+        inheritance:
+        - VIP
+        permissions:
+        - -modifyworld.mobtarget.*
+        options:
+            rank: '100'
+    Admins:
+        prefix: '&0(&4Admins&0)&7 '
+        permissions:
+        - -modifyworld.mobtarget.*
+        - modifyworld.*
+        - permissions.*
+        options:
+            rank: '0'
+users:
+    AnotherPlayer:
+        group:
+        - default
+    YourPlayerName:
+        group:
+        - Admins</pre>
+
+
+### Multiworld<a name="pex-multiworld"></a> <a href="#index">(top)</a>
+Having several maps (or worlds) on a server is a common way to offer more than one game play experience.  However, not all commands are suitable for all worlds.  You wouldn't want a hardcore survival world to have access to the give command, but it may be perfectly fine, if not required, in a world intended for free building.  Fortunately, limiting a permission node to a specific world is easy with PEX by specifying the world when adding the permission node.
+
+Assume the following server setup:
+
+* A survival world with Nether and End worlds (named survival)
+* A free build world (named freebuild)
+* A group (pvp) that has the ability to build in the survival world only (modifyworld.*)
+* A group (build) that has the ability to build in the survival and free build world (modifyworld.*)
+
+See [[Modifyworld]] page for details on block placement permission nodes.
+
+The commands to set this up are:
+* `/pex group pvp add modifyworld.* survival` (add build permissions to the survival world for the pvp group)
+* `/pex group build add modifyworld.* freebuild` (add build permissions to the freebuild world for the build group)
+* `/pex group build parents set pvp` (Set the build group to inherit the permission to build in the survival world)
+
+The resulting permissions will look like this in the file back-end:
+<pre>groups:
+        pvp:
+        permissions:
+        worlds:
+            survival:
+                permissions:
+                - modifyworld.*
+        build:
+        inheritance:
+        - pvp
+        permissions:
+        worlds:
+            freebuild:
+                permissions:
+                - modifyworld.*</pre>
+
+#### Multiworld inheritance<a name="pex-multiworld-inhertiance"></a> <a href="#index">(top)</a>
+You may have noticed the flaw in this setup, which is neither group had permission to build in the Nether and End worlds.  This can be corrected in two ways:
+* Add the `modifyworld.*` node to each world individually
+* Set up world-level inheritance using `/pex world <world> inherit <parentWorlds>`
+
+* `/pex world pvp_nether inherit pvp`
+* `/pex world pvp_the_end inherit pvp`
+
+These commands look like the following in the file back-end:
+<pre>worlds:
+    pvp_nether:
+        inheritance:
+        - pvp
+    pvp_the_end:
+        inheritance:
+        - pvp</pre>
+<table width="100%"><tr><td>Previous: [[Basic Permissions Setup]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
