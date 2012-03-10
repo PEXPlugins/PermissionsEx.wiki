@@ -130,45 +130,45 @@ All permissions info is stored in the _**permissions.yml**_ file (filename is al
 Here is an example permissions.yml:  
 
 <pre>users:
-        t3hk0d3:
-            group: default
-            permissions:
-            - permissions.*
-            worlds:
-                world:
-                    permissions:
-                    - test.*
-                    group:
-                    - testers
-                    prefix: '&5[YARR]&f'
-    groups:
-        default:
-            default: true
-            permissions:
-            - -modifyworld.blocks.interact.23
-            - modifyworld.*
-        admins:
-            inheritance:
-            - default
-            permissions:
-            - example.permission
-            - -punish.noobs
-            options:
-                test.test: '100500'
-            worlds:
-                nether:
-                    permissions:
-                    - nocheat.fly
-                    prefix: '&7[ADMIN FROM HELL]'
-        testers:
-            inheritance:
-            - admins
-            options:
-                test.test: '9000'
-    worlds:
-        nether:
-            inheritance:
-            - world</pre>
+    t3hk0d3:
+        group: default
+        permissions:
+        - permissions.*
+        worlds:
+            world:
+                permissions:
+                - test.*
+                group:
+                - testers
+                prefix: '&5[YARR]&f'
+groups:
+    default:
+        default: true
+        permissions:
+        - -modifyworld.blocks.interact.23
+        - modifyworld.*
+    admins:
+        inheritance:
+        - default
+        permissions:
+        - example.permission
+        - -punish.noobs
+        options:
+            test.test: '100500'
+        worlds:
+            nether:
+                permissions:
+                - nocheat.fly
+                prefix: '&7[ADMIN FROM HELL]'
+    testers:
+        inheritance:
+        - admins
+        options:
+            test.test: '9000'
+worlds:
+    nether:
+        inheritance:
+        - world</pre>
 
 This file layout should be self-explanatory if you have ever used the old Permissions 2.x or 3.x plugins.
 
