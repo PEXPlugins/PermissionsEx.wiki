@@ -78,7 +78,7 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 </tr>
 <tr>
     <td><code>permissions.debug</code></td>
-    <td>Enables or disables PEX permissions debug mode.  See the [[Commands, Utility Commands|Commands#wiki-utility-commands]] and [[Troubleshooting and FAQ, Debug Mode|Troubleshooting-and-FAQ#debug-mode]] sections for more.</td>
+    <td>Enables or disables PEX permissions debug mode.  See the [[Commands, Utility Commands|Commands#wiki-utility-commands]] and [[Troubleshooting and FAQ, Debug Mode|Troubleshooting-and-FAQ#wiki-pex-debug]] sections for more.</td>
 </tr>
 <tr>
     <td><code>permissions.basedir</code></td>
