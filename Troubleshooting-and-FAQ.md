@@ -2,80 +2,75 @@ PermissionsEX allows for a great deal of control over your server, especially wi
 
 What follows is an attempt to provide troubleshooting tips and a list of Frequently Asked Questions.
 
-## Asking For Help
+## Contents <a name="faq-index"></a>
+* <a href="#pex-help">Asking for Help</a>
+* <a href="#pex-only">Have You Tried it with just bukkit and PEX?</a>
+* <a href="#pex-debug">Debug Mode</a>
+* <a href="#pex-faq">Frequently Asked Questions/Seen Errors</a>
+    * <a href="#pex-problems">Frequently Seen problems</a>
+        * <a href="#pex-node-deny">PEX Denies Access to a Node that is in the Correct Group</a>
+        * <a href="#pex-extra-perms">Plugin $FOO is giving me permission $BAR when I didn't tell it to!</a>
+    * <a href="#pex-errors">Frequently Seen Errors</a>
+        * <a href="#pex-error-tab">ERROR: while scanning for the next token found character '\t'...</a>
+        * <a href="#pex-not-accessable">Permissions manager is not accessable. Is the PermissionsEx plugin enabled?</a>
+        * <a href="#pex-unexpected-exception">Unexpected exception while parsing console command...</a>
+
+## Asking For Help<a name="pex-help"></a> <a href="#index">(top)</a>
 The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
 * Be specific in what the problem is.  Good info = 'This error appeared when I tried to run the command pex 'reload'.  Bad info = This error appeared when I try to run any command.
-
 * Link or post to your permissions.yml and config.yml using one of the free services such as pastebin (http://pastebin.com/) or equivalent.
-
 * As with your permissions and config files, link or post your server startup log, starting with the bukkit version line (<code>[INFO] This server is running Craftbukkit version git-Bukkit-1.0.1-R1-b1597jnks (MC: 1.0.1) (Implementing API version 1.0.1-R1)</code>)
-
 * If you don't or can't use pastebin (or equivalent), please oh please, _use code tags so the formatting of the text is preserved!_  Most forum software will remove extra spaces in posts, and the YAML format is _very sensitive_ to spacing!
 
-## Have You Tried it with just bukkit and PEX?
-There is nothing special about a minecraft server host.  You can quite easily set up a test server on virtually any machine you have.  Testing with just PEX installed can help quickly narrow down a problem by eliminating the potential of other conflicting plugins that might be blocking PEX or just general incompatibilities (and they do exist).
+## Have You Tried it with just bukkit and PEX?<a name="pex-only"></a> <a href="#index">(top)</a>
+At a base level. there is nothing special about a minecraft server host.  You can quite easily set up a test server on virtually any machine you have.  Testing with just PEX installed can help quickly narrow down a problem by eliminating the potential of other conflicting plugins that might be blocking PEX or just general incompatibilities (and they do exist).
 
 Start with the page http://wiki.bukkit.org/Setting_up_a_server, or check with your favorite search engine for further instructions.
 
-## Debug mode
+## Debug Mode<a name="pex-debug"></a> <a href="#index">(top)</a>
 One of the best ways to troubleshoot a permissions problem with PEX is to turn on debug mode.  In your PEX config.yml, set the following two options:
 
 * Under the superperms section, set debug: to true
-
 * Under the main permissions section, set debug: to true
 
-When these two options are set, PEX will display all permission node checks as they occur for all players, making it much easier to figure out why a user or group is told they don't have permissions.
+When these two options are set, PEX will display all permission node checks as they occur, making it much easier to figure out why a user or group is told they don't have permissions.
 
-When you are done, it is recommended to set the main debug line back to false, but leave the one for superperms turned on.  Don't worry about PEX spamming your console or log, the debug output will not appear with this setting until you run <code>pex toggle debug</code> or `pex user <user> toggle debug` for debug info for a single player.
+When you are done, it is recommended to set the main debug line back to false, but leave the one for superperms turned on.  Don't worry about PEX spamming your console or log, the debug output will not appear with this setting until you run <code>pex toggle debug</code>.
 
 See [[Plugin-Configuration]] for more on the PEX config.yml file
 
-## PEX denies access to a node that is in the correct group
-(Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
-
+### Frequently Asked Questions/Seen Errors</a> <a name="pex-faq"></a> <a href="#index">(top)</a>
+#### Frequently Seen Errors</a> <a name=pex-problems"></a> <a href="#index">(top)</a>
+##### PEX Denies Access to a Node that is in the Correct Group<a name="pex-node-deny"></a> <a href="#index">(top)</a>
 **This glitch is now fixed in PermissionsEx 1.19+**
+(Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
 
 When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
 <pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
+
 Sporadisk's permissions:
    multiverse.access.Kelewan</pre>
 
 This means that permission configs with uppercase characters that worked in other plugins, or in PEX versions prior to 1.16, are now unable to be matched.  The fix/workaround is to make all the nodes in your permissions settings lowercase.
 
-## Some plugin developer says PEX breaks their plugin
-While we can't guarantee no bugs will ever exist in PEX, the issue that's most likely happening is that you have given your user/group the * permission.
+##### Plugin $FOO is giving me permission $BAR when I didn't tell it to!<a name="pex-extra-perms"></a> <a href="#index">(top)</a>
+Did you miss the [[Important Information on the * Node section|Basic Permissions Setup#wiki-kitchen-sink-notes]] on the [[Basic Permissions Setup]] page?  In case you did, here it is again:
 
-Giving users the * permission is not recommended at all. It causes many plugins to break because you're allowing permissions that weren't meant to be allowed with a wildcard.
+* PEX does support a 'give all permissions' node with `'*'`.  However, before using this, read and understand how it works and it's possible side affects.  (This subject generates _a lot_ of traffic on the forums.  Due to this, it's not recommended to use `'*'`.)
+    * At first glance, it seems simple, giving a group `'*'` gives it access to all permission nodes.  The catch is that there may be permission nodes that you normally would not want a group to have.
+    To illustrate, consider the plugin VanishNoPacket (Referred to as VNP.  Note that we are not picking on this plugin, it just happens to be one of the more commonly mentioned plugins in the forums).  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server invisible and without any announcement, which often is not what is wanted.  This behavior can be dealt with by negating the nodes in question, but it still catches a lot of people off guard.
 
-An example of a plugin that will break when * is given is VanishNoPacket. You will be allowed the "vanish.silentjoin" permission implicitly which means you will always joined Vanished. This is most likely not the situation you intended.
+However if you aren't using the `'*'` permission anywhere, please ask on the forum.
 
-**Instead of using the * wildcard, please try to use specific permissions when possible!**
+#### Frequently Seen Errors<a name="pex-errors"></a> <a href="#index">(top)</a>
+##### `ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>", line 3, column 1: default: true ^`<a name="error-tab"></a> <a href="#index">(top)</a>
+* This isn't a PEX error, this is a generic YAML error.  PEX uses the YAML file format for it's config file.  YAML is case sensitive ('A' is not the same as 'a') and tabs are **not allowed**.  This error, with the '\t', is saying that you have a tab in your config file.  PEX will unload itself with an error such as this.  Check your config files for tabs (http://yaml-online-parser.appspot.com/ is a great help for doing this).  See the [[PEX File Format (YAML)|PEX Basics#pex-yaml-notes]] section for more.
 
-If you must use a * node, you can negate the nodes by adding a dash at the beginning of the node name.  If you are using a file backend, make sure it comes before the * node, otherwise it will not be found by PEX.
-
-However, if you aren't using the * permission anywhere, please ask on the forum.
-
-## The Stargate plugin gives a rude warning when the server starts up!
-Until recently PEX had a case-sensitivity glitch in permission checking, this required Stargate to use the bridge instead of hasPermission.
-More details: https://github.com/TheDgtl/Stargate-Bukkit/commit/f33586ced8600c9847738cae87ac48d216d9e804#-P0
-
-The author of Stargate does not personally offer support for PEX, but there is nothing in Stargate that will stop a properly coded Permissions handler from working, this includes PEX.
-
-## Common errors in the server log/console
-
-> [INFO] Server permissions file permissions.yml is empty, ignoring it
-
-* This is not a PEX error.  This is a message from bukkit stating that the permissions.yml _in the server directory, not the PEX directory_, is empty.  This is safe to ignore.
-
-> ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>", line 3, column 1: default: true ^
-
-* This isn't a PEX error, this is a generic YAML error.  PEX uses the YAML file format for it's config file.  YAML is case sensitive ('A' is not the same as 'a') and tabs are **not allowed**.  This error, with the '\t', is saying that you have a tab in your config file.  PEX will unload itself with an error such as this.  Check your config files for tabs (http://yaml-online-parser.appspot.com/ is a great help for doing this).
-
-> [SEVERE] java.lang.RuntimeException: Permissions manager is not accessable. Is the PermissionsEx plugin enabled?
-
+##### `[SEVERE] java.lang.RuntimeException: Permissions manager is not accessable. Is the PermissionsEx plugin enabled?`<a name="pex-not-accessable"></a> <a href="#index">(top)</a>
 * This is a somewhat generic error that has appear when PEX either unloads itself due to a file configuration problem or another permissions manager has loaded before PEX and has "blocked" PEX from dealing with permissions.  Check your server logs for errors regarding PEX or other permissions managers loading before PEX.
 
-> [WARNING] Unexpected exception while parsing console command org.bukkit.command.CommandException: Unhandled exception executing command 'pex' in plugin PermissionsEx
-
+##### `[WARNING] Unexpected exception while parsing console command org.bukkit.command.CommandException: Unhandled exception executing command 'pex' in plugin PermissionsEx`<a name="pex-unexpected-exception"></a> <a href="#index">(top)</a>
 * This error can appear when running a PEX command and your permissions file is missing a section, such as trying to set a ranking ladder group when you don't have any groups defined.  Make sure you have at least one group defined before doing anything else.
+
+<table width="100%"><tr><td>Previous: [[Native API example]], Next: [[Home]]</td></tr></table>
