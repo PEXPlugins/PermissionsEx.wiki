@@ -64,7 +64,7 @@ Did you miss the [[Important Information on the * Node section|Basic Permissions
 However if you aren't using the `'*'` permission anywhere, please ask on the forum.
 
 #### Frequently Seen Errors<a name="pex-errors"></a> <a href="#index">(top)</a>
-##### `ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>", line 3, column 1: default: true ^`<a name="error-tab"></a> <a href="#index">(top)</a>
+##### `ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>", line 3, column 1: default: true ^`<a name="pex-error-tab"></a> <a href="#index">(top)</a>
 * This isn't a PEX error, this is a generic YAML error.  PEX uses the YAML file format for it's config file.  YAML is case sensitive ('A' is not the same as 'a') and tabs are **not allowed**.  This error, with the '\t', is saying that you have a tab in your config file.  PEX will unload itself with an error such as this.  Check your config files for tabs (http://yaml-online-parser.appspot.com/ is a great help for doing this).  See the [[PEX File Format (YAML)|Pex-basics#wiki-pex-yaml-notes]] section for more.
 
 ##### `[SEVERE] java.lang.RuntimeException: Permissions manager is not accessable. Is the PermissionsEx plugin enabled?`<a name="pex-not-accessable"></a> <a href="#index">(top)</a>
