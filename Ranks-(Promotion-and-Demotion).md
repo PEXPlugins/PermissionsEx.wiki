@@ -1,44 +1,61 @@
-The promotion system is based on group ranks.  The higher the number assigned to <code>rank:</code>, the lower the group.
+Many servers have multiple groups.  Some are configured with a hierarchy of groups where there are various levels of groups, with each successive group having more permissions and 'perks'.  Role Playing themed servers, for example, make very heavy use of this idea.  PEX makes implementing this concept easy with it's support for _rank ladders_.
 
-Use ```/pex promote <user>``` and ```/pex demote <user>``` to quickly modify your user's permissions.
+## Contents <a name="wiki-index"></a>
+* <a href="#pex-ranks">Basic PEX Ranking</a>
+    * <a href="#pex-assigning-ranks">Assigning Ranks to a Group</a>
+    * <a href="#pex-promodemo">Promoting and Demoting</a>
+* <a href="#pex-multiranks">Multiple Ranking Ladders</a>
 
-Ranks are a special option; they cannot be less than 1. A rank can be cleared by setting it to 0.
 
-Example permissions.yml output:
+### Basic PEX Ranking<a name="pex-ranks"></a> <a href="#index">(top)</a>
+The PEX ranking system is based upon group ranks.  The higher the number assigned to the rank, the lower the group is on the ladder.  This means that a rank number of 1 is the highest rank PEX offers, with larger numbers being considered a lower rank (less is more).  Removing a group from a ranking ladder can be done by assigning the group a rank value of zero (`0`).
 
-<pre>groups:
-        guest:
-            default: true
-            options:
-                rank: '1000'
-        player:
-            options:
-                rank: '900'
-        moderator:
-            options:
-                rank: '100'
-        admin:
-            options:
-                rank: '1'</pre>
+### Assigning Ranks to a Group<a name="pex-assigning-ranks"></a> <a href="#index">(top)</a>
+The basic command for assigning a rank to a group is `pex group <group> rank <rank>`.  This will assign the specified group the rank number you enter in the info section of your permissions for the group.
 
-When there is only a single ladder that is not specifically named (more below), PEX will internally name it "default".  Permission nodes dealing with promotion and demotion must refer to the name default.
+For example, if you assigned a group named "trusted" a rank value of 100, you would run `pex group trusted rank 100`.  The resulting entry in a file back-end would look like this:
+<pre>  trusted:
+    options:
+      rank: '100'</pre>
 
-## Ranking ladders
-Ranking ladders are kind of ranking spaces. This allow you to have separate communities.
+### Promoting and Demoting<a name="pex-promodemo"></a> <a href="#index">(top)</a>
+Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easily promote and demote a player.  The permission nodes are `permissions.user.promote.<ladder>` and `permissions.user.demote.<ladder>`, and must have the ladder name specified in the node.
 
-For example, pretend you have two communities called CityA and CityB.
+**If there is a single ladder on a server, it does not have to be named.  If it is not named, PEX will internally name it "default" when performing permissions checks for promotion and demotion command access**.  For example, `permissions.user.promote.default` needs to be given to a group that will have promote abilities.  The promote and demote commands, if a ladder is not specified, will assume the "default" ladder.
 
-Cities have own leader (Mayor), own officials (Sheriff), regular members (Citizen) and recruits (Recruit, the lowest rank).  Only Mayors should have the ability to promote or demote members.  For that we need two identical ladders "CityA" and "CityB".
+* The command of `/pex promote Jim` needs the permission node `permissions.user.promote.default`
+* The command of `/pex demote Jim` needs the permission node `permissions.user.demote.default`
 
-Ladders require a group for each rank.  For example: CityA-Mayor, CityA-Sheriff, CityA-Member, and CityA-Recruit.  Same thing for CityB.
+See [[Multiple Ranking Ladders|Ranks (Promotion and Demotion)#pex-multiranks]] for information on multiple ladder setups.
 
-You can assign the ranks using the <code>pex group <group> rank <rank> <ladder></code> commands.  Example:  
-```pex group CityA-Major rank 100 CityA```
-```pex group CityA-Sheriff rank 200 CityA```
+## Multiple Ranking Ladders<a name="pex-multiranks"></a> <a href="#index">(top)</a>
+PEX also supports having multiple ranking ladders, each with their own name and permission nodes.  This allow you to have separate communities with their own hierarchy.
 
-Same thing for CityB.
+Creating a separate ranking ladder, referred to as a _named ladder_, is as simple as adding the name of the ladder to the end of the command used to create or assign a rank to a group: `pex group <group> rank <rank> <ladder>`.
 
-Now CityA and CityB can't interfere with each other or any other ladders you might want.  Permission nodes and commands for promotion and demotion will need to refer to the ladder by name.
+As mentioned earlier, permission nodes and commands for promotion and demotion need to specify the ladder by name: `permissions.user.promote.<ladder>` and `/pex promote <user> <ladder>`
+
+For example, pretend you have two communities called CityA and CityB.  Each city has it's own leader (called the Mayor), it's own officials (such as a Sheriff), regular members (Citizen) and recruits (Recruit).  Only Mayors should have the ability to promote or demote members of the city.
+
+To set this up for each city, we will need to make two ladders and name them "CityA" and "CityB".
+
+CityA setup commands:
+
+* `pex group CityA-Major rank 100 CityA`
+* `pex group CityA-Sheriff rank 200 CityA`
+* `pex group CityA-Citizen rank 300 CityA`
+* `pex group CityA-Recruit rank 400 CityA`
+
+CityB's setup would be the same, just with CityB replacing any reference to CityA.
+
+But how does the CityA-Major group promote and demote players on the CityA ladder?  Assign the CityA-Major group the permission node for the CityA ladder:
+
+* `/pex group CityA-Major add permissions.user.promote.CityA`
+* `/pex group CityA-Major add permissions.user.demote.CityA`
+
+If the CityA-Major wanted to promote a player named Bob, they would use the command `/pex promote Bob CityA`.
+
+This is what a section of a file back-end permissions file would look like if the above example is used:
 <pre>
 groups:
     CityA-Major:
@@ -56,10 +73,7 @@ groups:
     CityB-Sheriff:
         options:
             rank: '200'
-            rank-ladder: CityB</pre>
+            rank-ladder: CityB
+...</pre>
 
-**Note:** If a ranking ladder is named, even if it is the only ladder defined, any promotion and demotion commands *must* use the name of the ladder.
-
-See [[Basic Permissions Setup]] or [[Advanced Permissions Setup (Inheritance)]] for more details.
-
-<table width="100%"><tr><td>Previous: [[Commands]], Next: [[ChatManager]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Advanced Permissions Setup]], Next: [[Commands]]</td></tr></table>
