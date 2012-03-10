@@ -1,43 +1,38 @@
-Modifyworld is a very powerful PermissionsEx feature.  If you set <code>permissions.modifyworld.enable</code> to <code>true</code> you can decide what a user or group can or can't do in your world with very fine grained control!  
+Modifyworld is a very powerful PermissionsEx feature.  When enabled, it allows you very fine grained control over what players can do in your world, what will affect them, what items and blocks they are allowed to have, and what items or blocks they can use on other blocks and items (don't want them using a stone pickaxe on wood?  You can block it with modifyworld!).
 
-If you enable <code>itemRestrictions</code> in your configuration as well, you will have full control over the players inventory as well.
+For example, a new player joins your server and you didn't notice it because you where AFK.  With the right permissions configuration for ModifyWorld, they will be unable to do anything unless you promote or change their group!
 
-For example, a new player joins your server and you didn't notice it because you where afk.  With the right permissions configuration for ModifyWorld, they will be unable to do anything unless you promote or change their group!
+## Contents<a name="Index">
+* <a href="#mw-notes">Modifyworld Notes</a>
+    * <a href="#mw-important-notes">**IMPORTANT NOTICES**</a>
+* <a href="#mw-configuration">Configuration</a>
+    * <a href="#mw-configuration-props">Configuration Properties</a>
+* <a href="#Generic">Generic Nodes</a>
+* <a href="#Blocks">Block Nodes</a>
+* <a href="#Items">Item Nodes</a>
+* <a href="#Entities">Entity Nodes</a>
+    * <a href="#Entities-values">Possible &lt;entityName&gt; Values</a>
+* <a href="#Vehicles">Vehicle Nodes</a>
+
+## Modifyworld Notes<a name="mw-notes"></a> <a href="#Index">(top)</a>
 
 This section **requires** that you have **at least read the [[Basic Permissions Setup]]**, which includes a basic structured group layout that allows the default group to only chat. 
 
 By default, PEX doesn't restrict the default group.  This is by design.  You should change the default group according to your needs before using it to get used to the command layout.
 
-That said, take a look to the INDEX of the configurable modifyworld restriction nodes table.  This requires that you have read the [[Commands]] and [[Plugin Configuration]] section.
-
-**Hints**
-
-* Negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
-
-* Per the features page, you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
-
-**IMPORTANT NOTICES**  
-
-* Thanks to Bukkit user @Tang we where notified about one issue with modifyworld.blocks.place.&lt;blockid&gt;:  If you remove "modifyworld.&#42;" you have to allow either the specific "modifyworld.blocks.interact.&lt;blockid&gt;"
-node for the user he should be allowed to place blocks onto or just all by using the wildcard char "modifyworld.blocks.interact.&#42;" or the user cannot place blocks on ground even if he has the right to place a block.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
-* In some situations where you are allowing only certain interactions, placements, etc, the allow nodes need to have the item id **AND** the item name for it to work.  Example:  <code>- modifyworld.blocks.interact.54</code> will not work, but  <code>- modifyworld.blocks.interact.(54|chest)</code> will (or you can use two separate lines, one for 54 and one for chest).  This behavior will hopefully be changed in the next release.
-
 * <b>Modifyworld is disabled by default.</b>  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
+* To negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
+* Per the [[Regex section on the Advanced Permissions Setup page|Advanced Permissions Setup#pex-regex]], you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
 
-## Contents<a name="Index"></a>
-<ul>
-  <li><a href="#Generic">Generic</a></li>
-  <li><a href="#Blocks">Blocks</a></li>
-  <li><a href="#Items">Items</a></li>
-  <li><a href="#Entities">Entities</a></li>
-  <li><a href="#Vehicles">Vehicles</a></li>
-</ul>
+### IMPORTANT NOTICES<a name="mw-important-notes"></a> <a href="#Index">(top)</a>
+* Thanks to Bukkit user @Tang we were notified about one issue with `modifyworld.blocks.place.<blockid>`:  If you remove `modifyworld.*` from a group, for the group to place blocks, you will need to specify what blocks the group is allowed to place other blocks on using the `modifyworld.blocks.interact.<blockid>` (alternately you can use a wildcard for the block ID with ``modifyworld.blocks.interact.*`) in addition to the `modifyworld.blocks.place.<blockid>` for the blocks the group is allowed to place.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
+    * For example, when trying to place a sand block (12) on a grass block (2), the permission node checks are `"modifyworld.blocks.interact.2` then `modifyworld.blocks.place.12`
+* In some situations where you are allowing only certain interactions, placements, etc, the allow nodes need to have the item id **AND** the item name for it to work.  Example:  <code>- modifyworld.blocks.interact.54</code> will not work, but  <code>- modifyworld.blocks.interact.(54|chest)</code> will (or you can use two separate lines, one for 54 and one for chest).
 
-## Configuration
+## Configuration<a name="mw-configuration"></a> <a href="#Index">(top)</a>
 Modifyworld configuration are stored in plugins/Modifyworld/config.yml 
  
-An example default ModifyWorld config file:  
-
+An example ModifyWorld config file:  
 <pre>enable: false
 informPlayers: true
 itemRestrictions: true
@@ -52,7 +47,7 @@ drop-restricted-item: false
 item-use-check: false
 </pre>
 
-### Configuration properties
+### Configuration Properties<a name="mw-configuration-props"></a> <a href="#Index">(top)</a>
 <table width="100%">
 <thead>
 <tr>
@@ -107,7 +102,7 @@ item-use-check: false
 </tbody>
 </table>
 
-## Generic <a name="Generic"></a> <a href="#Index">(top)</a>
+## Generic Nodes<a name="Generic"></a> <a href="#Index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Permission node</td>
@@ -153,7 +148,7 @@ item-use-check: false
 </tr>
 </table>
 
-## Blocks <a name="Blocks"></a> <a href="#Index">(top)</a>
+## Block Nodes <a name="Blocks"></a> <a href="#Index">(top)</a>
 **See &lt;blockid&gt; values:** http://www.minecraftwiki.net/wiki/Data_values#Block_IDs_.28Minecraft_Beta.29
 
 <table width="100%">
@@ -175,7 +170,7 @@ item-use-check: false
 </tr>
 </table>
 
-## Items <a name="Items"></a> <a href="#Index">(top)</a>
+## Item Nodes <a name="Items"></a> <a href="#Index">(top)</a>
 **See &lt;itemid&gt; values:** http://www.minecraftwiki.net/wiki/Data_values#Item_IDs
 
 <table width="100%">
@@ -201,7 +196,7 @@ item-use-check: false
 </tr>
 </table>
 
-## Entities <a name="Entities"></a> <a href="#index">(top)</a>
+## Entity Nodes<a name="Entities"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Permission node</td>
@@ -229,7 +224,7 @@ item-use-check: false
 </tr>
 </table>
 
-### Possible &lt;entityName&gt; values
+### Possible &lt;entityName&gt; values<a name="Entities-values"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">entityName</td>
@@ -377,7 +372,8 @@ item-use-check: false
 </table>
 
 
-## Vehicles <a name="Vehicles"></a> <a href="#Index">(top)</a></h3>
+## Vehicle Nodes<a name="Vehicles"></a> <a href="#Index">(top)</a>
+**NOTE: If you want to have permission to enter or exit a vehicle, you will also need modifyworld.interact.***
 <table width="100%">
 <tr>
     <th width="35%">Permission node</td>
@@ -396,7 +392,5 @@ item-use-check: false
     <td>Player can collide with a vehicle</td>
 </tr>
 </table>
-
-NOTE: If you want to have permission to enter or exit a vehicle, you will also need modifyworld.interact.*
 
 <table width="100%"><tr><td>Previous: [[ChatManager]], Next: [[Native-API-example]]</td></tr></table>
