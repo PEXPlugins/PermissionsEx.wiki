@@ -44,7 +44,7 @@ If you are going to edit the permissions file by hand, make sure to read, unders
 * Permission node groupings must start with a dash and a space.
     * `- modifyworld.chat` and `- -modifyworld.mobtarget.*` are **valid** entries in the file back-end
     * `modifyworld.chat` and `-modifyworld.mobtarget.*` are **invalid** entries in the file back-end
-* All formatting rules listed in the [[YAML notes section on the PEX Basics page|PEX Basics#pex-yaml-notes]]  **must** be strictly followed.  Failure to do this can and often does cause PEX to fail on startup, as well as filling your log files with great amounts of error message text.
+* All formatting rules listed in the [[YAML notes section on the PEX Basics page|Pex-basics#wiki-pex-yaml-notes]]  **must** be strictly followed.  Failure to do this can and often does cause PEX to fail on startup, as well as filling your log files with great amounts of error message text.
 * **PEX reads the file in a 'top to bottom' manner when checking group and user permission nodes.**  Similar to a network firewall, once it finds a node that matches what it is looking for, it stops searching.  What this means in practice is that if a node gives access to a main group and all subgroups, PEX will find the node that allows access then stop checking, never reaching the negation node.
 
 Consider the following (incorrect!) example:
@@ -72,7 +72,7 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 
 ## Preparations <a name="wiki-preparations"></a> <a href="#index">(top)</a>
 * Install ([[Installation]]) and configure ([[Plugin Configuration]]) PermissionsEx.
-* **OPTIONAL**: Activate [[ModifyWorld]].  See [[Modifyworld, Configuration|Modifyworld#configuration]] for more.
+* **OPTIONAL**: Activate [[ModifyWorld]].  See [[Modifyworld, Configuration|Modifyworld#wiki-mw-configuration]] for more.
 * Start your server.
 * Open up the [[Commands]] section in a separate web browser window
 * Open the [[YAML Notes in the PEX Basics page|PEX-Basics#wiki-pex-yaml-notes]] in a separate web browser window
@@ -298,3 +298,5 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
     }
   }
 }</pre>
+
+<table width="100%"><tr><td>Previous: [[Plugin Configuration]], Next: [[Advanced Permissions Setup]]</td></tr></table>
