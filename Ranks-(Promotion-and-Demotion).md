@@ -26,7 +26,7 @@ Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easil
 * The command of `/pex promote Jim` needs the permission node `permissions.user.promote.default`
 * The command of `/pex demote Jim` needs the permission node `permissions.user.demote.default`
 
-See [[Multiple Ranking Ladders|Ranks (Promotion and Demotion)#pex-multiranks]] for information on multiple ladder setups.
+See [[Multiple Ranking Ladders|Ranks-(Promotion-and-Demotion)#wiki-pex-multiranks]] for information on multiple ladder setups.
 
 ## Multiple Ranking Ladders<a name="pex-multiranks"></a> <a href="#index">(top)</a>
 PEX also supports having multiple ranking ladders, each with their own name and permission nodes.  This allow you to have separate communities with their own hierarchy.
