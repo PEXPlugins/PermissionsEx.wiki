@@ -1,0 +1,78 @@
+PermissionsEx, being based on the ideas of the original Permissions 2/3 series, uses the same general style as many other p
+ermissions managers.  Plugins, PEX, and bukkit itself assign lines of text, called _permission nodes_, to represent the var
+ious commands, features and events offered.
+
+## Contents <a name="wiki-index"></a>
+* <a href="#pex-perm-terms">Permissions Terminology</a>
+* <a href="#pex-perm-hierarchy">Permissions Hierarchy</a>
+* <a href="#pex-yaml-notes">PEX File Format (YAML)</a>
+
+### Permissions and Server Terminology<a name="pex-perm-terms"></a> <a href="#index">(top)</a>
+* Server Console (AKA Console); The window that appears when the server is started.  Displays server and plugin startup information, as well as server and plugin errors.
+* Global Permissions:  Permissions that are applied to all worlds on a server.
+* World Specific Permissions: Permissions that are applied _only_ to _specified_ worlds.
+* Users: Your players.
+* Group: A name given to a set of permission nodes, often used to designate various levels of support on a server.
+ * Groups can have global and world specific permissions, as well as other information used by other plugins.
+* Node: A line of text that represents a command, action or ability.  For example, the /give command in bukkit has the node of bukkit.command.give
+* Negation: Mark a node as not available.  Generally used only in certain specific situations.
+* Inheritance: The ability of a group to have the permissions from another group automatically apply.  PEX supports group and world level Inheritance.
+
+### Permissions Hierarchy<a name="pex-perm-hierarchy"></a> <a href="#index">(top)</a>
+PEX supports both a file based and SQL permissions hierarchy.  For the purposes of explanation and ease of visualization, the following example will use a file based permissions hierarchy.
+<pre>users:                                            &lt;- Users Section
+    t3hk0d3:                                      &lt;- Player Name
+        group:                                    &lt;- Player Group(s) Section
+        - default                                 &lt;- Player Group Name
+        permissions:                              &lt;- Player Specific Permissions Section
+        - permissions.*                           &lt;- Permissions node
+        worlds:                                   &lt;- World Specific Permission Section
+            world:                                &lt;- World designator
+                permissions:                      &lt;- World Specific Permission Group
+                - test.*                          &lt;- World Specific Permission
+                group:                            &lt;- World Specific Group Section
+                - testers                         &lt;- World Specific Group
+                prefix: '&5[YARR]&f'              &lt;- World Specific Prefix
+groups:                                           &lt;- Group Section
+    default:                                      &lt;- Group Name
+        default: true                             &lt;- Default Group Setting
+        permissions:                              &lt;- Group Permissions Section
+        - -modifyworld.blocks.interact.23         &lt;- Negated Permission Node
+        - modifyworld.*                           &lt;- Permission Node
+    admins:
+        inheritance:                              &lt;- Group Inheritance Section
+        - default                                 &lt;- Groups) To Inherit From
+        permissions:
+        - example.permission
+        - -punish.noobs
+        options:                                  &lt;- Group Options Section
+            test.test: '100500'                   &lt;- Extra Data
+            rank: '0'                             &lt;- Rank Designator
+        worlds:
+            nether:
+                permissions:
+                - nocheat.fly
+                prefix: '&7[ADMIN FROM HELL]'
+    testers:
+        inheritance:
+        - admins
+        options:
+            test.test: '9000'
+worlds:                                           &lt;- World Specific Section
+    nether:                                       &lt;- World Name
+        inheritance:                              &lt;- World Inheritance Section
+        - world                                   &lt;- World To Inherit From</pre>
+
+### PEX File Format (YAML)<a name="pex-yaml-notes"></a> <a href="#index">(top)</a>
+PEX, like many other plugins, uses a format for it's files called YAML (YAML Ain't Markup Language, see http://yaml.org/ if you want to know more).  YAML, unlike some other file formats, is _**very**_ picky about the formatting and characters used.  Config files used by PEX, including the permissions file, _**must**_ be indented correctly!  Capitalization matters as well!
+
+The rules for YAML as they apply to PEX are:
+
+* Certain characters are reserved for use by YAML.  Some of the characters are <code> ' - : #</code> and <code>%</code>.  If the data for an entry is going to use one of those characters, it must be in quotes.
+ * <code>%prefix%player%suffix> &e%message</code> is invalid.  <code>"%prefix%player%suffix> &e%message"</code> is valid
+* Any entries that are made of numbers only <b><em>must</em></b> be in quotes.
+ * <code>rank: 1000</code> or <code>45625:</code> is invalid.  <code>rank: '1000'</code> or <code>'45625':</code> is valid.
+* Tabs are <b><em>not allowed</em></b> to be in the file anywhere, unless it is in quotes.  Any place where you would use a tab <b><em>must</em></b> be made of exactly four spaces.
+* Each group must start at the very beginning of the line, and each section contained within that section <b><em>must</em></b> be indented.
+
+<table width="100%"><tr><td>Previous: [[Features]], Next: [[Installation]]</td></tr></table>
