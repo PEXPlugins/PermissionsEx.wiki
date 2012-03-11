@@ -34,3 +34,5 @@ public void SetPermission(String Permission, String Name, String world, boolean 
 </pre>
   
 <table width="100%"><tr><td>Previous: [[Modifyworld]], Next: [[Troubleshooting and FAQ]]</td></tr></table>
+
+Update by Lord_Ralex coming
