@@ -1,18 +1,18 @@
 You want to have a hook for PermissionsEx? Then just read what methods do what, check out the example, and start getting hooked.
 
-## Contents <a name="api"></a>
+## Contents <a name="index"></a>
 * <a href="#pex-api-example">Code Example</a>
 * <a href="#pex-native-api">The Native API Classes</a>
-    * <a href="#pex-pex-classes">PermissionsEx Classes</a>
+    * <a href="#pex-api-classes">PermissionsEx Classes</a>
         * <a href="#pex-api-getPermissionManager">getPermissionManager()</a>
         * <a href="#pex-api-getUser">getUser()</a>
         * <a href="#pex-api-has">has()</a>
     * <a href="#pex-api-pm-classes">PermissionManager Classes</a>
         * <a href="#pex-api-pm-has">has()</a>
-        * <a href="#pex-api-pm-getUser">getUser()</a>
-        * <a href="#pex-api-pm-getUsers">getUsers()</a>.
-        * <a href="#pex-api-pm-getgroup">getGroup()
-        * <a href="#pex-api-pm-getgroups">getGroups()
+        * <a href="#pex-api-pm-getuser">getUser()</a>
+        * <a href="#pex-api-pm-getusers">getUsers()</a>
+        * <a href="#pex-api-pm-getgroup">getGroup()</a>
+        * <a href="#pex-api-pm-getgroups">getGroups()</a>
     * <a href="#pex-api-pu-classes">PermissionUser Classes</a>
         * <a href="#pex-api-pu-getownprefix">getOwnPrefix()</a>
         * <a href="#pex-api-pu-getownsuffix">getOwnSuffix()</a>
@@ -21,11 +21,11 @@ You want to have a hook for PermissionsEx? Then just read what methods do what, 
         * <a href="#pex-api-pu-addgroup">addGroup()</a>
         * <a href="#pex-api-pu-removegroup">removeGroup()</a>
         * <a href="#pex-api-pu-ingroup">inGroup()</a>
-        * <a href="#pex-api-pu-getpermisisons">getPermissions()</a>
-        * <a href="#pex-api-pu-addpermisisons">addPermissions()</a>
-        * <a href="#pex-api-pu-removepermisisons">removePermissions()</a>
-        * <a href="#pex-api-pu-addtimedpermissions">addTimedPermission()</a>
-        * <a href="#pex-api-pu-removetimedpermissions">removeTimedPermission()</a>
+        * <a href="#pex-api-pu-getpermissions">getPermissions()</a>
+        * <a href="#pex-api-pu-addpermissions">addPermissions()</a>
+        * <a href="#pex-api-pu-removepermissions">removePermissions()</a>
+        * <a href="#pex-api-pu-addtimedpermission">addTimedPermission()</a>
+        * <a href="#pex-api-pu-removetimedpermission">removeTimedPermission()</a>
         * <a href="#pex-api-pu-getprefix">getPrefix()</a>
         * <a href="#pex-api-pu-getsuffix">getSuffix()</a>
 
@@ -60,8 +60,8 @@ public class PermChecker {
     }
 }//written by Lord_Ralex, using PEX API</pre>
 
-### The Native API Classes<a name="pex-api-example"> <a href="#index">(top)</a>
-#### PermissionsEx Classes<a name="pex-pex-classes"> <a href="#index">(top)</a>
+### The Native API Classes<a name="pex-native-api"> <a href="#index">(top)</a>
+#### PermissionsEx Classes<a name="pex-api-classes"> <a href="#index">(top)</a>
 ##### <a name="pex-api-getPermissionManager">getPermissionManager()</a> <a href="#index">(top)</a>
 * **Args**: None
 * **Returns**: PermissionManager
@@ -73,7 +73,7 @@ public class PermChecker {
 * **Returns**: PermissionUser
 * **Purpose**: To get the user, which can be further used to see a particular player's group, permissions, prefix, suffix, rank, and ladder and modify that information
 
-##### <a href="#pex-api-has">has()</a> <a href="#index">(top)</a>
+##### <a name="pex-api-has">has()</a> <a href="#index">(top)</a>
 * **Args 1**: Player player, String permission
 * **Args 2**: Player player, String permission, World world
 * **Returns**: boolean
@@ -89,7 +89,7 @@ public class PermChecker {
 * **Returns**: boolean
 * **Purpose**: To see if a player has the permission node and will check world-specific permission if the world is also passed
 
-##### <a name="pex-api-pm-getUser">getUser()</a> <a href="#index">(top)</a>
+##### <a name="pex-api-pm-getuser">getUser()</a> <a href="#index">(top)</a>
 * **Args 1**: Player player
 * **Args 2**: String name
 * **Returns**: PermissionUser
@@ -151,7 +151,7 @@ public class PermChecker {
 * **Purpose**: To add a single group to a player, and will also set the world-specific group if passed, and will add a timer for how long the group will remain on the player if that is passed as well
 
 ##### <a name="pex-api-pu-removegroup">removeGroup()</a> <a href="#index">(top)</a>
-* **Args **1: String group
+* **Args 1**: String group
 * **Args 2**: String group, String world
 * **Args 3**: PermissionGroup group
 * **Args 4**: PermissionGroup group, String world
@@ -169,16 +169,16 @@ public class PermChecker {
 * **Purpose**: To see if a player is in a specific group, if a world is passed, it will check to see if they are a member of that group in that world. If the checkInheritance is true, then it will also check inherited groups as well
 
 ##### <a name="pex-api-pu-getpermissions">getPermissions()</a> <a href="#index">(top)</a>
-* **Args: String worldName
+* **Args**: String worldName
 * **Returns**: String[]
 * **Purpose**: This will return all the permission nodes the player has in the world specified
 
-##### <a name="pex-api-pu-addpermission">addPermission()</a> <a href="#index">(top)</a>
+##### <a name="pex-api-pu-addpermissions">addPermissions()</a> <a href="#index">(top)</a>
 * **Args**: String permission, String world
 * **Returns**: Nothing
 * **Purpose**: To add a permission node to the player for that world
 
-##### <a name="pex-api-pu-removepermission">removePermission()</a> <a href="#index">(top)</a>
+##### <a name="pex-api-pu-removepermissions">removePermissions()</a> <a href="#index">(top)</a>
 * **Args**: String permission, String world
 * **Returns**: Nothing
 * **Purpose**: To remove a permission node to the player for that world
@@ -188,7 +188,7 @@ public class PermChecker {
 * **Returns**: Nothing
 * **Purpose**: To add a timed permission node to the player for that world
 
-##### <a name="pex-api-pu-removedtimedpermission">removeTimedPermission()</a> <a href="#index">(top)</a>
+##### <a name="pex-api-pu-removetimedpermission">removeTimedPermission()</a> <a href="#index">(top)</a>
 * **Args**: String permission, String world
 * **Returns**: Nothing
 * **Purpose**: To remove a timed permission node to the player for that world
