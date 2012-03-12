@@ -32,6 +32,7 @@ You want to have a hook for PermissionsEx? Then just read what methods do what, 
 ### <a name="pex-api-example">Code Example<a href="#index">(top)</a>
 
 <pre>import ru.tehkode.permissions.*;
+import org.bukkit.player;
 
 public class PermChecker {
     YourPlugin plugin;
