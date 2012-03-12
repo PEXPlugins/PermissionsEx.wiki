@@ -31,35 +31,30 @@ You want to have a hook for PermissionsEx? Then just read what methods do what, 
 
 ### <a name="pex-api-example">Code Example<a href="#index">(top)</a>
 
-<pre>import ru.tehkode.permissions.*;
-import org.bukkit.player;
-
-public class PermChecker {
-    YourPlugin plugin;
-    PermissionManager pex;
-    boolean usingPex = false;
-    public PermChecker(YourPlugin aPlugin) {
-        plugin = aPlugin;
-        if (Bukkit.getServer().getPluginManager().isPluginEnabled("PermissionsEx")) //need PEX to be enabled
-        {
-            pex = PermissionsEx.getPermissionManager();
-            usingPex = true; //so we know we can use PEX
-        }
-        else
-        {
-            pex = null;
-        }
-    }
-    public boolean checkPermission(Player player, String permissionNode)
-    {
-        boolean hasPerm; //does the person have permission?
-        if(usingPex)
-            hasPerm = pex.has(player, permissionNode); //asking PEX is he does
-        else
-            hasPerm = player.hasPermission(permissionNode); //asking Bukkit if he does
-        return hasPerm;
-    }
-}//written by Lord_Ralex, using PEX API</pre>
+```java
+	PermissionUser user = PermissionsEx.getUser(player);
+		
+	// Check permission in specific world
+	user.has(permission, world); // we recommend to use player.has(permission) in common cases
+		
+	// Get player permissions
+	user.getPermissions(world);
+		
+	// Returns player's groups in particular world
+	String[] groups = user.getGroupsNames(world);
+		
+	// Set player groups for specific world, use world = null for all worlds
+	user.setGroups(groups, world);
+		
+	// Add player group in all worlds
+	user.addGroup(groupName);
+		
+	// returns player prefix in specific world
+	String prefix = user.getPrefix(world);
+			
+	// Returns player option (setting) in specific world
+	String playerOption = user.getOption("player-option", world);
+```
 
 ### The Native API Classes<a name="pex-native-api"> <a href="#index">(top)</a>
 #### PermissionsEx Classes<a name="pex-api-classes"> <a href="#index">(top)</a>
