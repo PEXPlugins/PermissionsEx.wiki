@@ -38,7 +38,7 @@ You want to have a hook for PermissionsEx? Then just read what methods do what, 
 	user.has(permission, world); // we recommend to use player.has(permission) in common cases
 		
 	// Get player permissions
-	user.getPermissions(world);
+	String[] permissions = user.getPermissions(world);
 		
 	// Returns player's groups in particular world
 	String[] groups = user.getGroupsNames(world);
