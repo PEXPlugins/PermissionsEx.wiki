@@ -162,9 +162,12 @@ Assume the following server setup:
 See [[Modifyworld]] page for details on block placement permission nodes.
 
 The commands to set this up are:
+
 * `/pex group pvp add modifyworld.* survival` (add build permissions to the survival world for the pvp group)
 * `/pex group build add modifyworld.* freebuild` (add build permissions to the freebuild world for the build group)
 * `/pex group build parents set pvp` (Set the build group to inherit the permission to build in the survival world)
+
+_**Keep in mind that if you edit/add the multiworld lines into the permissions file by hand, make sure the name you use matches the one used in the bukkit configs and what is on the server, capitalization matters here!**_
 
 The resulting permissions will look like this in the file back-end:
 <pre>groups:
