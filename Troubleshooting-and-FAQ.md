@@ -36,7 +36,9 @@ One of the best ways to troubleshoot a permissions problem with PEX is to turn o
 
 When these two options are set, PEX will display all permission node checks as they occur, making it much easier to figure out why a user or group is told they don't have permissions.
 
-When you are done, it is recommended to set the main debug line back to false, but leave the one for superperms turned on.  Don't worry about PEX spamming your console or log, the debug output will not appear with this setting until you run <code>pex toggle debug</code>.
+When you are done, it is recommended to set the main debug line back to false, but leave the one for superperms turned on.  Don't worry about PEX spamming your console or log, the debug output will not appear with this setting until you run <code>pex toggle debug</code> to turn on global debug.  If you want to debug just a specific player, the `pex user <user> toggle debug` command can be used for that.
+
+See [[Commands, Utility Commands Section|Commands#wiki-utility-commands]] for more on the debug command.
 
 See [[Plugin-Configuration]] for more on the PEX config.yml file
 
