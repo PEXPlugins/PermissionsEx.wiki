@@ -250,13 +250,21 @@ user.removePermissions("example.perm", "world");
 * **Purpose**: To remove a permission node to the player for that world
 
 ##### <a name="pex-api-pu-addtimedpermission">addTimedPermission()</a> <a href="#index">(top)</a>
-* **Args**: String permission, String world
+* **Args**: String permission, String world, int lifetime
 * **Returns**: Nothing
+* **Example**:
+```java
+user.addTimedPermission("example.perm", "world", 120);
+```
 * **Purpose**: To add a timed permission node to the player for that world
 
 ##### <a name="pex-api-pu-removetimedpermission">removeTimedPermission()</a> <a href="#index">(top)</a>
 * **Args**: String permission, String world
 * **Returns**: Nothing
+* **Example**:
+```java
+user.removeTimedPermission("example.perm", "world");
+```
 * **Purpose**: To remove a timed permission node to the player for that world
 
 ##### <a name="pex-api-pu-getprefix">getPrefix()</a> <a href="#index">(top)</a>
