@@ -205,7 +205,10 @@ user.addGroup("Admin");
 * **Args 3**: PermissionGroup group
 * **Args 4**: PermissionGroup group, String world
 * **Returns**: Nothing
+* **Example**:
+```java
 user.removeGroup("Mod");
+```
 * **Purpose**: To remove a group from a player, will also remove world specific groups if passed
 
 ##### <a name="pex-api-pu-ingroup">inGroup()</a> <a href="#index">(top)</a>
