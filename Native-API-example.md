@@ -3,17 +3,17 @@ You want to have a hook for PermissionsEx? Then just read what methods do what, 
 ## Contents <a name="index"></a>
 * <a href="#pex-api-example">Code Example</a>
 * <a href="#pex-native-api">The Native API Classes</a>
-    * <a href="#pex-api-classes">PermissionsEx Classes</a>
+    * <a href="#pex-api-class">PermissionsEx Class</a>
         * <a href="#pex-api-getPermissionManager">getPermissionManager()</a>
         * <a href="#pex-api-getUser">getUser()</a>
         * <a href="#pex-api-has">has()</a>
-    * <a href="#pex-api-pm-classes">PermissionManager Classes</a>
+    * <a href="#pex-api-pm-class">PermissionManager Class</a>
         * <a href="#pex-api-pm-has">has()</a>
         * <a href="#pex-api-pm-getuser">getUser()</a>
         * <a href="#pex-api-pm-getusers">getUsers()</a>
         * <a href="#pex-api-pm-getgroup">getGroup()</a>
         * <a href="#pex-api-pm-getgroups">getGroups()</a>
-    * <a href="#pex-api-pu-classes">PermissionUser Classes</a>
+    * <a href="#pex-api-pu-class">PermissionUser Class</a>
         * <a href="#pex-api-pu-getownprefix">getOwnPrefix()</a>
         * <a href="#pex-api-pu-getownsuffix">getOwnSuffix()</a>
         * <a href="#pex-api-pu-getgroups">getGroups()</a>
@@ -57,7 +57,7 @@ You want to have a hook for PermissionsEx? Then just read what methods do what, 
 ```
 
 ### The Native API Classes<a name="pex-native-api"> <a href="#index">(top)</a>
-#### PermissionsEx Classes<a name="pex-api-classes"> <a href="#index">(top)</a>
+#### PermissionsEx Class<a name="pex-api-classes"> <a href="#index">(top)</a>
 ##### <a name="pex-api-getPermissionManager">getPermissionManager()</a> <a href="#index">(top)</a>
 * **Args**: None
 * **Returns**: PermissionManager
@@ -87,7 +87,7 @@ boolean hasPerm = PermissionEx.has(player, "example.permission");
 ```
 * **Purpose**: To see if a player has the permission node and will check world-specific permission if the world is also passed
 
-#### PermissionManager Classes<a name="pex-api-pm-classes"> <a href="#index">(top)</a>
+#### PermissionManager Class<a name="pex-api-pm-class"> <a href="#index">(top)</a>
 ##### <a name="pex-api-pm-has">has()</a> <a href="#index">(top)</a>
 
 * **Args 1**: Player player, String permission
@@ -145,7 +145,7 @@ PermissionGroup[] groups = pex.getGroups();
 ```
 * **Purpose**: This will return all the groups that fit the flags also passed. If the world flag is passed, then it will return the groups for that world, if the inheritance flag is passed, it will return the direct descentants of that group. If no world is specified, it will get the groups for all the worlds.
 
-#### PermissionUser Classes<a name="pex-api-pu-classes"> <a href="#index">(top)</a>
+#### PermissionUser Class<a name="pex-api-pu-class"> <a href="#index">(top)</a>
 ##### <a name="pex-api-pu-getownprefix">getOwnPrefix()</a> <a href="#index">(top)</a>
 * **Args 1**: None
 * **Args 2**: String worldName
