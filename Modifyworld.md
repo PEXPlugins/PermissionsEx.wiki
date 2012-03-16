@@ -91,9 +91,19 @@ item-use-check: false
   <td>Enable/disable the whitelisting feature</td>
 </tr>
 <tr>
+  <td>drop-restricted-item</td>
+  <td>false</td>
+  <td>If true, restricted items will be "ejected" from the player as if they dropped the items.  If false, the items will just dissappear.</td>
+</tr>
+<tr>
   <td>use-material-names</td>
   <td>true</td>
   <td>If true, modifyworld will use item names (dirt) instead of item numbers (3) when checking the permission nodes</td>
+</tr>
+<tr>
+  <td>check-metadata</td>
+  <td>false</td>
+  <td>If true, modifyworld will use the meta-data for blocks and items in the permissions checks.</td>
 </tr>
 <tr>
     <td>item-use-check</td>
