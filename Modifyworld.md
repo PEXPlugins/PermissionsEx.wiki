@@ -103,7 +103,7 @@ item-use-check: false
 <tr>
   <td>check-metadata</td>
   <td>false</td>
-  <td>If true, modifyworld will use the meta-data for blocks and items in the permissions checks.</td>
+  <td>If true, modifyworld will use the meta-data for blocks and items in the permissions checks.  <b>This means that your nodes may need a <code>:*</code> or <code>.*</code> added to the end of them!</b></td>
 </tr>
 <tr>
     <td>item-use-check</td>
