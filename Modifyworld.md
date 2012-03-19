@@ -39,7 +39,7 @@ itemRestrictions: true
 whitelist: false
 messages:
     prohibitedItem: You have prohibited item "%s".
-    whitelistMessage: You are not allowed to join this server. Goodbye!
+    whitelist: You are not allowed to join this server. Goodbye!
     permissionDenied: Sorry, you don't have enough permissions
 use-material-names: true
 check-metadata: true
@@ -76,7 +76,7 @@ item-use-check: false
   <td>Message sent to players who have disallowed item(s)</td>
 </tr>
 <tr>
-  <td>messages.whitelistMessage</td>
+  <td>messages.whitelist</td>
   <td>You are not allowed to join this server. Goodbye!</td>
   <td>Message sent to clients not on the whitelist</td>
 </tr>
