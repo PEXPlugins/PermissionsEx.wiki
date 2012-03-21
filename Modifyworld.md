@@ -42,7 +42,6 @@ messages:
     whitelist: You are not allowed to join this server. Goodbye!
     permissionDenied: Sorry, you don't have enough permissions
 use-material-names: true
-check-metadata: true
 drop-restricted-item: false
 item-use-check: false
 </pre>
@@ -101,7 +100,7 @@ item-use-check: false
   <td>If true, modifyworld will use item names (dirt) instead of item numbers (3) when checking the permission nodes</td>
 </tr>
 <tr>
-  <td>check-metadata</td>
+  <td>check-metadata (REMOVED AS OF VERSION 1.19.1)</td>
   <td>false</td>
   <td>If true, modifyworld will use the meta-data for blocks and items in the permissions checks.  <b>This means that your nodes may need a <code>:*</code> or <code>.*</code> added to the end of them!</b></td>
 </tr>
