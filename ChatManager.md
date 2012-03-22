@@ -108,6 +108,22 @@ ChatManager also has a few permissions:
   <td>Permission to use the 'magic' &k color code in chat message. Example: <code>&kWTF</code></td>
 </tr>
 <tr>
+  <td>chatmanager.chat.bold</td>
+  <td>Permission to use the &l color code to embolden text. Example: <code>&lBoldly going nowhere!</code></td>
+</tr>
+<tr>
+  <td>chatmanager.chat.strikethrough</td>
+  <td>Permission to use the &m color code to strikethrough text. Example: <code>&mStrike</code></td>
+</tr>
+<tr>
+  <td>chatmanager.chat.underline</td>
+  <td>Permission to use the &n color code to underline text. Example: <code>&nThis text is underlined</code></td>
+</tr>
+<tr>
+  <td>chatmanager.chat.italic</td>
+  <td>Permission to use the &o color code to italicize text. Example: <code>&oEmphasised text</code></td>
+</tr>
+<tr>
   <td>chatmanager.override.ranged</td>
   <td>Permission to override/ignore the ranged chat setting.  If this is not explicitly disabled for groups that have * permissions, all chat messages will be sent globally (but will not be coloured as such)</td>
 </tr>
