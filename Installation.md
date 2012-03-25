@@ -2,7 +2,7 @@
  * **WARNING**: PermissionsEx-latest-package.zip is the latest development version.  It might not be stable or even work!
 1. Extract the archive into <code>plugins/</code> directory.
  * PermissionsEx.jar is the PEX plugin iteself,
- * Permissions.jar is the compatibility layer to TheYeti's Permissions 2.7
+ * Permissions.jar is the compatibility layer to TheYeti's Permissions 2.7 (Discontinued as of PEX 1.19.1.  If you really need it, the one included in PEX 1.18 will work)
  * Modifyworld.jar is the <a href="Modifyworld">Modifyworld</a> feature plugin, it's necessary if you are planning to use Modifyworld.
  * ChatManager.jar is the <a href="Chat-Manager">ChatManager</a> feature plugin, it's necessary if you are planning to use ChatManager.
 
