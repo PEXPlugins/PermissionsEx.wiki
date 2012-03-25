@@ -7,7 +7,8 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
 * <a href="#pex-only">Have You Tried it with just bukkit and PEX?</a>
 * <a href="#pex-debug">Debug Mode</a>
 * <a href="#pex-faq">Frequently Asked Questions/Seen Errors</a>
-    * <a href="#pex-problems">Frequently Seen problems</a>
+    * <a href="#pex-problems">Frequently Seen Problems</a>
+        * <a href="#pex-internal-server-error">"PEX makes my server say Internal Server Error"</a>
         * <a href="#pex-node-deny">PEX Denies Access to a Node that is in the Correct Group</a>
         * <a href="#pex-extra-perms">Plugin $FOO is giving me permission $BAR when I didn't tell it to!</a>
     * <a href="#pex-errors">Frequently Seen Errors</a>
@@ -43,12 +44,15 @@ See [[Commands, Utility Commands Section|Commands#wiki-utility-commands]] for mo
 See [[Plugin-Configuration]] for more on the PEX config.yml file
 
 ### Frequently Asked Questions/Seen Errors</a> <a name="pex-faq"></a> <a href="#index">(top)</a>
-#### Frequently Seen Errors</a> <a name=pex-problems"></a> <a href="#index">(top)</a>
+#### Frequently Seen Problems</a> <a name="pex-problems"></a> <a href="#index">(top)</a>
+##### "PEX makes my server say Internal Server Error"<a name="pex-internal-server-error"></a> <a href="#index">(top)</a>
+This is a generic message that appears on the client side to let the player know that an error occured.  You need to look in your server log file to find the actual error message.  Posting this alone doesn't tell anything.
+
 ##### PEX Denies Access to a Node that is in the Correct Group<a name="pex-node-deny"></a> <a href="#index">(top)</a>
 **This glitch is now fixed in PermissionsEx 1.19+**
 (Thanks to Sporadisk http://forums.bukkit.org/members/sporadisk.83171/ for pointing this one out)
 
-When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
+* When checking for a permission node, PEX converts the permission request string to lowercase, resulting in this problem:
 <pre>User Sporadisk checked for "multiverse.access.Kelewan", no permission found
 
 Sporadisk's permissions:
@@ -66,6 +70,7 @@ Did you miss the [[Important Information on the * Node section|Basic Permissions
 However if you aren't using the `'*'` permission anywhere, please ask on the forum.
 
 #### Frequently Seen Errors<a name="pex-errors"></a> <a href="#index">(top)</a>
+
 ##### `ERROR: while scanning for the next token found character '\t' that cannot start any token in "<unicode string>", line 3, column 1: default: true ^`<a name="pex-error-tab"></a> <a href="#index">(top)</a>
 * This isn't a PEX error, this is a generic YAML error.  PEX uses the YAML file format for it's config file.  YAML is case sensitive ('A' is not the same as 'a') and tabs are **not allowed**.  This error, with the '\t', is saying that you have a tab in your config file.  PEX will unload itself with an error such as this.  Check your config files for tabs (http://yaml-online-parser.appspot.com/ is a great help for doing this).  See the [[PEX File Format (YAML)|Pex-basics#wiki-pex-yaml-notes]] section for more.
 
