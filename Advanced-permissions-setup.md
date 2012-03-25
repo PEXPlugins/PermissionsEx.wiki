@@ -21,7 +21,7 @@ When dealing with inheritance, PEX follows a few rules:
 
 * Player specific settings (prefix, suffix, permission nodes, etc) are evaluated before group level settings
 * Settings that are part of the group the player is a member of are evaluated before inherited settings
-* Permission nodes are evaluated in order of the inheritance tree (see [[The Inheritance Tree|Advanced-permissions-setup#pex-inheritance-tree]] for details)
+* Permission nodes are evaluated in order of the inheritance tree (see [[The Inheritance Tree|Advanced-permissions-setup#wiki-pex-inheritance-rules]] for details)
 
 #### Converting Existing Groups To Use Inheritance<a name="pex-convert"></a> <a href="#index">(top)</a>  
 Converting an existing group to use inheritance is easy with the <code>pex group <group> parents set <parents></code> command.
