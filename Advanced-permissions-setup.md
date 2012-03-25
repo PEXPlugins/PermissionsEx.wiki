@@ -4,6 +4,7 @@ In this section, we will cover the more advanced features of PEX, such as inheri
 * <a href="#pex-inheritance">Permissions Inheritance</a>
     * <a href="#pex-inheritance-rules">Permissions Inheritance Rules</a>
     * <a href="#pex-convert">Converting Existing Groups To Use Inheritance</a>
+    * <a href="#pex-inheritance-tree">The Inheritance Tree</a>
 * <a href="#pex-regex">Regular Expressions</a>
 * <a href="#pex-multiworld">Multiworld</a>
     * <a href="#pex-multiworld-inhertiance">Multiworld Inheritance</a>
@@ -15,20 +16,21 @@ This section assumes that you have successfully completed the [[Basic Permission
 
 Using the example from the [[Basic Permissions Setup]], you may have noticed that the Member, VIP and Moderator groups all share a permissions node, the modifyworld.* node.  This is unnecessary with inheritance.
 
-### Permissions Inheritance Rules<a name="pex-inheritance-rules"></a> <a href="#index">(top)</a>  
+#### Permissions Inheritance Rules<a name="pex-inheritance-rules"></a> <a href="#index">(top)</a>  
 When dealing with inheritance, PEX follows a few rules:
 
 * Player specific settings (prefix, suffix, permission nodes, etc) are evaluated before group level settings
 * Settings that are part of the group the player is a member of are evaluated before inherited settings
+* Permission nodes are evaluated in order of the inheritance tree (see [[The Inheritance Tree|Advanced-permissions-setup#pex-inheritance-tree]] for details)
 
-### Converting Existing Groups To Use Inheritance<a name="pex-convert"></a> <a href="#index">(top)</a>  
+#### Converting Existing Groups To Use Inheritance<a name="pex-convert"></a> <a href="#index">(top)</a>  
 Converting an existing group to use inheritance is easy with the <code>pex group <group> parents set <parents></code> command.
 
-#### Convert the VIP and Moderator groups
+##### Convert the VIP and Moderator groups
 * <code>pex group VIP parents set Member</code>  
 * <code>pex group Moderator parents set VIP</code>  
 
-#### Remove the redundant nodes
+##### Remove the redundant nodes
 * <code>pex group VIP remove modifyworld.*</code>  
 * <code>pex group Moderator remove modifyworld.*</code>  
 
@@ -61,6 +63,76 @@ The relevant portion of the permissions file now looks like this:
 It's not a large reduction with this example, but if a server has multiple groups with a dozen or more nodes in common with the groups, the file size savings can be considerable.
 
 This inheritance can also be applied at a world level for servers with multiple worlds.  See the [[Multiworld inheritance section|Advanced-permissions-setup#wiki-pex-multiworld-inhertiance]] page for more.
+
+#### The Inheritance Tree<a name="pex-inheritance-tree"></a> <a href="#index">(top)</a>  
+(Thanks goes to <a href="http://forums.bukkit.org/members/aviator14.90575608/">aviator14</a> for use of these nodes)
+
+Due to the way PEX deals with file backends, it may help to view inheritance as a tree.  For example, we have the following permission nodes:
+
+<pre>  Guest:
+    prefix: '&7'
+    default: true
+    permissions: []
+  Player:
+    prefix: '&f'
+    default: false
+    permissions:
+    - generic.user.permissions
+    - -multiverse.access.world_creative
+    - -multiverse.portal.access.end
+    - multiverse.access.*
+    - multiverse.core.coord
+    - multiverse.core.info
+    - multiverse.core.list.who
+    - multiverse.portal.access.*
+    inheritance:
+    - Guest
+  Donator:
+    prefix: '&5'
+    permissions:
+    - generic.donor.permissions
+    - multiverse.access.world_creative
+    inheritance:
+    - Player
+  Supporter:
+    prefix: '&6'
+    permissions:
+    - more.generic.donor.permissons
+    - multiverse.portal.access.end
+    inheritance:
+    - Donator
+  Moderator:
+    prefix: '&d'
+    permissions:
+    - generic.moderator.permissions
+    inheritance:
+    - Player
+  ModD:
+    prefix: '&d'
+    permissions: []
+    inheritance:
+    - Moderator
+    - Donator
+  ModS:
+    prefix: '&d'
+    permissions: []
+    inheritance:
+    - Moderator
+    - Supporter</pre>
+
+The original forum post these nodes came from was asking why the ModD group was not getting the `multiverse.portal.access.end` node it was inheriting from the Donator group.  Well, the reason for this is because of the way PEX evaluates nodes in a file backend and the inheritance tree.
+
+An abbreviated version of the tree for the ModD group is this:
+
+* ModD permissions (none)
+    * Moderator (generic.moderator.permissions) which inherits from Player
+        * Player (which has -multiverse.access.world_creative among others) and inherits from Guest
+            * Guest (no permissions)
+    * Donator (generic.donor.permissions, multiverse portal access node) which inherits from Player
+        * Player (which has -multiverse.access.world_creative among others) and inherits from Guest
+            * Guest (no permissions)
+
+In this case, the issue was due to the Moderator tree being evaluated first, which finds the negation node for multiverse and stops looking.  If the Donator tree was listed first (which was the suggested fix), PEX would follow that inheritance tree first, which has the multiverse permissions, and allow access to that node.
 
 ### Regular Expressions <a name="pex-regex"></a> <a href="#index">(top)</a>  
 Regular Expressions, also known as regex or regexp, is a way to 'match' strings of text, such as particular characters, words, or patterns of characters.  PEX supports a subset of regex in it's permission node checks.
