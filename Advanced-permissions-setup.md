@@ -263,9 +263,8 @@ You may have noticed the flaw in this setup, which is neither group had permissi
 
 * Add the `modifyworld.*` node to each world individually
 * Set up world-level inheritance using `/pex world <world> inherit <parentWorlds>`
-
-* `/pex world pvp_nether inherit pvp`
-* `/pex world pvp_the_end inherit pvp`
+  `/pex world pvp_nether inherit pvp`
+  `/pex world pvp_the_end inherit pvp`
 
 These commands look like the following in the file back-end:
 <pre>worlds:
