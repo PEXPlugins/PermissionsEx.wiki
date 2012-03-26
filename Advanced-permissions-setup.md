@@ -260,6 +260,7 @@ The resulting permissions will look like this in the file back-end:
 
 #### Multiworld inheritance<a name="pex-multiworld-inhertiance"></a> <a href="#index">(top)</a>
 You may have noticed the flaw in this setup, which is neither group had permission to build in the Nether and End worlds.  This can be corrected in two ways:
+
 * Add the `modifyworld.*` node to each world individually
 * Set up world-level inheritance using `/pex world <world> inherit <parentWorlds>`
 
