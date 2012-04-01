@@ -23,6 +23,7 @@ By default, PEX doesn't restrict the default group.  This is by design.  You sho
 * <b>Modifyworld is disabled by default.</b>  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 * To negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
 * Per the [[Regex section on the Advanced Permissions Setup page|Advanced-permissions-setup#wiki-pex-regex]], you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
+* For item ID's that have metadata (different coloured wool blocks, for example), using `:` will cover the metadata.  For example, `35:10` is the item code for purple wool blocks.
 
 ### IMPORTANT NOTICES<a name="mw-important-notes"></a> <a href="#Index">(top)</a>
 * Thanks to Bukkit user @Tang we were notified about one issue with `modifyworld.blocks.place.<blockid>`:  If you remove `modifyworld.*` from a group, for the group to place blocks, you will need to specify what blocks the group is allowed to place other blocks on using the `modifyworld.blocks.interact.<blockid>` (alternately you can use a wildcard for the block ID with ``modifyworld.blocks.interact.*`) in addition to the `modifyworld.blocks.place.<blockid>` for the blocks the group is allowed to place.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
