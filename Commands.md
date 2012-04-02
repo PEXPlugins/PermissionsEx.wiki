@@ -338,17 +338,17 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; users</td>
-    <td>permissions.manage.memebership.&lt;group&gt;</td>
+    <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>List all users in &lt;group&gt;</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; user add &lt;user&gt;</td>
-    <td>permissions.manage.memebership.&lt;group&gt;</td>
+    <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Add &lt;user&gt; to &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
     <td>pex group &lt;group&gt; user remove &lt;user&gt;</td>
-    <td>permissions.manage.memebership.&lt;group&gt;</td>
+    <td>permissions.manage.membership.&lt;group&gt;</td>
     <td>Remove &lt;user&gt; from &lt;group&gt; (single or comma-separated list)</td>
 </tr>
 <tr>
