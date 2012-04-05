@@ -379,6 +379,10 @@ item-use-check: false
     <td><code>fall</code></td>
     <td>Jumping without a parachute</td>
 </tr>
+<tr>
+    <td><code>suicide</td>
+    <td>Committing Seppuku</td>
+</tr>
 </table>
 
 
