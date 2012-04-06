@@ -255,9 +255,18 @@ item-use-check: false
     <td><code>animal.wolf</code></td>
     <td>Wild wolf</td>
 </tr>
+
 <tr>
     <td><code>animal.wolf.&lt;playerName&gt;</code></td>
     <td>Wolf tamed by <code>&lt;playerName&gt;</code> (Example: <code>wolf.t3hk0d3</code>)</td>
+</tr>
+<tr>
+    <td><code>animal.ocelot</code></td>
+    <td>Wild ocelot (cat)</td>
+</tr>
+<tr>
+    <td><code>animal.ocelot.<player></code> </td>
+    <td>Tamed cat (ocelot)<br/>Example: <code>animal.ocelot.t3hk0d3</code></td>
 </tr>
 <tr>
     <td><code>villager</code></td>
@@ -282,14 +291,7 @@ item-use-check: false
     <td><code>animal.mushroomcow</code></td>
     <td>Mooshroom</td>
 </tr>
-<tr>
-    <td><code>animal.ocelot</code></td>
-    <td>Wild ocelot (cat)</td>
-</tr>
-<tr>
-    <td><code>animal.ocelot{owner=craftplayer{name=<player>},tamed=true}</code> </td>
-    <td>Tamed cat (ocelot)<br/>Example: <code>animal.ocelot.t3hk0d3</code></td>
-</tr>
+
 
 <tr>
     <td><code>animal.pig</code></td>
