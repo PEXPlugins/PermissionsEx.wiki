@@ -265,7 +265,7 @@ item-use-check: false
     <td>Wild ocelot (cat)</td>
 </tr>
 <tr>
-    <td><code>animal.ocelot.<player></code> </td>
+    <td><code>animal.ocelot.&lt;playerName&gt;</code> </td>
     <td>Tamed cat (ocelot)<br/>Example: <code>animal.ocelot.t3hk0d3</code></td>
 </tr>
 <tr>
