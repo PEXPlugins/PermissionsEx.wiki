@@ -137,7 +137,9 @@ In this case, the issue was due to the Moderator tree being evaluated first, whi
 ### Regular Expressions <a name="pex-regex"></a> <a href="#index">(top)</a>  
 Regular Expressions, also known as regex or regexp, is a way to 'match' strings of text, such as particular characters, words, or patterns of characters.  PEX supports a subset of regex in it's permission node checks.
 
-PEX supports open and closed parentheses `( )` for grouping, a pipe `|` for "or", and a dash `-` for through (as in numbers 1 through 5).
+PEX supports open and closed parentheses `( )` for grouping, curly braces `{ }` for pattern matching, a pipe `|` for "or", and a dash `-` for through (as in numbers 1 through 5).
+
+**WARNING: If you have any nodes that use these characters (see the [[cats section in the Possible Entity values for ModfiyWorld|Modifyworld#wiki-Entities-values]] for an example), you MUST either put the line in quotes or escape with a backslash the character.  If you do not, PEX may mistake the character as an attempt to use a regex, causing a Java error and rendering your permissions useless!**
 
 To use it, place the conditions/keywords and/or id numbers in a group, separated by a pipe or a dash if wanting to cover multiple numbers in a sequence.
 
