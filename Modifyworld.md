@@ -283,6 +283,15 @@ item-use-check: false
     <td>Mooshroom</td>
 </tr>
 <tr>
+    <td><code>animal.ocelot{owner=null,tamed=false}</code></td>
+    <td>Wild ocelot (cat)  <b>The curly braces MUST be escaped with a backslash!</b>  Example: <code>animal.ocelot\{owner=null,tamed=false\}</code></td>
+</tr>
+<tr>
+    <td><code>animal.ocelot{owner=craftplayer{name=<player>},tamed=true}</code> </td>
+    <td>Tamed cat (ocelot)  <b>The curly braces MUST be escaped with a backslash!</b>  Example: <code>animal.ocelot\{owner=craftplayer\{name=t3hk0d3\},tamed=true\}</code></td>
+</tr>
+
+<tr>
     <td><code>animal.pig</code></td>
     <td>Pig</td>
 </tr>
