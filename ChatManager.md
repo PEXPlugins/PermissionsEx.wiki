@@ -42,7 +42,7 @@ ranged-mode: false</pre>
 </tr>
 <tr>
   <td>message-format</td><td><code>&lt;%prefix%player%suffix&gt; %message</code></td>
-  <td>Default message format.  For placeholders look into <a href="#placeholders">Message Format Placeholders</a> section.</td>
+  <td>Default message format.  For placeholders look into <a href="#Message-Format-Placeholders">Message Format Placeholders</a> section.</td>
 </tr>
 <tr>
   <td>global-message-format</td><td><code>&lt;%prefix%player%suffix&gt; &e%message</code></td>
@@ -141,6 +141,7 @@ Example: <code>!Hi everyone, i have good news for you!</code>.
 Global Messages also have their own message format and are colured orange by default.  Check <code>global-message-format</code> configuration property for details.
 
 ## Message Format Placeholders <a name="Message-Format-Placeholders"></a> <a href="#index">(top)</a>
+These are the placeholders/server variables that PEX supports and assumes are available.  If another plugin offers others, such as essentials nickname function (`%displayname`), they can be added to the config file.
 <table width="100%">
 <thead>
 <tr>
