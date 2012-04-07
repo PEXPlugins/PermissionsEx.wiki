@@ -277,6 +277,10 @@ item-use-check: false
     <td>Not related Frosty</td>
 </tr>
 <tr>
+    <td><code>irongolem</code></td>
+    <td>Defenders of the Villagers</td>
+</tr>
+<tr>
     <td colspan="2"><strong>Animals</strong></td>
 </tr>
 <tr>
