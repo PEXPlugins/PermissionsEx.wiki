@@ -77,6 +77,11 @@ Help plugin support is also implemented (if installed, of course). Just type /he
     <td>permissions.manage.dump</td>
     <td>Dump the users/groups list to the selected <backend> format</td>
 </tr>
+<tr>
+    <td>pex users cleanup &lt;group&gt; [threshold]</td>
+    <td>permissions.manage.users.cleanup</td>
+    <td>Remove "dead" users from the file</td>
+</tr>
 </table>
 
 ## World Inheritance Management <a name="wiki-world-management"></a> <a href="#index">(top)</a>
