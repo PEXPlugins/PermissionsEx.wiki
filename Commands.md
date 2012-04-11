@@ -80,7 +80,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 <tr>
     <td>pex users cleanup &lt;group&gt; [threshold]</td>
     <td>permissions.manage.users.cleanup</td>
-    <td>Remove "dead" users from the file</td>
+    <td>Remove "dead" users from the file. [threshold] is in days and defaults to 30</td>
 </tr>
 </table>
 
