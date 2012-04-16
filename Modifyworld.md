@@ -398,6 +398,10 @@ item-use-check: false
     <td><code>suicide</td>
     <td>Committing Seppuku</td>
 </tr>
+<tr>
+    <td><code>poison</td>
+    <td>Poison potions</td>
+</tr>
 </table>
 
 
