@@ -34,7 +34,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 <tr>
     <td>pex toggle debug</td>
-    <td>permissions.manage</td>
+    <td>permissions.debug</td>
     <td>Enable/disable debug mode (Caution: This will produce <b>a lot</b> of entries in your server.log file.  Use this only for debugging!)</td>
 </tr>
 <tr>
