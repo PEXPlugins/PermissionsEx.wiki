@@ -269,7 +269,7 @@ item-use-check: false
     <td>Tamed cat (ocelot)<br/>Example: <code>animal.ocelot.t3hk0d3</code></td>
 </tr>
 <tr>
-    <td><code>villager</code></td>
+    <td><code>npc.villager</code></td>
     <td>Not related to Bert</td>
 </tr>
 <tr>
