@@ -108,7 +108,7 @@ item-use-check: false
 <tr>
     <td>item-use-check</td>
     <td>false</td>
-    <td>If true, modifyworld will enable the modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt; node and check for rights to use &lt;itemid&gt; on &lt;blockid&gt;.  Note that this is in addition to the modifyworld.interact.&lt;entityName&gt; checks.</td>
+    <td>If true, modifyworld will enable the modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt; node and check for rights to use &lt;itemid&gt; on &lt;blockid&gt;.  Note that this basically replaces the modifyworld.interact.&lt;entityName&gt; checks.</td>
 </tbody>
 </table>
 
