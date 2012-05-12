@@ -245,13 +245,13 @@ _**Keep in mind that if you edit/add the multiworld lines into the permissions f
 
 The resulting permissions will look like this in the file back-end:
 <pre>groups:
-        pvp:
+    pvp:
         permissions:
         worlds:
             survival:
                 permissions:
                 - modifyworld.*
-        build:
+    build:
         inheritance:
         - pvp
         permissions:
