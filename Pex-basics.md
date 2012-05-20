@@ -1,6 +1,4 @@
-PermissionsEx, being based on the ideas of the original Permissions 2/3 series, uses the same general style as many other p
-ermissions managers.  Plugins, PEX, and bukkit itself assign lines of text, called _permission nodes_, to represent the var
-ious commands, features and events offered.
+PermissionsEx, being based on the ideas of the original Permissions 2/3 series, uses the same general style as many other permissions managers.  Plugins, PEX, and bukkit itself assign lines of text, called _permission nodes_, to represent the various commands, features and events offered.
 
 ## Contents <a name="wiki-index"></a>
 * <a href="#pex-perm-terms">Permissions Terminology</a>
@@ -17,6 +15,7 @@ ious commands, features and events offered.
 * Node: A line of text that represents a command, action or ability.  For example, the /give command in bukkit has the node of bukkit.command.give
 * Negation: Mark a node as not available.  Generally used only in certain specific situations.
 * Inheritance: The ability of a group to have the permissions from another group automatically apply.  PEX supports group and world level Inheritance.
+* Metadata: (Also know as damage value) Metadata is another value added to an item ID number for various things, such as the different colours of wool blocks, the position of a switch, if a door is open or not, and so on.  Primary used with [[Modifyworld]].
 
 ### Permissions Hierarchy<a name="pex-perm-hierarchy"></a> <a href="#index">(top)</a>
 PEX supports both a file based and SQL permissions hierarchy.  For the purposes of explanation and ease of visualization, the following example will use a file based permissions hierarchy.
