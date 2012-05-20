@@ -7,6 +7,7 @@ For example, a new player joins your server and you didn't notice it because you
     * <a href="#mw-important-notes">**IMPORTANT NOTICES**</a>
 * <a href="#mw-configuration">Configuration</a>
     * <a href="#mw-configuration-props">Configuration Properties</a>
+* <a href="#metadata_notes">Metadata Notes</a>
 * <a href="#Generic">Generic Nodes</a>
 * <a href="#Blocks">Block Nodes</a>
 * <a href="#Items">Item Nodes</a>
@@ -23,7 +24,6 @@ By default, PEX doesn't restrict the default group.  This is by design.  You sho
 * <b>Modifyworld is disabled by default.</b>  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 * To negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
 * Per the [[Regex section on the Advanced Permissions Setup page|Advanced-permissions-setup#wiki-pex-regex]], you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
-* For item ID's that have metadata (different coloured wool blocks, for example), using `:` will cover the metadata.  For example, `35:10` is the item code for purple wool blocks.
 
 ### IMPORTANT NOTICES<a name="mw-important-notes"></a> <a href="#Index">(top)</a>
 * Thanks to Bukkit user @Tang we were notified about one issue with `modifyworld.blocks.place.<blockid>`:  If you remove `modifyworld.*` from a group, for the group to place blocks, you will need to specify what blocks the group is allowed to place other blocks on using the `modifyworld.blocks.interact.<blockid>` (alternately you can use a wildcard for the block ID with ``modifyworld.blocks.interact.*`) in addition to the `modifyworld.blocks.place.<blockid>` for the blocks the group is allowed to place.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
@@ -111,6 +111,17 @@ item-use-check: false
     <td>If true, modifyworld will enable the modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt; node and check for rights to use &lt;itemid&gt; on &lt;blockid&gt;.  Note that this basically replaces the modifyworld.interact.&lt;entityName&gt; checks.</td>
 </tbody>
 </table>
+
+## Metadata Notes<a name="metadata_notes"></a> <a href="#Index">(top)</a>
+Starting with release 1.19, metadata handling has been changed a bit.
+
+There is no longer a need to specifically turn on metadata handling for modifyworld.  However, a lot of blocks and items have metadata that one might not expect, or now has metadata due to changes in minecraft and bukkit.
+
+A few examples are leaf blocks (each type has it's own value), planks (for the different colours), and sandstone (the different designs).
+
+For item ID's that have metadata, using `:*` will cover all possible values for the metadata.  For nodes that cover multiple items/blocks where some have metadata and others do not, the regex value of ':?*' will cover ID's that have metadata and ID's that do not.
+
+If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will show what is being looked for.
 
 ## Generic Nodes<a name="Generic"></a> <a href="#Index">(top)</a>
 <table width="100%">
