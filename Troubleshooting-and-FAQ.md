@@ -8,6 +8,7 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
 * <a href="#pex-debug">Debug Mode</a>
 * <a href="#pex-faq">Frequently Asked Questions/Seen Errors</a>
     * <a href="#pex-problems">Frequently Seen Problems</a>
+        * <a href="#pex-reload-bad">"PEX stops working/breaks plugins after using `/reload`"</a>
         * <a href="#pex-internal-server-error">"PEX makes my server say Internal Server Error"</a>
         * <a href="#pex-node-deny">PEX Denies Access to a Node that is in the Correct Group</a>
         * <a href="#pex-extra-perms">Plugin $FOO is giving me permission $BAR when I didn't tell it to!</a>
@@ -45,6 +46,10 @@ See [[Plugin-Configuration]] for more on the PEX config.yml file
 
 ### Frequently Asked Questions/Seen Errors</a> <a name="pex-faq"></a> <a href="#index">(top)</a>
 #### Frequently Seen Problems</a> <a name="pex-problems"></a> <a href="#index">(top)</a>
+##### "PEX stops working/breaks plugins after using `/reload`"<a name="pex-reload-bad"></a> <a href="#index">(top)</a>
+Yes, this is a known thing.  `/reload` breaks a lot of plugins, not just PEX.  Don't use it.  `/reload` (not `/pex reload`) can do a lot of bad things to your server.
+
+See the [Petition to Remove the Reload Command](http://forums.bukkit.org/threads/petition-to-remove-the-reload-command.43212/) thread on the bukkit forums for technical details.
 ##### "PEX makes my server say Internal Server Error"<a name="pex-internal-server-error"></a> <a href="#index">(top)</a>
 This is a generic message that appears on the client side to let the player know that an error occured.  You need to look in your server log file to find the actual error message.  Posting this alone doesn't tell anything.
 
