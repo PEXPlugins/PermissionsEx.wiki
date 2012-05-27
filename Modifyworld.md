@@ -200,16 +200,24 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
-    <td>Player can pickup <code>&lt;itemid&gt;</code>. Also it's possible to specify <code>&lt;itemid&gt;</code> by name, example: <code>modifyworld.items.pickup.diamondpickaxe</code></td>
+    <td><code>modifyworld.items.craft.&lt;itemid&gt;</code></td>
+    <td>Player can craft <code>&lt;itemid&gt;</code>.</td>
 </tr>
 <tr>
     <td><code>modifyworld.items.drop.&lt;itemid&gt;</code></td>
     <td>Player can drop <code>&lt;itemid&gt;</code>.</td>
 </tr>
 <tr>
+    <td><code>modifyworld.items.enchant.&lt;itemid&gt;</code></td>
+    <td>Player can enchant <code>&lt;itemid&gt;</code>.</td>
+</tr>
+<tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
     <td>Player can hold <code>&lt;itemid&gt;</code> in hand.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
+</tr>
+<tr>
+    <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
+    <td>Player can pickup <code>&lt;itemid&gt;</code>. Also it's possible to specify <code>&lt;itemid&gt;</code> by name, example: <code>modifyworld.items.pickup.diamondpickaxe</code></td>
 </tr>
 <tr>
     <td><code>modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt;</code></td>
