@@ -113,13 +113,13 @@ item-use-check: false
 </table>
 
 ## Metadata Notes<a name="metadata_notes"></a> <a href="#Index">(top)</a>
-Starting with release 1.19, metadata handling has been changed a bit.
+Starting with release 1.19.1, metadata handling has been changed a bit.
 
 There is no longer a need to specifically turn on metadata handling for modifyworld.  However, a lot of blocks and items have metadata that one might not expect, or now has metadata due to changes in minecraft and bukkit.
 
 A few examples are leaf blocks (each type has it's own value), planks (for the different colours), and sandstone (the different designs).
 
-For item ID's that have metadata, using `:*` will cover all possible values for the metadata.  For nodes that cover multiple items/blocks where some have metadata and others do not, the regex value of ':?*' will cover ID's that have metadata and ID's that do not.
+For item ID's that have metadata, using `:*` will cover all possible values for the metadata.  For nodes that cover multiple items/blocks where some have metadata and others do not, the regex value of `:?*` will cover ID's that have metadata and ID's that do not.
 
 If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will show what is being looked for.
 
