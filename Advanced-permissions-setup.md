@@ -140,7 +140,7 @@ Regular Expressions, also known as regex or regexp, is a way to 'match' strings 
 
 PEX supports open and closed parentheses `( )` for grouping, curly braces `{ }` for pattern matching, a pipe `|` for "or", and a dash `-` for through (as in numbers 1 through 5).
 
-**WARNING: If you have any nodes that use these characters (see the [[cats section in the Possible Entity values for ModfiyWorld|Modifyworld#wiki-Entities-values]] for an example), you MUST either put the line in quotes or escape with a backslash the character.  If you do not, PEX may mistake the character as an attempt to use a regex, causing a Java error and rendering your permissions useless!**
+**WARNING: If you have any nodes that use these characters then you MUST either put the line in quotes or escape with a backslash the character.  If you do not, PEX may mistake the character as an attempt to use a regex, causing a Java error and rendering your permissions useless!**
 
 To use it, place the conditions/keywords and/or id numbers in a group, separated by a pipe or a dash if wanting to cover multiple numbers in a sequence.
 
@@ -148,19 +148,22 @@ If this is confusing, worry not.  There is a reason why several technical book p
 
 Assume that you have a group that you don't want opening the following:
 
-* Dispensers (23)
-* Chests (54)
-* Furnaces (61 unlit, 62 lit)
-* Jukeboxes (84)
+* Dispensers ('dispenser', or 23)
+* Chests ('chest', or 54)
+* Furnaces ('furnace', or 61 unlit and 'burning_furnance', or 62 lit)
+* Jukeboxes ('jukebox', or 84)
 
+*Remember to check your `use-material-names` node setting.*
 You could have a set of nodes like this:
-<pre>- -modifyworld.blocks.interact.23
-- -modifyworld.blocks.interact.54
-- -modifyworld.blocks.interact.61
-- -modifyworld.blocks.interact.62
-- -modifyworld.blocks.interact.84</pre>
+<pre>- -modifyworld.blocks.interact.dispenser
+- -modifyworld.blocks.interact.chest
+- -modifyworld.blocks.interact.furnace
+- -modifyworld.blocks.interact.burning_furnace
+- -modifyworld.blocks.interact.jukebox</pre>
 
-However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line: `- -modifyworld.blocks.interact.(23|54|61|62|84)`
+However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line: 
+`- -modifyworld.blocks.interact.(dispenser|chest|burning_furnace|furnace|jukebox)`
+`- -modifyworld.blocks.interact.(23|54|61|62|84)` (for `use-material-names: false`)
 
 If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.(1-4)`
 
@@ -177,7 +180,7 @@ Any extra nodes can be removed with the `pex group <group> remove <node>` comman
 As you can see, the ability to use regex in permissions can save _a lot_ of typing.
 
 ### File Back-end Example
-In the interest of completeness, this is the full permissions file after the inheritance and regex commands listed above.
+In the interest of completeness, this is the full permissions file after the inheritance and regex commands listed above. This example assume `use-material-names: false` in your plugins/Modifyworld/config.yml file.
 <pre>groups:
     default:
         default: true
