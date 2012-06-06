@@ -171,7 +171,7 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </table>
 
 ## Block Nodes <a name="Blocks"></a> <a href="#Index">(top)</a>
-**See <a href="#Materials>Materials for &lt;blockid&gt; values.**
+**See <a href="#Materials">Materials</a> for &lt;blockid&gt; values.**
 
 <table width="100%">
 <tr>
@@ -193,7 +193,7 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </table>
 
 ## Item Nodes <a name="Items"></a> <a href="#Index">(top)</a>
-**See <a href="#Materials>Materials for &lt;itemid&gt; values.**
+**See <a href="#Materials">Materials</a> for &lt;itemid&gt; values.**
 
 <table width="100%">
 <tr>
@@ -447,7 +447,9 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </table>
 
 ##Material Names<a id="Materials"> </a><a href="#Index">(top)</a>
-If `use-material-names` is `false` use the ID column value. Otherwise use the Name value.
+**If `use-material-names` is `false` use the ID column value. Otherwise use the Name value.**
+
+You can find more detail, including metadata information, at <a href="minecraftwiki.net/wiki/Data_values">Minecraft Wiki</a>.
 <table width="100%">
 	<tr>
 		<th>Material ID</th>
