@@ -14,6 +14,7 @@ For example, a new player joins your server and you didn't notice it because you
 * <a href="#Entities">Entity Nodes</a>
     * <a href="#Entities-values">Possible &lt;entityName&gt; Values</a>
 * <a href="#Vehicles">Vehicle Nodes</a>
+* <a href="#Materials">Material Names</a>
 
 ## Modifyworld Notes<a name="mw-notes"></a> <a href="#Index">(top)</a>
 
@@ -445,4 +446,1967 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </tr>
 </table>
 
+##Material Names<a id="Materials"> </a><a href="#Index">(top)</a>
+<table width="100%">
+	<tr>
+		<th>Item ID</th>
+		<th>Material Name</th>
+
+		<th>Item ID</th>
+		<th>Material Name</th>
+
+		<th>Item ID</th>
+		<th>Material Name</th>
+	</tr>
+	<tr>
+		<td>
+			<code>0</code>
+		</td>
+		<td>
+			<code>air</code>
+		</td>
+
+		<td>
+			<code>1</code>
+		</td>
+		<td>
+			<code>stone</code>
+		</td>
+
+		<td>
+			<code>2</code>
+		</td>
+		<td>
+			<code>grass</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>3</code>
+		</td>
+		<td>
+			<code>dirt</code>
+		</td>
+
+		<td>
+			<code>4</code>
+		</td>
+		<td>
+			<code>cobblestone</code>
+		</td>
+
+		<td>
+			<code>5</code>
+		</td>
+		<td>
+			<code>wood</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>6</code>
+		</td>
+		<td>
+			<code>sapling</code>
+		</td>
+
+		<td>
+			<code>7</code>
+		</td>
+		<td>
+			<code>bedrock</code>
+		</td>
+
+		<td>
+			<code>8</code>
+		</td>
+		<td>
+			<code>water</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>9</code>
+		</td>
+		<td>
+			<code>stationary_water</code>
+		</td>
+
+		<td>
+			<code>10</code>
+		</td>
+		<td>
+			<code>lava</code>
+		</td>
+
+		<td>
+			<code>11</code>
+		</td>
+		<td>
+			<code>stationary_lava</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>12</code>
+		</td>
+		<td>
+			<code>sand</code>
+		</td>
+
+		<td>
+			<code>13</code>
+		</td>
+		<td>
+			<code>gravel</code>
+		</td>
+
+		<td>
+			<code>14</code>
+		</td>
+		<td>
+			<code>gold_ore</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>15</code>
+		</td>
+		<td>
+			<code>iron_ore</code>
+		</td>
+
+		<td>
+			<code>16</code>
+		</td>
+		<td>
+			<code>coal_ore</code>
+		</td>
+
+		<td>
+			<code>17</code>
+		</td>
+		<td>
+			<code>log</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>18</code>
+		</td>
+		<td>
+			<code>leaves</code>
+		</td>
+
+		<td>
+			<code>19</code>
+		</td>
+		<td>
+			<code>sponge</code>
+		</td>
+
+		<td>
+			<code>20</code>
+		</td>
+		<td>
+			<code>glass</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>21</code>
+		</td>
+		<td>
+			<code>lapis_ore</code>
+		</td>
+
+		<td>
+			<code>22</code>
+		</td>
+		<td>
+			<code>lapis_block</code>
+		</td>
+
+		<td>
+			<code>23</code>
+		</td>
+		<td>
+			<code>dispenser</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>24</code>
+		</td>
+		<td>
+			<code>sandstone</code>
+		</td>
+
+		<td>
+			<code>25</code>
+		</td>
+		<td>
+			<code>note_block</code>
+		</td>
+
+		<td>
+			<code>26</code>
+		</td>
+		<td>
+			<code>bed_block</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>27</code>
+		</td>
+		<td>
+			<code>powered_rail</code>
+		</td>
+
+		<td>
+			<code>28</code>
+		</td>
+		<td>
+			<code>detector_rail</code>
+		</td>
+
+		<td>
+			<code>29</code>
+		</td>
+		<td>
+			<code>piston_sticky_base</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>30</code>
+		</td>
+		<td>
+			<code>web</code>
+		</td>
+
+		<td>
+			<code>31</code>
+		</td>
+		<td>
+			<code>long_grass</code>
+		</td>
+
+		<td>
+			<code>32</code>
+		</td>
+		<td>
+			<code>dead_bush</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>33</code>
+		</td>
+		<td>
+			<code>piston_base</code>
+		</td>
+
+		<td>
+			<code>34</code>
+		</td>
+		<td>
+			<code>piston_extension</code>
+		</td>
+
+		<td>
+			<code>35</code>
+		</td>
+		<td>
+			<code>wool</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>36</code>
+		</td>
+		<td>
+			<code>piston_moving_piece</code>
+		</td>
+
+		<td>
+			<code>37</code>
+		</td>
+		<td>
+			<code>yellow_flower</code>
+		</td>
+
+		<td>
+			<code>38</code>
+		</td>
+		<td>
+			<code>red_rose</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>39</code>
+		</td>
+		<td>
+			<code>brown_mushroom</code>
+		</td>
+
+		<td>
+			<code>40</code>
+		</td>
+		<td>
+			<code>red_mushroom</code>
+		</td>
+
+		<td>
+			<code>41</code>
+		</td>
+		<td>
+			<code>gold_block</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>42</code>
+		</td>
+		<td>
+			<code>iron_block</code>
+		</td>
+
+		<td>
+			<code>43</code>
+		</td>
+		<td>
+			<code>double_step</code>
+		</td>
+
+		<td>
+			<code>44</code>
+		</td>
+		<td>
+			<code>step</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>45</code>
+		</td>
+		<td>
+			<code>brick</code>
+		</td>
+
+		<td>
+			<code>46</code>
+		</td>
+		<td>
+			<code>tnt</code>
+		</td>
+
+		<td>
+			<code>47</code>
+		</td>
+		<td>
+			<code>bookshelf</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>48</code>
+		</td>
+		<td>
+			<code>mossy_cobblestone</code>
+		</td>
+
+		<td>
+			<code>49</code>
+		</td>
+		<td>
+			<code>obsidian</code>
+		</td>
+
+		<td>
+			<code>50</code>
+		</td>
+		<td>
+			<code>torch</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>51</code>
+		</td>
+		<td>
+			<code>fire</code>
+		</td>
+
+		<td>
+			<code>52</code>
+		</td>
+		<td>
+			<code>mob_spawner</code>
+		</td>
+
+		<td>
+			<code>53</code>
+		</td>
+		<td>
+			<code>wood_stairs</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>54</code>
+		</td>
+		<td>
+			<code>chest</code>
+		</td>
+
+		<td>
+			<code>55</code>
+		</td>
+		<td>
+			<code>redstone_wire</code>
+		</td>
+
+		<td>
+			<code>56</code>
+		</td>
+		<td>
+			<code>diamond_ore</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>57</code>
+		</td>
+		<td>
+			<code>diamond_block</code>
+		</td>
+
+		<td>
+			<code>58</code>
+		</td>
+		<td>
+			<code>workbench</code>
+		</td>
+
+		<td>
+			<code>59</code>
+		</td>
+		<td>
+			<code>crops</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>60</code>
+		</td>
+		<td>
+			<code>soil</code>
+		</td>
+
+		<td>
+			<code>61</code>
+		</td>
+		<td>
+			<code>furnace</code>
+		</td>
+
+		<td>
+			<code>62</code>
+		</td>
+		<td>
+			<code>burning_furnace</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>63</code>
+		</td>
+		<td>
+			<code>sign_post</code>
+		</td>
+
+		<td>
+			<code>64</code>
+		</td>
+		<td>
+			<code>wooden_door</code>
+		</td>
+
+		<td>
+			<code>65</code>
+		</td>
+		<td>
+			<code>ladder</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>66</code>
+		</td>
+		<td>
+			<code>rails</code>
+		</td>
+
+		<td>
+			<code>67</code>
+		</td>
+		<td>
+			<code>cobblestone_stairs</code>
+		</td>
+
+		<td>
+			<code>68</code>
+		</td>
+		<td>
+			<code>wall_sign</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>69</code>
+		</td>
+		<td>
+			<code>lever</code>
+		</td>
+
+		<td>
+			<code>70</code>
+		</td>
+		<td>
+			<code>stone_plate</code>
+		</td>
+
+		<td>
+			<code>71</code>
+		</td>
+		<td>
+			<code>iron_door_block</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>72</code>
+		</td>
+		<td>
+			<code>wood_plate</code>
+		</td>
+
+		<td>
+			<code>73</code>
+		</td>
+		<td>
+			<code>redstone_ore</code>
+		</td>
+
+		<td>
+			<code>74</code>
+		</td>
+		<td>
+			<code>glowing_redstone_ore</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>75</code>
+		</td>
+		<td>
+			<code>redstone_torch_off</code>
+		</td>
+
+		<td>
+			<code>76</code>
+		</td>
+		<td>
+			<code>redstone_torch_on</code>
+		</td>
+
+		<td>
+			<code>77</code>
+		</td>
+		<td>
+			<code>stone_button</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>78</code>
+		</td>
+		<td>
+			<code>snow</code>
+		</td>
+
+		<td>
+			<code>79</code>
+		</td>
+		<td>
+			<code>ice</code>
+		</td>
+
+		<td>
+			<code>80</code>
+		</td>
+		<td>
+			<code>snow_block</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>81</code>
+		</td>
+		<td>
+			<code>cactus</code>
+		</td>
+
+		<td>
+			<code>82</code>
+		</td>
+		<td>
+			<code>clay</code>
+		</td>
+
+		<td>
+			<code>83</code>
+		</td>
+		<td>
+			<code>sugar_cane_block</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>84</code>
+		</td>
+		<td>
+			<code>jukebox</code>
+		</td>
+
+		<td>
+			<code>85</code>
+		</td>
+		<td>
+			<code>fence</code>
+		</td>
+
+		<td>
+			<code>86</code>
+		</td>
+		<td>
+			<code>pumpkin</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>87</code>
+		</td>
+		<td>
+			<code>netherrack</code>
+		</td>
+
+		<td>
+			<code>88</code>
+		</td>
+		<td>
+			<code>soul_sand</code>
+		</td>
+
+		<td>
+			<code>89</code>
+		</td>
+		<td>
+			<code>glowstone</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>90</code>
+		</td>
+		<td>
+			<code>portal</code>
+		</td>
+
+		<td>
+			<code>91</code>
+		</td>
+		<td>
+			<code>jack_o_lantern</code>
+		</td>
+
+		<td>
+			<code>92</code>
+		</td>
+		<td>
+			<code>cake_block</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>93</code>
+		</td>
+		<td>
+			<code>diode_block_off</code>
+		</td>
+
+		<td>
+			<code>94</code>
+		</td>
+		<td>
+			<code>diode_block_on</code>
+		</td>
+
+		<td>
+			<code>95</code>
+		</td>
+		<td>
+			<code>locked_chest</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>96</code>
+		</td>
+		<td>
+			<code>trap_door</code>
+		</td>
+
+		<td>
+			<code>97</code>
+		</td>
+		<td>
+			<code>monster_eggs</code>
+		</td>
+
+		<td>
+			<code>98</code>
+		</td>
+		<td>
+			<code>smooth_brick</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>99</code>
+		</td>
+		<td>
+			<code>huge_mushroom_1</code>
+		</td>
+
+		<td>
+			<code>100</code>
+		</td>
+		<td>
+			<code>huge_mushroom_2</code>
+		</td>
+
+		<td>
+			<code>101</code>
+		</td>
+		<td>
+			<code>iron_fence</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>102</code>
+		</td>
+		<td>
+			<code>thin_glass</code>
+		</td>
+
+		<td>
+			<code>103</code>
+		</td>
+		<td>
+			<code>melon_block</code>
+		</td>
+
+		<td>
+			<code>104</code>
+		</td>
+		<td>
+			<code>pumpkin_stem</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>105</code>
+		</td>
+		<td>
+			<code>melon_stem</code>
+		</td>
+
+		<td>
+			<code>106</code>
+		</td>
+		<td>
+			<code>vine</code>
+		</td>
+
+		<td>
+			<code>107</code>
+		</td>
+		<td>
+			<code>fence_gate</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>108</code>
+		</td>
+		<td>
+			<code>brick_stairs</code>
+		</td>
+
+		<td>
+			<code>109</code>
+		</td>
+		<td>
+			<code>smooth_stairs</code>
+		</td>
+
+		<td>
+			<code>110</code>
+		</td>
+		<td>
+			<code>mycel</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>111</code>
+		</td>
+		<td>
+			<code>water_lily</code>
+		</td>
+
+		<td>
+			<code>112</code>
+		</td>
+		<td>
+			<code>nether_brick</code>
+		</td>
+
+		<td>
+			<code>113</code>
+		</td>
+		<td>
+			<code>nether_fence</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>114</code>
+		</td>
+		<td>
+			<code>nether_brick_stairs</code>
+		</td>
+
+		<td>
+			<code>115</code>
+		</td>
+		<td>
+			<code>nether_warts</code>
+		</td>
+
+		<td>
+			<code>116</code>
+		</td>
+		<td>
+			<code>enchantment_table</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>117</code>
+		</td>
+		<td>
+			<code>brewing_stand</code>
+		</td>
+
+		<td>
+			<code>118</code>
+		</td>
+		<td>
+			<code>cauldron</code>
+		</td>
+
+		<td>
+			<code>119</code>
+		</td>
+		<td>
+			<code>ender_portal</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>120</code>
+		</td>
+		<td>
+			<code>ender_portal_frame</code>
+		</td>
+
+		<td>
+			<code>121</code>
+		</td>
+		<td>
+			<code>ender_stone</code>
+		</td>
+
+		<td>
+			<code>122</code>
+		</td>
+		<td>
+			<code>dragon_egg</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>123</code>
+		</td>
+		<td>
+			<code>redstone_lamp_off</code>
+		</td>
+
+		<td>
+			<code>124</code>
+		</td>
+		<td>
+			<code>redstone_lamp_on</code>
+		</td>
+
+		<td>
+			<code>256</code>
+		</td>
+		<td>
+			<code>iron_spade</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>257</code>
+		</td>
+		<td>
+			<code>iron_pickaxe</code>
+		</td>
+
+		<td>
+			<code>258</code>
+		</td>
+		<td>
+			<code>iron_axe</code>
+		</td>
+
+		<td>
+			<code>259</code>
+		</td>
+		<td>
+			<code>flint_and_steel</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>260</code>
+		</td>
+		<td>
+			<code>apple</code>
+		</td>
+
+		<td>
+			<code>261</code>
+		</td>
+		<td>
+			<code>bow</code>
+		</td>
+
+		<td>
+			<code>262</code>
+		</td>
+		<td>
+			<code>arrow</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>263</code>
+		</td>
+		<td>
+			<code>coal</code>
+		</td>
+
+		<td>
+			<code>264</code>
+		</td>
+		<td>
+			<code>diamond</code>
+		</td>
+
+		<td>
+			<code>265</code>
+		</td>
+		<td>
+			<code>iron_ingot</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>266</code>
+		</td>
+		<td>
+			<code>gold_ingot</code>
+		</td>
+
+		<td>
+			<code>267</code>
+		</td>
+		<td>
+			<code>iron_sword</code>
+		</td>
+
+		<td>
+			<code>268</code>
+		</td>
+		<td>
+			<code>wood_sword</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>269</code>
+		</td>
+		<td>
+			<code>wood_spade</code>
+		</td>
+
+		<td>
+			<code>270</code>
+		</td>
+		<td>
+			<code>wood_pickaxe</code>
+		</td>
+
+		<td>
+			<code>271</code>
+		</td>
+		<td>
+			<code>wood_axe</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>272</code>
+		</td>
+		<td>
+			<code>stone_sword</code>
+		</td>
+
+		<td>
+			<code>273</code>
+		</td>
+		<td>
+			<code>stone_spade</code>
+		</td>
+
+		<td>
+			<code>274</code>
+		</td>
+		<td>
+			<code>stone_pickaxe</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>275</code>
+		</td>
+		<td>
+			<code>stone_axe</code>
+		</td>
+
+		<td>
+			<code>276</code>
+		</td>
+		<td>
+			<code>diamond_sword</code>
+		</td>
+
+		<td>
+			<code>277</code>
+		</td>
+		<td>
+			<code>diamond_spade</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>278</code>
+		</td>
+		<td>
+			<code>diamond_pickaxe</code>
+		</td>
+
+		<td>
+			<code>279</code>
+		</td>
+		<td>
+			<code>diamond_axe</code>
+		</td>
+
+		<td>
+			<code>280</code>
+		</td>
+		<td>
+			<code>stick</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>281</code>
+		</td>
+		<td>
+			<code>bowl</code>
+		</td>
+
+		<td>
+			<code>282</code>
+		</td>
+		<td>
+			<code>mushroom_soup</code>
+		</td>
+
+		<td>
+			<code>283</code>
+		</td>
+		<td>
+			<code>gold_sword</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>284</code>
+		</td>
+		<td>
+			<code>gold_spade</code>
+		</td>
+
+		<td>
+			<code>285</code>
+		</td>
+		<td>
+			<code>gold_pickaxe</code>
+		</td>
+
+		<td>
+			<code>286</code>
+		</td>
+		<td>
+			<code>gold_axe</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>287</code>
+		</td>
+		<td>
+			<code>string</code>
+		</td>
+
+		<td>
+			<code>288</code>
+		</td>
+		<td>
+			<code>feather</code>
+		</td>
+
+		<td>
+			<code>289</code>
+		</td>
+		<td>
+			<code>sulphur</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>290</code>
+		</td>
+		<td>
+			<code>wood_hoe</code>
+		</td>
+
+		<td>
+			<code>291</code>
+		</td>
+		<td>
+			<code>stone_hoe</code>
+		</td>
+
+		<td>
+			<code>292</code>
+		</td>
+		<td>
+			<code>iron_hoe</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>293</code>
+		</td>
+		<td>
+			<code>diamond_hoe</code>
+		</td>
+
+		<td>
+			<code>294</code>
+		</td>
+		<td>
+			<code>gold_hoe</code>
+		</td>
+
+		<td>
+			<code>295</code>
+		</td>
+		<td>
+			<code>seeds</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>296</code>
+		</td>
+		<td>
+			<code>wheat</code>
+		</td>
+
+		<td>
+			<code>297</code>
+		</td>
+		<td>
+			<code>bread</code>
+		</td>
+
+		<td>
+			<code>298</code>
+		</td>
+		<td>
+			<code>leather_helmet</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>299</code>
+		</td>
+		<td>
+			<code>leather_chestplate</code>
+		</td>
+
+		<td>
+			<code>300</code>
+		</td>
+		<td>
+			<code>leather_leggings</code>
+		</td>
+
+		<td>
+			<code>301</code>
+		</td>
+		<td>
+			<code>leather_boots</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>302</code>
+		</td>
+		<td>
+			<code>chainmail_helmet</code>
+		</td>
+
+		<td>
+			<code>303</code>
+		</td>
+		<td>
+			<code>chainmail_chestplate</code>
+		</td>
+
+		<td>
+			<code>304</code>
+		</td>
+		<td>
+			<code>chainmail_leggings</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>305</code>
+		</td>
+		<td>
+			<code>chainmail_boots</code>
+		</td>
+
+		<td>
+			<code>306</code>
+		</td>
+		<td>
+			<code>iron_helmet</code>
+		</td>
+
+		<td>
+			<code>307</code>
+		</td>
+		<td>
+			<code>iron_chestplate</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>308</code>
+		</td>
+		<td>
+			<code>iron_leggings</code>
+		</td>
+
+		<td>
+			<code>309</code>
+		</td>
+		<td>
+			<code>iron_boots</code>
+		</td>
+
+		<td>
+			<code>310</code>
+		</td>
+		<td>
+			<code>diamond_helmet</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>311</code>
+		</td>
+		<td>
+			<code>diamond_chestplate</code>
+		</td>
+
+		<td>
+			<code>312</code>
+		</td>
+		<td>
+			<code>diamond_leggings</code>
+		</td>
+
+		<td>
+			<code>313</code>
+		</td>
+		<td>
+			<code>diamond_boots</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>314</code>
+		</td>
+		<td>
+			<code>gold_helmet</code>
+		</td>
+
+		<td>
+			<code>315</code>
+		</td>
+		<td>
+			<code>gold_chestplate</code>
+		</td>
+
+		<td>
+			<code>316</code>
+		</td>
+		<td>
+			<code>gold_leggings</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>317</code>
+		</td>
+		<td>
+			<code>gold_boots</code>
+		</td>
+
+		<td>
+			<code>318</code>
+		</td>
+		<td>
+			<code>flint</code>
+		</td>
+
+		<td>
+			<code>319</code>
+		</td>
+		<td>
+			<code>pork</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>320</code>
+		</td>
+		<td>
+			<code>grilled_pork</code>
+		</td>
+
+		<td>
+			<code>321</code>
+		</td>
+		<td>
+			<code>painting</code>
+		</td>
+
+		<td>
+			<code>322</code>
+		</td>
+		<td>
+			<code>golden_apple</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>323</code>
+		</td>
+		<td>
+			<code>sign</code>
+		</td>
+
+		<td>
+			<code>324</code>
+		</td>
+		<td>
+			<code>wood_door</code>
+		</td>
+
+		<td>
+			<code>325</code>
+		</td>
+		<td>
+			<code>bucket</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>326</code>
+		</td>
+		<td>
+			<code>water_bucket</code>
+		</td>
+
+		<td>
+			<code>327</code>
+		</td>
+		<td>
+			<code>lava_bucket</code>
+		</td>
+
+		<td>
+			<code>328</code>
+		</td>
+		<td>
+			<code>minecart</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>329</code>
+		</td>
+		<td>
+			<code>saddle</code>
+		</td>
+
+		<td>
+			<code>330</code>
+		</td>
+		<td>
+			<code>iron_door</code>
+		</td>
+
+		<td>
+			<code>331</code>
+		</td>
+		<td>
+			<code>redstone</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>332</code>
+		</td>
+		<td>
+			<code>snow_ball</code>
+		</td>
+
+		<td>
+			<code>333</code>
+		</td>
+		<td>
+			<code>boat</code>
+		</td>
+
+		<td>
+			<code>334</code>
+		</td>
+		<td>
+			<code>leather</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>335</code>
+		</td>
+		<td>
+			<code>milk_bucket</code>
+		</td>
+
+		<td>
+			<code>336</code>
+		</td>
+		<td>
+			<code>clay_brick</code>
+		</td>
+
+		<td>
+			<code>337</code>
+		</td>
+		<td>
+			<code>clay_ball</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>338</code>
+		</td>
+		<td>
+			<code>sugar_cane</code>
+		</td>
+
+		<td>
+			<code>339</code>
+		</td>
+		<td>
+			<code>paper</code>
+		</td>
+
+		<td>
+			<code>340</code>
+		</td>
+		<td>
+			<code>book</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>341</code>
+		</td>
+		<td>
+			<code>slime_ball</code>
+		</td>
+
+		<td>
+			<code>342</code>
+		</td>
+		<td>
+			<code>storage_minecart</code>
+		</td>
+
+		<td>
+			<code>343</code>
+		</td>
+		<td>
+			<code>powered_minecart</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>344</code>
+		</td>
+		<td>
+			<code>egg</code>
+		</td>
+
+		<td>
+			<code>345</code>
+		</td>
+		<td>
+			<code>compass</code>
+		</td>
+
+		<td>
+			<code>346</code>
+		</td>
+		<td>
+			<code>fishing_rod</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>347</code>
+		</td>
+		<td>
+			<code>watch</code>
+		</td>
+
+		<td>
+			<code>348</code>
+		</td>
+		<td>
+			<code>glowstone_dust</code>
+		</td>
+
+		<td>
+			<code>349</code>
+		</td>
+		<td>
+			<code>raw_fish</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>350</code>
+		</td>
+		<td>
+			<code>cooked_fish</code>
+		</td>
+
+		<td>
+			<code>351</code>
+		</td>
+		<td>
+			<code>ink_sack</code>
+		</td>
+
+		<td>
+			<code>352</code>
+		</td>
+		<td>
+			<code>bone</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>353</code>
+		</td>
+		<td>
+			<code>sugar</code>
+		</td>
+
+		<td>
+			<code>354</code>
+		</td>
+		<td>
+			<code>cake</code>
+		</td>
+
+		<td>
+			<code>355</code>
+		</td>
+		<td>
+			<code>bed</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>356</code>
+		</td>
+		<td>
+			<code>diode</code>
+		</td>
+
+		<td>
+			<code>357</code>
+		</td>
+		<td>
+			<code>cookie</code>
+		</td>
+
+		<td>
+			<code>358</code>
+		</td>
+		<td>
+			<code>map</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>359</code>
+		</td>
+		<td>
+			<code>shears</code>
+		</td>
+
+		<td>
+			<code>360</code>
+		</td>
+		<td>
+			<code>melon</code>
+		</td>
+
+		<td>
+			<code>361</code>
+		</td>
+		<td>
+			<code>pumpkin_seeds</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>362</code>
+		</td>
+		<td>
+			<code>melon_seeds</code>
+		</td>
+
+		<td>
+			<code>363</code>
+		</td>
+		<td>
+			<code>raw_beef</code>
+		</td>
+
+		<td>
+			<code>364</code>
+		</td>
+		<td>
+			<code>cooked_beef</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>365</code>
+		</td>
+		<td>
+			<code>raw_chicken</code>
+		</td>
+
+		<td>
+			<code>366</code>
+		</td>
+		<td>
+			<code>cooked_chicken</code>
+		</td>
+
+		<td>
+			<code>367</code>
+		</td>
+		<td>
+			<code>rotten_flesh</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>368</code>
+		</td>
+		<td>
+			<code>ender_pearl</code>
+		</td>
+
+		<td>
+			<code>369</code>
+		</td>
+		<td>
+			<code>blaze_rod</code>
+		</td>
+
+		<td>
+			<code>370</code>
+		</td>
+		<td>
+			<code>ghast_tear</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>371</code>
+		</td>
+		<td>
+			<code>gold_nugget</code>
+		</td>
+
+		<td>
+			<code>372</code>
+		</td>
+		<td>
+			<code>nether_stalk</code>
+		</td>
+
+		<td>
+			<code>373</code>
+		</td>
+		<td>
+			<code>potion</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>374</code>
+		</td>
+		<td>
+			<code>glass_bottle</code>
+		</td>
+
+		<td>
+			<code>375</code>
+		</td>
+		<td>
+			<code>spider_eye</code>
+		</td>
+
+		<td>
+			<code>376</code>
+		</td>
+		<td>
+			<code>fermented_spider_eye</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>377</code>
+		</td>
+		<td>
+			<code>blaze_powder</code>
+		</td>
+
+		<td>
+			<code>378</code>
+		</td>
+		<td>
+			<code>magma_cream</code>
+		</td>
+
+		<td>
+			<code>379</code>
+		</td>
+		<td>
+			<code>brewing_stand_item</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>380</code>
+		</td>
+		<td>
+			<code>cauldron_item</code>
+		</td>
+
+		<td>
+			<code>381</code>
+		</td>
+		<td>
+			<code>eye_of_ender</code>
+		</td>
+
+		<td>
+			<code>382</code>
+		</td>
+		<td>
+			<code>speckled_melon</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>383</code>
+		</td>
+		<td>
+			<code>monster_egg</code>
+		</td>
+
+		<td>
+			<code>384</code>
+		</td>
+		<td>
+			<code>exp_bottle</code>
+		</td>
+
+		<td>
+			<code>385</code>
+		</td>
+		<td>
+			<code>fireball</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>2256</code>
+		</td>
+		<td>
+			<code>gold_record</code>
+		</td>
+
+		<td>
+			<code>2257</code>
+		</td>
+		<td>
+			<code>green_record</code>
+		</td>
+
+		<td>
+			<code>2258</code>
+		</td>
+		<td>
+			<code>record_3</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>2259</code>
+		</td>
+		<td>
+			<code>record_4</code>
+		</td>
+
+		<td>
+			<code>2260</code>
+		</td>
+		<td>
+			<code>record_5</code>
+		</td>
+
+		<td>
+			<code>2261</code>
+		</td>
+		<td>
+			<code>record_6</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>2262</code>
+		</td>
+		<td>
+			<code>record_7</code>
+		</td>
+
+		<td>
+			<code>2263</code>
+		</td>
+		<td>
+			<code>record_8</code>
+		</td>
+
+		<td>
+			<code>2264</code>
+		</td>
+		<td>
+			<code>record_9</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>2265</code>
+		</td>
+		<td>
+			<code>record_10</code>
+		</td>
+		<td>
+			<code>2266</code>
+		</td>
+		<td>
+			<code>record_11</code>
+		</td>
+	</tr>
+</table>
 <table width="100%"><tr><td>Previous: [[ChatManager]], Next: [[Native-API-example]]</td></tr></table>
