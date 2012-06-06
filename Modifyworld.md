@@ -449,7 +449,7 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 ##Material Names<a id="Materials"> </a><a href="#Index">(top)</a>
 **If `use-material-names` is `false` use the ID column value. Otherwise use the Name value.**
 
-You can find more detail, including metadata information, at <a href="minecraftwiki.net/wiki/Data_values">Minecraft Wiki</a>.
+You can find more detail, including metadata information, at <a href="http://www.minecraftwiki.net/wiki/Data_values">Minecraft Wiki</a>.
 <table width="100%">
 	<tr>
 		<th>Material ID</th>
