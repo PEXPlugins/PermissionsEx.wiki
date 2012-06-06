@@ -23,12 +23,12 @@ By default, PEX doesn't restrict the default group.  This is by design.  You sho
 
 * <b>Modifyworld is disabled by default.</b>  To enable it, check _plugins/Modifyworld/config.yml_ (look Configuration section below)
 * To negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
-* Per the [[Regex section on the Advanced Permissions Setup page|Advanced-permissions-setup#wiki-pex-regex]], you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread)
+* `use-material-names` defaults to `true`, meaning any numerical item ID will not be checked until it is set to `false`.
+* Per the [[Regex section on the Advanced Permissions Setup page|Advanced-permissions-setup#wiki-pex-regex]], you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread if `use-material-names` is `false`.
 
 ### IMPORTANT NOTICES<a name="mw-important-notes"></a> <a href="#Index">(top)</a>
 * Thanks to Bukkit user @Tang we were notified about one issue with `modifyworld.blocks.place.<blockid>`:  If you remove `modifyworld.*` from a group, for the group to place blocks, you will need to specify what blocks the group is allowed to place other blocks on using the `modifyworld.blocks.interact.<blockid>` (alternately you can use a wildcard for the block ID with ``modifyworld.blocks.interact.*`) in addition to the `modifyworld.blocks.place.<blockid>` for the blocks the group is allowed to place.  This is because Bukkit checks first for onPlayerInteract() then for onBlockPlace().
-    * For example, when trying to place a sand block (12) on a grass block (2), the permission node checks are `"modifyworld.blocks.interact.2` then `modifyworld.blocks.place.12`
-* In some situations where you are allowing only certain interactions, placements, etc, the allow nodes need to have the item id **AND** the item name for it to work.  Example:  <code>- modifyworld.blocks.interact.54</code> will not work, but  <code>- modifyworld.blocks.interact.(54|chest)</code> will (or you can use two separate lines, one for 54 and one for chest).
+    * For example, when trying to place a sand block on a grass block, the permission node checks are `modifyworld.blocks.interact.grass` then `modifyworld.blocks.place.sand`. Consider the block being targeted with this action - the `interact` permission is required for the block that is targeted with right-click, and thus could be to the side or above the placed block.
 
 ## Configuration<a name="mw-configuration"></a> <a href="#Index">(top)</a>
 Modifyworld configuration are stored in plugins/Modifyworld/config.yml 
