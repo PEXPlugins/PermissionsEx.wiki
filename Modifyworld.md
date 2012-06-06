@@ -171,7 +171,7 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </table>
 
 ## Block Nodes <a name="Blocks"></a> <a href="#Index">(top)</a>
-**See &lt;blockid&gt; values:** http://www.minecraftwiki.net/wiki/Data_values#Block_IDs_.28Minecraft_Beta.29
+**See <a href="#Materials>Materials for &lt;blockid&gt; values.**
 
 <table width="100%">
 <tr>
@@ -193,7 +193,7 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </table>
 
 ## Item Nodes <a name="Items"></a> <a href="#Index">(top)</a>
-**See &lt;itemid&gt; values:** http://www.minecraftwiki.net/wiki/Data_values#Item_IDs
+**See <a href="#Materials>Materials for &lt;itemid&gt; values.**
 
 <table width="100%">
 <tr>
@@ -447,15 +447,16 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </table>
 
 ##Material Names<a id="Materials"> </a><a href="#Index">(top)</a>
+If `use-material-names` is `false` use the ID column value. Otherwise use the Name value.
 <table width="100%">
 	<tr>
-		<th>Item ID</th>
+		<th>Material ID</th>
 		<th>Material Name</th>
 
-		<th>Item ID</th>
+		<th>Material ID</th>
 		<th>Material Name</th>
 
-		<th>Item ID</th>
+		<th>Material ID</th>
 		<th>Material Name</th>
 	</tr>
 	<tr>
