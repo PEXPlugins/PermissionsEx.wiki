@@ -154,6 +154,7 @@ Assume that you have a group that you don't want opening the following:
 * Jukeboxes ('jukebox', or 84)
 
 *Remember to check your `use-material-names` node setting.*
+
 You could have a set of nodes like this:
 <pre>- -modifyworld.blocks.interact.dispenser
 - -modifyworld.blocks.interact.chest
