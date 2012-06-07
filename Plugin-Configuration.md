@@ -29,7 +29,7 @@ All configuration options of PEX stored in **_config.yml_** file.  This is an ex
     createUserRecords: false             &lt;- Other Settings
     allowOps: false
     debug: false
-    basedir: plugins\PermissionsEx       &lt;- Directory Name To Use</pre>
+    basedir: plugins/PermissionsEx       &lt;- Directory Name To Use</pre>
 
 ### Configuration file description table <a name="configuration-description"></a> <a href="#index">(top)</a>
 Unless specified, possible values are <code>true</code> or <code>false</code>.
