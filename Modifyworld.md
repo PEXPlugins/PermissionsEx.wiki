@@ -224,6 +224,17 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
     <td><code>modifyworld.item.use.&lt;itemid&gt;.on.block.&lt;blockid&gt;</code></td>
     <td>Player can use &lt;itemid&gt; on block &lt;blockid&gt;.  <code>item-use-check: true</code> need to be set for this to work and is check in addition to the modifyworld.interact.&lt;entityName&gt; checks</td>
 </tr>
+<tr>
+    <th colspan="2">As of 1.19.3</th>
+</tr>
+<tr>
+    <td><code>modifyworld.items.use.&lt;itemid&gt;.on.block.&lt;blockid&gt;</code></td>
+    <td>Player can use &lt;itemid&gt; on block &lt;blockid&gt;.  <code>item-use-check: true</code> need to be set for this to work and is check in addition to the modifyworld.interact.&lt;entityName&gt; checks</td>
+</tr>
+<tr>
+    <td><code>modifyworld.items.throw.&lt;itemid&gt;</code></td>
+    <td>Player may throw eggs, snowballs, splash potions or experience bottles. Potion metadata excludes splash flag: <code>potion:34</code> will match a Splash Potion of Swiftness II.</td>
+</tr>
 </table>
 
 ## Entity Nodes<a name="Entities"></a> <a href="#index">(top)</a>
@@ -250,7 +261,7 @@ If in doubt, [[turning on debug|Troubleshooting-and-FAQ#wiki-pex-debug]] will sh
 </tr>
 <tr>
     <td><code>modifyworld.tame.&lt;entityName&gt;</code></td>
-    <td>Player can tame <code>&lt;entityName&gt;</code>. This permission won't give you ability to tame animals or mobs that are not normally tameable (no pet creepers).  Currently, this means only <code>animal.wolf</code> has any effect.</td>
+    <td>Player can tame <code>&lt;entityName&gt;</code>. This permission won't give you ability to tame animals or mobs that are not normally tameable (no pet creepers).  Currently, only <code>animal.wolf</code> and <code>animal.ocelot</code> are applicable.</td>
 </tr>
 </table>
 
