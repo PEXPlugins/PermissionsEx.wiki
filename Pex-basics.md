@@ -46,7 +46,7 @@ groups:                                           &lt;- Group Section
         - -punish.noobs
         options:                                  &lt;- Group Options Section
             test.test: '100500'                   &lt;- Extra Data
-            rank: '0'                             &lt;- Rank Designator
+            rank: '1'                             &lt;- Rank Designator
         worlds:
             nether:
                 permissions:
