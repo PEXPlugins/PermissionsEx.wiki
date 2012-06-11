@@ -117,7 +117,7 @@ Next, we will assign ranks to those groups and set the Rank order to Member -> V
 * <code>/pex group Member set rank 900</code>
 * <code>/pex group VIP set rank 800</code>
 * <code>/pex group Moderator set rank 100</code>
-* <code>/pex group Admins set rank 0</code>
+* <code>/pex group Admins set rank 1</code>
 
 Rank 100 is now the highest promotion status.  Be aware that you can't promote/demote a player above your rank or player below you up to your own group (in this example, Admins, rank 0).  This will prevent you from accidentally promoting a user to Admins. If you wish to assign a player to the Admins group, set it directly via the command <code>/pex user PlayerName group set Admins</code>.
 
