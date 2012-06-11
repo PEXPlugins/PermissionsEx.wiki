@@ -219,7 +219,7 @@ In the interest of completeness, this is the full permissions file after the inh
         - modifyworld.*
         - permissions.*
         options:
-            rank: '0'
+            rank: '1'
 users:
     AnotherPlayer:
         group:
