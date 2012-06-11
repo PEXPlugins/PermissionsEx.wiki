@@ -223,7 +223,7 @@ For reference, following the example above will result in the following permissi
         - modifyworld.*
         - permissions.&#42;
         options:
-            rank: '0'
+            rank: '1'
 users:
     AnotherPlayer:
         group:
