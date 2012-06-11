@@ -8,7 +8,9 @@ Many servers have multiple groups.  Some are configured with a hierarchy of grou
 
 
 ### Basic PEX Ranking<a name="pex-ranks"></a> <a href="#index">(top)</a>
-The PEX ranking system is based upon group ranks.  The higher the number assigned to the rank, the lower the group is on the ladder.  This means that a rank number of 1 is the highest rank PEX offers, with larger numbers being considered a lower rank (less is more).  Removing a group from a ranking ladder can be done by assigning the group a rank value of zero (`0`).
+The PEX ranking system is based upon group ranks.  The higher the number assigned to the rank, the lower the group is on the ladder.  This means that a rank number of 1 is the highest rank PEX offers, with larger numbers being considered a lower rank (less is more).  Removing a group from a ranking ladder can be done by assigning the group a rank value of zero (`0`) or removing the rank section.
+
+**To elaborate, a rank of `0`, while it is a valid rank number, does effectively remove that group from the specified rank ladder.  Players can not be promoted or demoted to or from a group with a rank of `0`, not even from the console.**
 
 ### Assigning Ranks to a Group<a name="pex-assigning-ranks"></a> <a href="#index">(top)</a>
 The basic command for assigning a rank to a group is `pex group <group> rank <rank>`.  This will assign the specified group the rank number you enter in the info section of your permissions for the group.
