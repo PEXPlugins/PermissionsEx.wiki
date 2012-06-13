@@ -14,7 +14,7 @@ If you do not want to do any of the above or are in a hurry, feel free to contin
         * <a href="#sqlite-backend-configuration">SQLite Backend Configuration</a>
 
 ### PEX Configuration File <a name="pex-configuration-file"></a> <a href="#index">(top)</a>
-All configuration options of PEX stored in **_config.yml_** file.  This is an example structure of a default config:
+All configuration options of PEX are stored in **_config.yml_** file.  Here is an example:
 <pre>permissions:
     backends:                            &lt;- Backend Definition Section
         file:                            &lt;- File Based Backend Section
@@ -30,6 +30,8 @@ All configuration options of PEX stored in **_config.yml_** file.  This is an ex
     allowOps: false
     debug: false
     basedir: plugins/PermissionsEx       &lt;- Directory Name To Use</pre>
+
+**_Your config.yml may not look the same, and in fact, might be missing some of the above lines.  This is normal, and you do not need to add them unless you want to change one of the settings (listed below) from the default._**
 
 ### Configuration file description table <a name="configuration-description"></a> <a href="#index">(top)</a>
 Unless specified, possible values are <code>true</code> or <code>false</code>.
