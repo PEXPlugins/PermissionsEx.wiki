@@ -4,6 +4,8 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
 
 ## Contents <a name="faq-index"></a>
 * <a href="#pex-help">Asking for Help</a>
+    * Ask in the correct area
+    * Provide sufficient information
 * <a href="#pex-only">Have You Tried it with just bukkit and PEX?</a>
 * <a href="#pex-debug">Debug Mode</a>
 * <a href="#pex-faq">Frequently Asked Questions/Seen Errors</a>
@@ -20,7 +22,13 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
 ## Asking For Help<a name="pex-help"></a> <a href="#index">(top)</a>
 The people in IRC and the <a href="http://dev.bukkit.org/server-mods/permissionsex/forum/">forums</a> are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
-* Do not post a new <a href="https://github.com/PEXPlugins/PermissionsEx/issues">ticket</a> unless you are 100% certain the issue lies with PermissionsEX instead of user error. For help configuring PermissionsEX please use the <a href="http://dev.bukkit.org/server-mods/permissionsex/forum/">forums</a> instead.
+### Ask in the correct area
+* Do not post a new <a href="https://github.com/PEXPlugins/PermissionsEx/issues">ticket</a> unless you are **100%** certain the issue lies with PermissionsEX rather than user error. 
+* For <u>help configuring PermissionsEX</u> please use the <a href="http://dev.bukkit.org/server-mods/permissionsex/forum/">forums</a>.
+* <u>Feature requests</u> should be posted as <a href="https://github.com/PEXPlugins/PermissionsEx/issues">tickets</a>. **However**, you should check to make sure the feature has not already been requested.
+* All <u>YAML errors</u> should be posted in the <a href="http://dev.bukkit.org/server-mods/permissionsex/forum/techhelp/">technical help forums</a>. YAML access is provided to PermissionsEx through Bukkit, so PermissionsEx is not at fault if you receive a YAML error.
+
+### Provide sufficient information
 * Be specific in what the problem is.  Good info = 'This error appeared when I tried to run the command pex 'reload'.  Bad info = This error appeared when I try to run any command.
 * Link or post to your permissions.yml and config.yml using one of the free services such as pastebin (http://pastebin.com/) or equivalent.
 * As with your permissions and config files, link or post your server startup log, starting with the bukkit version line (<code>[INFO] This server is running Craftbukkit version git-Bukkit-1.0.1-R1-b1597jnks (MC: 1.0.1) (Implementing API version 1.0.1-R1)</code>)
