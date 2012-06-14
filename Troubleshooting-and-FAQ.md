@@ -18,7 +18,7 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
         * <a href="#pex-unexpected-exception">Unexpected exception while parsing console command...</a>
 
 ## Asking For Help<a name="pex-help"></a> <a href="#index">(top)</a>
-The people in IRC and the forums are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
+The people in IRC and the <a href="http://dev.bukkit.org/server-mods/permissionsex/forum/">forums</a> are willing to help figure out any problems that you might run into.  However, to be able to do it, you will need to help them out as well.  Posting "it doesn't work" or just the error from the server console doesn't help anyone.  It is strongly suggested that you do the following:
 
 * Be specific in what the problem is.  Good info = 'This error appeared when I tried to run the command pex 'reload'.  Bad info = This error appeared when I try to run any command.
 * Link or post to your permissions.yml and config.yml using one of the free services such as pastebin (http://pastebin.com/) or equivalent.
