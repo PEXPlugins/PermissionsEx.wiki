@@ -5,7 +5,7 @@ In this section, we will cover the more advanced features of PEX, such as inheri
     * <a href="#pex-inheritance-rules">Permissions Inheritance Rules</a>
     * <a href="#pex-convert">Converting Existing Groups To Use Inheritance</a>
     * <a href="#pex-inheritance-tree">The Inheritance Tree</a>
-* <a href="#pex-regex">Regular Expressions</a>
+* <a href="#pex-regex">Regular Expressions (regex)</a>
 * <a href="#pex-multiworld">Multiworld</a>
     * <a href="#pex-multiworld-inhertiance">Multiworld Inheritance</a>
 
@@ -135,7 +135,7 @@ An abbreviated version of the tree for the ModD group is this:
 
 In this case, the issue was due to the Moderator tree being evaluated first, which finds the negation node for multiverse and stops looking.  If the Donator tree was listed first (which was the suggested fix), PEX would follow that inheritance tree first, which has the multiverse permissions, and allow access to that node.
 
-### Regular Expressions <a name="pex-regex"></a> <a href="#index">(top)</a>  
+### Regular Expressions (regex)<a name="pex-regex"></a> <a href="#index">(top)</a>  
 Regular Expressions, also known as regex or regexp, is a way to 'match' strings of text, such as particular characters, words, or patterns of characters.  PEX supports a subset of regex in it's permission node checks.
 
 PEX supports open and closed parentheses `( )` for grouping, curly braces `{ }` for pattern matching, a pipe `|` for "or", and a dash `-` for through (as in numbers 1 through 5).
