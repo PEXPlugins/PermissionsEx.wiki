@@ -164,8 +164,8 @@ You could have a set of nodes like this:
 
 However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line: 
 `- -modifyworld.blocks.interact.(dispenser|chest|burning_furnace|furnace|jukebox)`
-`- -modifyworld.blocks.interact.(23|54|61|62|84)` (for `use-material-names: false`)
-
+`- -modifyworld.blocks.interact.x(23|54|61|62|84)` (for `use-material-names: false`)
+Important: if u want to disable block 23 u need to type x23 or it will never works. This is the most common error.
 If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.(1-4)`
 
 You can also use 'or' on other parts of the node.
