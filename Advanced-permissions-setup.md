@@ -148,10 +148,10 @@ If this is confusing, worry not.  There is a reason why several technical book p
 
 Assume that you have a group that you don't want opening the following:
 
-* Dispensers ('dispenser', or 23)
-* Chests ('chest', or 54)
-* Furnaces ('furnace', or 61 unlit and 'burning_furnance', or 62 lit)
-* Jukeboxes ('jukebox', or 84)
+* Dispensers ('dispenser', or x23)
+* Chests ('chest', or x54)
+* Furnaces ('furnace', or x61 unlit and 'burning_furnance', or x62 lit)
+* Jukeboxes ('jukebox', or x84)
 
 *Remember to check your `use-material-names` node setting.*
 
@@ -169,15 +169,15 @@ However, this is unnecessary.  Using the regex support in PEX, you can combine t
 ### Important
 if u want to disable block 23 u need to type x23 or it will never works. This is the most common error.
 
-If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.(1-4)`
+If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.x(1-4)`
 
 You can also use 'or' on other parts of the node.
 
-Keeping with the previous example, adding the ability to place the blocks looks like `modifyworld.blocks.(destroy|place).(1-4)`
-Adding sand (12) to this example, you could use `modifyworld.blocks.(destroy|place).(1-4|12)`
+Keeping with the previous example, adding the ability to place the blocks looks like `modifyworld.blocks.(destroy|place).x(1-4)`
+Adding sand (12) to this example, you could use `modifyworld.blocks.(destroy|place).x(1-4|12)`
 
 Adding this to a group, such as the default group, is as simple as using the `pex group <group> add <node>` command.
-* `pex group default add modifyworld.blocks.(destroy|place).(1-4|12)`
+* `pex group default add modifyworld.blocks.(destroy|place).x(1-4|12)`
 
 Any extra nodes can be removed with the `pex group <group> remove <node>` command.  See [[Commands]] for more on the add/remove commands.
 
@@ -192,7 +192,7 @@ In the interest of completeness, this is the full permissions file after the inh
             rank: '1000'
         permissions:
         - modifyworld.chat
-        - modifyworld.blocks.(destroy|place).(1-4|12)
+        - modifyworld.blocks.(destroy|place).x(1-4|12)
     Member:
         prefix: '&0(&8M&7ember&0)&7 '
         permissions:
