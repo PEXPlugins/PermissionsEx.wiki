@@ -70,7 +70,7 @@ item-use-check: false
 <tr>
   <td>itemRestrictions</td>
   <td>false</td>
-  <td>Enable/disable item restrictions.  If this is enabled, items not configured to be allowed will be removed from the players inventory as soon as they attempt to hold it</td>
+  <td>Enable/disable item restrictions. If this is enabled, items not configured to be allowed will be removed from the player's inventory if it's found.</td>
 </tr>
 <tr>
   <td>messages.prohibitedItem</td>
