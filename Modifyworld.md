@@ -215,7 +215,7 @@ For item ID's that have metadata, using `:*` will cover all possible values for 
 </tr>
 <tr>
     <td><code>modifyworld.items.have.&lt;itemid&gt;</code></td>
-    <td>Player can hold <code>&lt;itemid&gt;</code> in hand.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
+    <td>Player can have <code>&lt;itemid&gt;</code> in their inventory.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
 </tr>
 <tr>
     <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
