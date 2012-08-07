@@ -159,6 +159,10 @@ These are the placeholders/server variables that PEX supports and assumes are av
   <td>Sender name</td>
 </tr>
 <tr>
+  <td><code>%displayname</code></td>
+  <td>The display name. If a plugin allows for /nick, this is what will be here.</td>
+</tr>
+<tr>
   <td><code>%prefix</code></td>
   <td>Sender prefix</td>
 </tr>
