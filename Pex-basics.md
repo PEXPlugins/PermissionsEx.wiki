@@ -74,6 +74,6 @@ The rules for YAML as they apply to PEX are:
 * Tabs are <b><em>not allowed</em></b> to be in the file anywhere, unless it is in quotes.  Any place where you would use a tab <b><em>must</em></b> be made of exactly four spaces.
 * Each group must start at the very beginning of the line, and each section contained within that section <b><em>must</em></b> be indented.
 
-Due to the regex support in PEX, there are other characters that one has to be aware of.  Characters such as <code>} { ) ( ?</code> and <code>*</code> must be quoted or escaped (a backslash works well, see the [[cats section in the Possible Entity values for ModfiyWorld|Modifyworld#wiki-Entities-values]] for an example).  This isn't a YAML limitation, but is a similar situation to the reserved characters in YAML.
+Due to the regex support in PEX, there are other characters that one has to be aware of.  Characters such as <code>} { ) ( ?</code> and <code>*</code> must be quoted or escaped (a backslash works well).  This isn't a YAML limitation, but is a similar situation to the reserved characters in YAML.
 
 <table width="100%"><tr><td>Previous: [[Features]], Next: [[Installation]]</td></tr></table>
