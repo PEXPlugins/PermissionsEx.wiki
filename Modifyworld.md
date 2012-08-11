@@ -36,8 +36,7 @@ By default, PEX doesn't restrict the default group.  This is by design.  You sho
 Modifyworld configuration are stored in plugins/Modifyworld/config.yml 
  
 An example ModifyWorld config file:  
-<pre>enable: false
-informPlayers: true
+<pre>informPlayers: true
 itemRestrictions: true
 whitelist: false
 messages:
@@ -61,11 +60,6 @@ item-use-check: false
   <td>informPlayers</td>
   <td>false</td>
   <td>Informs players if/when their permissions change</td>
-</tr>
-<tr>
-  <td>enable</td>
-  <td>false</td>
-  <td>Enables or disables ModifyWorld</td>
 </tr>
 <tr>
   <td>itemRestrictions</td>
