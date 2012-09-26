@@ -14,6 +14,7 @@ For example, a new player joins your server and you didn't notice it because you
 * <a href="#Entities">Entity Nodes</a>
     * <a href="#Entities-values">Possible &lt;entityName&gt; Values</a>
 * <a href="#Vehicles">Vehicle Nodes</a>
+    * <a href="#Vehicle-values">Possible &lt;vehicleName&gt; Values</a>
 * <a href="#Materials">Material Names</a>
 
 ## Modifyworld Notes<a name="mw-notes"></a> <a href="#Index">(top)</a>
@@ -439,16 +440,37 @@ For item ID's that have metadata, using `:*` will cover all possible values for 
     <th>Description</td>
 </tr>
 <tr>
-    <td><code>modifyworld.vehicle.destroy</code></td>
+    <td><code>modifyworld.vehicle.destroy.&lt;vehicleName&gt;</code></td>
     <td>Player can damage vehicles (minecarts for example)</td>
 </tr>
 <tr>
-    <td><code>modifyworld.vehicle.enter</code></td>
+    <td><code>modifyworld.vehicle.enter.&lt;vehicleName&gt;</code></td>
     <td>Player can enter vehicles</td>
 </tr>
 <tr>
-    <td><code>modifyworld.vehicle.collide</code></td>
+    <td><code>modifyworld.vehicle.collide.&lt;vehicleName&gt;</code></td>
     <td>Player can collide with a vehicle</td>
+</tr>
+</table>
+### Possible &lt;vehicleName&gt; values<a name="Vehicle-values"></a> <a href="#index">(top)</a>
+<table width="100%">
+<tr>
+    <th width="35%">vehicleName</td>
+    <th>Description</td>
+</tr>
+<tr>
+    <td colspan="2"><strong>Boat</strong></td>
+</tr>
+<tr>
+    <td><code>boat</code></td>
+    <td>Not related to the Love Boat</code></td>
+</tr>
+<tr>
+    <td colspan="2"><strong>Minecart</strong></td>
+</tr>
+<tr>
+    <td><code>minecart</code></td>
+    <td>Indiana Jones rides in one of these</code></td>
 </tr>
 </table>
 
