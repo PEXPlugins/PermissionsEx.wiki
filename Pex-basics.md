@@ -71,7 +71,7 @@ The rules for YAML as they apply to PEX are:
  * <code>%prefix%player%suffix> &e%message</code> is invalid.  <code>"%prefix%player%suffix> &e%message"</code> is valid
 * Any entries that are made of numbers only <b><em>must</em></b> be in quotes.
  * <code>rank: 1000</code> or <code>45625:</code> is invalid.  <code>rank: '1000'</code> or <code>'45625':</code> is valid.
-* Tabs are <b><em>not allowed</em></b> to be in the file anywhere, unless it is in quotes.  Any place where you would use a tab <b><em>must</em></b> be made of exactly four spaces.
+* Tabs are <b><em>not allowed</em></b> to be in the file anywhere, unless it is in quotes.  Any place where you would use a tab <b><em>must</em></b> use exactly two spaces.
 * Each group must start at the very beginning of the line, and each section contained within that section <b><em>must</em></b> be indented.
 
 Due to the regex support in PEX, there are other characters that one has to be aware of.  Characters such as <code>} { ) ( ?</code> and <code>*</code> must be quoted or escaped (a backslash works well).  This isn't a YAML limitation, but is a similar situation to the reserved characters in YAML.
