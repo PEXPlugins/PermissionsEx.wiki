@@ -226,6 +226,11 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 </table>
 
+missing:
+/pex group <group> weight [weight]
+print or set group weight
+
+
 ## Default groups management <a name="wiki-default-groups-commands"></a> <a href="#index">(top)</a>
 <table width="100%">
 <tr>
