@@ -213,6 +213,10 @@ For item ID's that have metadata, using `:*` will cover all possible values for 
     <td>Player can have <code>&lt;itemid&gt;</code> in their inventory.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
 </tr>
 <tr>
+    <td><code>modifyworld.items.hold.&lt;itemid&gt;</code></td>
+    <td>Player can have <code>&lt;itemid&gt;</code> in their hand.  <code>itemRestrictions: true</code> need to be set for this to work.</td>
+</tr>
+<tr>
     <td><code>modifyworld.items.pickup.&lt;itemid&gt;</code></td>
     <td>Player can pickup <code>&lt;itemid&gt;</code>. Also it's possible to specify <code>&lt;itemid&gt;</code> by name, example: <code>modifyworld.items.pickup.diamondpickaxe</code></td>
 </tr>
