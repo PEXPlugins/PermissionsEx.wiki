@@ -235,6 +235,18 @@ For item ID's that have metadata, using `:*` will cover all possible values for 
     <td><code>modifyworld.items.throw.&lt;itemid&gt;</code></td>
     <td>Player may throw eggs, snowballs, splash potions or experience bottles. Potion metadata excludes splash flag: <code>potion:34</code> will match a Splash Potion of Swiftness II.</td>
 </tr>
+<tr>
+    <th colspan="2">As of 1.19.4</th>
+</tr>
+<tr>
+    <td><code>modifyworld.items.take.&lt;itemid&gt;.of.&lt;container&gt;</code></td>
+    <td>Player may take items from containers, such as chests.</td>
+</tr>
+<tr>
+    <td><code>modifyworld.items.put.&lt;itemid&gt;.of.&lt;container&gt;</code></td>
+    <td>Player may take put items in containers, such as chests.</td>
+</tr>
+
 </table>
 
 ## Entity Nodes<a name="Entities"></a> <a href="#index">(top)</a>
