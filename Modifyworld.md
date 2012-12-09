@@ -23,7 +23,7 @@ This section **requires** that you have **at least read the [[Basic Permissions 
 
 By default, PEX doesn't restrict the default group.  This is by design.  You should change the default group according to your needs before using it to get used to the command layout.
 
-* By default, modifyworld uses block names instead of block ID's.  To use ID's, change or add the `use-material-names` line to the config.
+* By default, modifyworld uses block names instead of block ID's.  To use ID's, change or add the `use-material-names: false` line to the config.
 * To negate a node (-) to disallow a feature to a user/group. Use the wildcard symbol * to include all subnodes.
 * Per the [[Regex section on the Advanced Permissions Setup page|Advanced-permissions-setup#wiki-pex-regex]], you can specify multiple items within a single line.  To do this, put the item codes/names in parentheses, separated by a pipe character (a shift-backslash on most US keyboard layouts).  For example, <code>(260|296|297)</code> will match apples, wheat, and bread if `use-material-names` is `false`.
 
