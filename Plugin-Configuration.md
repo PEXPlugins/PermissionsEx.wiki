@@ -100,7 +100,8 @@ All permissions info is stored in the filename specified in the file backend sec
 **WARNING**: The SQL backend has one limitation at the time of this writing (1/2/2013).  The max length of a node is 200 characters long by default.  Anything longer will be truncated in the database and will not generate an error.  To work around this limitation, you can:
 * Edit the SQL database to allow for longer strings (**not recommended**)
 * Split longer lines into separate ones that are under 200 characters
-(Thanks goes to bukkit forum member s32ialx for finding this and reporting it)
+
+(Thanks goes to bukkit forum member s32ialx for finding this limitation and reporting it)
 
 SQL backend configuration nodes are inside <code>permissions.backend.sql</code>
 <table width="100%">
