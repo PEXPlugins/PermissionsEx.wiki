@@ -1,4 +1,4 @@
-# Version Information
+**Version Information**
 * As of the Bukkit for Minecraft 1.4.6 beta build 3 and up, PEX 1.19.5 and later must be used!
 * Earlier versions of Bukkit (including the custom build for Tekkit), 1.19.4 and earlier must be used
 
