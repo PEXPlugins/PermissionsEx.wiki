@@ -1,3 +1,7 @@
+# Version Information
+* As of the Bukkit for Minecraft 1.4.6 beta build 3 and up, PEX 1.19.5 and later must be used!
+* Earlier versions of Bukkit (including the custom build for Tekkit), 1.19.4 and earlier must be used
+
 1. Download the PEX archive from http://webbukkit.org/jenkins/packages/PermissionsEx/.  Current and previous versions are available.
  * **WARNING**: PermissionsEx-latest-package.zip is the latest development version.  It might not be stable or even work!
 1. Extract the archive into <code>plugins/</code> directory.
