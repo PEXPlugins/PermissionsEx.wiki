@@ -157,7 +157,7 @@ For item ID's that have metadata, using `:*` will cover all possible values for 
 <tr>
     <td><code>modifyworld.bucket.fill.&lt;fluid&gt;</code></td>
     <td>Player can fill buckets<br/>
-<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>air</code> (air = milk)</td>
+<code>&lt;fluid&gt;</code> could be: <code>water</code>, <code>lava</code> or <code>milk</code> (earlier versions of PEX and bukkit used air for milk)</td>
 </tr>
 <tr>
     <td><code>modifyworld.digestion</code></td>
