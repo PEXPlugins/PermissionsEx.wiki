@@ -142,6 +142,20 @@ PEX will automatically create the database tables and initial groups and permiss
 
 **Do not delete the initial data if you are not 100% sure of what you are doing.**
 
+Additionally one can change the default table names with `alias`. Example:
+
+    permissions:
+        backends:
+            sql:
+                driver: mysql
+                password: password
+                user: demo
+                uri: mysql://192.168.5.4/demo
+                aliases:
+                     permissions: pex_permissions
+                     permissions_inheritance: pex_inheritance
+                     permissions_entity: pex_entity
+
 #### SQLite Backend Configuration <a name="sqlite-backend-configuration"></a> <a href="#index">(top)</a>
 SQLite configuration is almost the same as the SQL section, with a few differences:
 
