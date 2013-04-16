@@ -369,7 +369,7 @@ print or set group weight
 <tr>
     <td>pex demote &lt;user&gt; &lt;ladder&gt; </td>
     <td>permissions.user.demote.&lt;ladder&gt; (if there is only one ladder, it will be named default)</td>
-    <td>Promote &lt;user&gt; on &lt;ladder&gt;. If &lt;ladder&gt; is not specified, the default ladder (named default) will be used.</td>
+    <td>Demote &lt;user&gt; on &lt;ladder&gt;. If &lt;ladder&gt; is not specified, the default ladder (named default) will be used.</td>
 </tr>
 </table>
 
