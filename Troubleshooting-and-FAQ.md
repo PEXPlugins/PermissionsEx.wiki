@@ -10,6 +10,7 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
 * <a href="#pex-debug">Debug Mode</a>
 * <a href="#pex-faq">Frequently Asked Questions/Seen Errors</a>
     * <a href="#pex-problems">Frequently Seen Problems</a>
+        * <a href="#pex-not-permitted">"Players can't do anything, it just says you are not permitted to interact with xxxx block"</a>
         * <a href="#pex-reload-bad">"PEX stops working/breaks plugins after using `/reload`"</a>
         * <a href="#pex-internal-server-error">"PEX makes my server say Internal Server Error"</a>
         * <a href="#pex-node-deny">PEX Denies Access to a Node that is in the Correct Group</a>
@@ -55,6 +56,10 @@ See [[Plugin-Configuration]] for more on the PEX config.yml file
 
 ### Frequently Asked Questions/Seen Errors</a> <a name="pex-faq"></a> <a href="#index">(top)</a>
 #### Frequently Seen Problems</a> <a name="pex-problems"></a> <a href="#index">(top)</a>
+
+##### "Players can't do anything, it just says you are not permitted to interact with xxxx block"</a> <a name="pex-not-permitted"></a> <a href="#index">(top)</a>
+This is not a PEX or Modifyworld message or problem.  This message is from Essentials AntiBuild.  Check the documentation for Essentials on how to adjust this.
+
 ##### "PEX stops working/breaks plugins after using `/reload`"<a name="pex-reload-bad"></a> <a href="#index">(top)</a>
 Yes, this is a known thing.  `/reload` breaks a lot of plugins, not just PEX.  Don't use it.  `/reload` (not `/pex reload`) can do a lot of bad things to your server.
 
