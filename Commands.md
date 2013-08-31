@@ -373,4 +373,4 @@ print or set group weight
 </tr>
 </table>
 
-<table width="100%"><tr><td>Previous: [[Ranks (Promotion and Demotion)]], Next: [[ChatManager]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Ranks (Promotion and Demotion)]], Next: [[Native API Example]]</td></tr></table>
