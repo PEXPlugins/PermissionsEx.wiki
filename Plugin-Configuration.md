@@ -67,7 +67,6 @@ All permissions info is stored in the filename specified in the file backend sec
 
 SQL backend configuration nodes are inside the ```permissions.backend.sql``` node
 
-
 | Node           | Description
 | -------------- | -----------
 | ```uri```      | Database connection string, AKA the DSN.  Please note that the DSN is driver specific.  For example, MySQL would be like this: ```mysql://<hostname>/<database>```
@@ -78,7 +77,7 @@ SQL backend configuration nodes are inside the ```permissions.backend.sql``` nod
 #### MySQL <a name="mysql-backend-configuration"></a> <a href="#index">(top)</a>
 SQL Backend configuration example using MySQL:
 
-```
+```yaml
 permissions:
     basedir: plugins/PermissionsEx
     backend: sql
@@ -88,7 +87,7 @@ permissions:
             user: username
             password: password
             deploy: export.sql
-
+```
 Change the hostname, database name, database username and password as needed to match your configuration.  In many cases, the hostname is "localhost", assuming that the database server is on the same machine as the minecraft server.  Check with your server host or network/systems admin for confirmation.
 
 PEX will automatically create the database tables and initial groups and permissions on startup if they are not already present. If the ```deploy``` option is set, PEX will read the SQL dump from that file and import the contents of the specified file into the database instead of default data.
