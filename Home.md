@@ -16,7 +16,6 @@ This page should contain everything you need to use PermissionsEx.  If you have 
 * [[Advanced Permissions Setup]]
 * [[Ranks (Promotion and Demotion)]]
 * [[Commands]]
-* [[ChatManager]]
 * [[Modifyworld]]
 * [[Native API example]]
 * [[Troubleshooting and FAQ]]
