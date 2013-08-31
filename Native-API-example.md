@@ -288,4 +288,4 @@ String suffix = user.getSuffix("world");
 ```
 * **Purpose**: To get the player's suffix for that world
 
-<table width="100%"><tr><td>Previous: [[Modifyworld]], Next: [[Troubleshooting and FAQ]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Commands]], Next: [[Troubleshooting and FAQ]]</td></tr></table>
