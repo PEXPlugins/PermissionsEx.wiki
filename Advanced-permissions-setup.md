@@ -9,7 +9,7 @@ In this section, we will cover the more advanced features of PEX, such as inheri
 * <a href="#pex-multiworld">Multiworld</a>
     * <a href="#pex-multiworld-inhertiance">Multiworld Inheritance</a>
 
-### Permissions Inheritance<a name="pex-inheritance"></a> <a href="#index">(top)</a>  
+### Permissions Inheritance<a name="pex-inheritance"></a> <a href="#index">(top)</a>
 Many servers are configured to have multiple groups, with each group in the ranking adding new permissions as a player advances.  Permissions inheritance allows the admin to configure this while minimizing the amount of duplicated nodes for each group.
 
 This section assumes that you have successfully completed the [[Basic Permissions Setup]] tutorial.  If you haven't done this yet and you want to start directly with this tutorial, it is not guaranteed that you will understand each step here as this tutorial builds upon the earlier sections.
@@ -38,7 +38,8 @@ Converting an existing group to use inheritance is easy with the <code>pex group
 At this point, the VIP and Moderator groups still have the same access as before as the VIP group inherits the `modifyworld.*` node from the Member group while adding the `-modifyworld.mobtarget.monster.creeper` node, and the Moderator group inherits it's nodes from the VIP group (including the nodes it inherited from the Member group) while adding the `-modifyworld.mobtarget.*` node.
 
 The relevant portion of the permissions file now looks like this:
-<pre>    Member:
+```yaml
+    Member:
         prefix: '&0(&8M&7ember&0)&7 '
         permissions:
         - modifyworld.*
@@ -59,7 +60,8 @@ The relevant portion of the permissions file now looks like this:
         permissions:
         - -modifyworld.mobtarget.*
         options:
-            rank: '100'</pre>
+            rank: '100'
+```
 
 It's not a large reduction with this example, but if a server has multiple groups with a dozen or more nodes in common with the groups, the file size savings can be considerable.
 
@@ -69,8 +71,8 @@ This inheritance can also be applied at a world level for servers with multiple 
 (Thanks goes to <a href="http://forums.bukkit.org/members/aviator14.90575608/">aviator14</a> for use of these nodes)
 
 Due to the way PEX deals with file backends, it may help to view inheritance as a tree.  For example, we have the following permission nodes:
-
-<pre>  Guest:
+```yaml
+  Guest:
     prefix: '&7'
     default: true
     permissions: []
@@ -119,7 +121,8 @@ Due to the way PEX deals with file backends, it may help to view inheritance as 
     permissions: []
     inheritance:
     - Moderator
-    - Supporter</pre>
+    - Supporter
+```
 
 The original forum post these nodes came from was asking why the ModD group was not getting the `multiverse.portal.access.end` node it was inheriting from the Donator group.  Well, the reason for this is because of the way PEX evaluates nodes in a file backend and the inheritance tree.
 
@@ -182,7 +185,8 @@ As you can see, the ability to use regex in permissions can save _a lot_ of typi
 
 ### File Back-end Example
 In the interest of completeness, this is the full permissions file after the inheritance and regex commands listed above. This example assume `use-material-names: false` in your plugins/Modifyworld/config.yml file.
-<pre>groups:
+```yaml
+groups:
     default:
         default: true
         options:
@@ -226,7 +230,8 @@ users:
         - default
     YourPlayerName:
         group:
-        - Admins</pre>
+        - Admins
+```
 
 ### Multiworld<a name="pex-multiworld"></a> <a href="#index">(top)</a>
 Having several maps (or worlds) on a server is a common way to offer more than one game play experience.  However, not all commands are suitable for all worlds.  You wouldn't want a hardcore survival world to have access to the give command, but it may be perfectly fine, if not required, in a world intended for free building.  Fortunately, limiting a permission node to a specific world is easy with PEX by specifying the world when adding the permission node.
@@ -238,7 +243,7 @@ Assume the following server setup:
 * A group (pvp) that has the ability to build in the survival world only (modifyworld.*)
 * A group (build) that has the ability to build in the survival and free build world (modifyworld.*)
 
-See [[Modifyworld]] page for details on block placement permission nodes.
+See [Modifyworld](/PEXPlugins/Modifyworld/wiki) page for details on block placement permission nodes.
 
 The commands to set this up are:
 
@@ -249,7 +254,8 @@ The commands to set this up are:
 _**Keep in mind that if you edit/add the multiworld lines into the permissions file by hand, make sure the name you use matches the one used in the bukkit configs and what is on the server, capitalization matters here!**_
 
 The resulting permissions will look like this in the file back-end:
-<pre>groups:
+```yaml
+groups:
     pvp:
         permissions:
         worlds:
@@ -263,7 +269,8 @@ The resulting permissions will look like this in the file back-end:
         worlds:
             freebuild:
                 permissions:
-                - modifyworld.*</pre>
+                - modifyworld.*
+```
 
 #### Multiworld inheritance<a name="pex-multiworld-inhertiance"></a> <a href="#index">(top)</a>
 You may have noticed the flaw in this setup, which is neither group had permission to build in the Nether and End worlds.  This can be corrected in two ways:
@@ -274,12 +281,14 @@ You may have noticed the flaw in this setup, which is neither group had permissi
   `/pex world pvp_the_end inherit pvp`
 
 These commands look like the following in the file back-end:
-<pre>worlds:
+```
+worlds:
     pvp_nether:
         inheritance:
         - pvp
     pvp_the_end:
         inheritance:
-        - pvp</pre>
+        - pvp
+```
 
 <table width="100%"><tr><td>Previous: [[Basic Permissions Setup]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
