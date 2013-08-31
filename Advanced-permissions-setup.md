@@ -181,6 +181,8 @@ Adding this to a group, such as the default group, is as simple as using the `pe
 
 Any extra nodes can be removed with the `pex group <group> remove <node>` command.  See [[Commands]] for more on the add/remove commands.
 
+**For advanced users**, users can place a ```$``` character directly in front of the node (after any other flag characters) to prevent PEX from performing regex escaping of `.` and `*`, so that they behave as normal regex characters rather than their function as delimiters in permissions nodes (escaped by default for backwards compatibility and user sanity)
+
 As you can see, the ability to use regex in permissions can save _a lot_ of typing.
 
 ### File Back-end Example
