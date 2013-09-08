@@ -72,7 +72,7 @@ SQL backend configuration nodes are inside the ```permissions.backend.sql``` nod
 | ```uri```      | Database connection string, AKA the DSN.  Please note that the DSN is driver specific.  For example, MySQL would be like this: ```mysql://<hostname>/<database>```
 | ```user```     | Database user name.  If the database doesn't require a username, this can be removed.
 | ```password``` | Database password for specified user. If database doesn't require a password, this is optional
-| ```deploy```   | The SQL export file (created by ```pex dump sql <filename>```, relative to the PEX plugin folder. This option is only read when initially creating the PEX database structure (from a database without PEX tables), and is unset after the data is successfully deployed.
+| ```deploy```   | The SQL export file (created by ```pex dump sql <filename>```, relative to the PEX plugin folder. This option is only read when initially creating the PEX database structure (from a database without PEX tables), and is unset after the data is successfully deployed. This should not be present if starting a new configuration.
 
 #### MySQL <a name="mysql-backend-configuration"></a> <a href="#index">(top)</a>
 SQL Backend configuration example using MySQL:
