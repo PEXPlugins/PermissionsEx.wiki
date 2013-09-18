@@ -12,7 +12,7 @@ As of version 1.15, PEX offers the following features:
 * Permission nodes based upon regular expressions.  This mean you can use regular expressions to combine multiple nodes into a single one, saving space and making it easier to manage your permissions. (See [[Advanced Permissions Setup]])
 * Multi-World permissions. Don't specify the world and permissions will work in any world (global permissions).  See the [[Multiworld section of the Advanced Permissions setup|Advanced-permissions-setup#wiki-pex-multiworld]] page for more.
 * Easy migration from Permissions 2.x (Permissions 3 requires manually converting the file back to a Permissions 2.x format)!  Converters for both YAML and SQL are embedded into PermissionsCompat.  Just use simple instructions as described in [[Migrate from Permissions]].
-* Performance friendly.  Low-level caching helps a lot when you have 100+ online users :)
+* Performance friendly.  Low-level caching helps a lot when you have 100+ online users
 * Promotion/Demotion system.  You can assign ranks to groups and promote/demote users to higher/lower ranked group.
 * More to come ... stay tuned
 
