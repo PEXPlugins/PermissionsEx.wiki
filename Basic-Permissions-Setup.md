@@ -1,5 +1,5 @@
 As mentioned previously, PEX supports a rich chat/console command interface allowing you to do almost everything in-game or from the server console.
-
+test
 Note:  The following page and tutorial assumes that you have access to the server console and are entering the commands in-game.  All commands can be used in-game or at the server console.  **Commands used in-game must start with a `/`, while commands entered at the server console do not use the `/`**.
 
 # Contents <a name="index"></a>
