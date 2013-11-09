@@ -44,13 +44,15 @@ This section assumes that you have a working MySQL or SQLite server.  Please tak
 0. `pex dump sql "permissions.sql"` (assuming you have set `deploy: permissions.sql` in config)
 0. Shut down your server.
 0. Configure PEX to _use_ a SQL backend
-0. Restart your server.
+0. Restart your server, watch out for error messages!
 
 **Recommended:** Use the `pex config "permissions.backend" sql` command to verify that the backend is using the SQL server.
 
 If you don't have the required permissions set up, please migrate manually by changing the config node ```permissions.backend``` in config.yml to ```sql```.  Again, see the SQL Backend configuration' section of the [[Plugin Configuration]] page for more information.
 
 ## Migration Error Troubleshooting <a name="migration-error-troubleshooting"></a> <a href="#index">(top)</a>
+If your console shows "UNABLE TO LOAD PERMISSIONS BACKEND", scroll down to "Caused by:". If it reports a Duplicate entry, make sure your permissions file does not have any duplicate permissions.
+
 If you run the ```pex backend p2compat``` command and receive an error like this:
 
     [INFO] [PermissionsEx] Initializing p2compat backend
