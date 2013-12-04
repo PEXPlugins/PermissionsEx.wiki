@@ -63,7 +63,7 @@ All permissions info is stored in the filename specified in the file backend sec
 * Edit the SQL database to allow for longer strings (**not recommended**)
 * Split longer lines into separate ones that are under 200 characters
 
-(Thanks goes to bukkit forum member s32ialx for finding this limitation and reporting it)
+(Thanks goes to Bukkit forum member [s32ialx](http://forums.bukkit.org/members/s32ialx.90585775/) for finding this limitation and reporting it)
 
 SQL backend configuration nodes are inside the ```permissions.backend.sql``` node
 
