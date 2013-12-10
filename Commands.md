@@ -183,7 +183,7 @@ Specify [world] to list the users permission for a single world</td>
 <tr>
     <td>pex user &lt;user&gt; timed add &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
     <td>permissions.manage.users.permissions.timed.&lt;user&gt;</td>
-    <td>Add timed &lt;permission&gt; to &lt;user&gt; for &lt;lifetime in seconds&gt; in [world] <code></td>
+    <td>Add timed &lt;permission&gt; to &lt;user&gt; for &lt;lifetime in seconds&gt; in [world]<code></td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; timed remove &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
@@ -212,7 +212,7 @@ Specify [world] to list the users permission for a single world</td>
 <tr>
     <td>pex user &lt;user&gt; group add &lt;group&gt; [world] [lifetime]</td>
     <td>permissions.manage.membership.&lt;group&gt;</td>
-    <td>Add &lt;user&gt; to &lt;group&gt;. Optional param <code>lifetime</code> (in seconds) is used to make timed membership.</td>
+    <td>Add &lt;user&gt; to &lt;group&gt;. Optional param <code>lifetime</code> (in seconds) is used to make timed membership. You can replace world by "" if the permission is applied for all worlds and you want applied a lifetime.</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; group set &lt;group&gt; [world]</td>
