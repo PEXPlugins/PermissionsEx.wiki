@@ -123,6 +123,6 @@ permissions:
             password: password
 ```
 
-After server restart/reload, a file named ```permissions.db``` will be created in PermissionsEx folder. **Do not remove this file, it is the database file.**
+After server restart/reload, a file named ```permissions.db``` will be created in PermissionsEx plugin folder. **Do not remove this file, it is the database file.**
 
 <table width="100%"><tr><td>Previous: [[Migration]], Next: [[Basic Permissions Setup]]</td></tr></table>
