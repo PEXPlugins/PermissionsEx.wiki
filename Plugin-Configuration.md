@@ -30,7 +30,7 @@ permissions:
     createUserRecords: false             <- Other Settings
     allowOps: false
     debug: false
-    basedir: plugins/PermissionsEx       <- Directory Name To Use
+    basedir: plugins/PermissionsEx       <- Directory Name To Use (only for file backend)
 ```
 
 **_Your config.yml may not look the same, and in fact, might be missing some of the above lines.  This is normal, and you do not need to add them unless you want to change one of the settings (listed below) from the default._**
@@ -79,7 +79,6 @@ SQL Backend configuration example using MySQL:
 
 ```yaml
 permissions:
-    basedir: plugins/PermissionsEx
     backend: sql
     backends:
         sql:
@@ -119,11 +118,11 @@ permissions:
     backend: sql
     backends:
         sql:
-            uri: sqlite:databasename
+            uri: sqlite:plugins/PermissionsEx/permissions.db
             user: username
             password: password
 ```
 
-After server restart/reload, a file named ```<databasename>.db``` will be created in your minecraft server directory (or where your CraftBukkit jar is located). **Do not remove this file, it is the database file.**
+After server restart/reload, a file named ```permissions.db``` will be created in PermissionsEx folder. **Do not remove this file, it is the database file.**
 
 <table width="100%"><tr><td>Previous: [[Migration]], Next: [[Basic Permissions Setup]]</td></tr></table>
