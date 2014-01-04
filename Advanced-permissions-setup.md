@@ -240,7 +240,7 @@ Having several maps (or worlds) on a server is a common way to offer more than o
 
 Assume the following server setup:
 
-* A survival world with Nether and End worlds (named survival)
+* A survival world with Nether and End worlds (named survival, survival_nether, and survival_the_end respectively)
 * A free build world (named freebuild)
 * A group (pvp) that has the ability to build in the survival world only (modifyworld.*)
 * A group (build) that has the ability to build in the survival and free build world (modifyworld.*)
