@@ -1,2 +1,0 @@
-Chat Manager
-viel Spass
