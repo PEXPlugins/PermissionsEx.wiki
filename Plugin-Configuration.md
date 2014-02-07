@@ -21,15 +21,10 @@ permissions:
         file:                            <- File Based Backend Section
             file: permissions.yml        <- File Name To Use
     backend: file                        <- Backend To Use On Start
-    superperms:                          <- Settings For SuperPerm Support
-        enable-wildcards: true
-        disable-unmatched: false
-        enable: true
-        debug: false
-        compatibility-mode: false
     createUserRecords: false             <- Other Settings
     allowOps: false
     debug: false
+    user-add-groups-last: false
     basedir: plugins/PermissionsEx       <- Directory Name To Use (only for file backend)
 ```
 
