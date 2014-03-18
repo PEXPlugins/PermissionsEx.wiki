@@ -18,6 +18,7 @@ This table used to store user/group basic information, like prefix/suffix
 <table>
 <tr><th width="100">Field</th><th width="380">Description</th></tr>
 <tr><td>name</td><td>Entity (User/group) name</td></tr>
+<tr><td>type</td><td>Group (0) or Player (1)</td></tr>
 <tr><td>prefix</td><td>Entity prefix</td></tr>
 <tr><td>suffix</td><td>Entity suffix</td></tr>
 <tr><td>default</td><td>Used for group, 1 indicates what group is default.</td></tr>
