@@ -67,7 +67,6 @@ SQL backend configuration nodes are inside the ```permissions.backend.sql``` nod
 | ```uri```      | Database connection string, AKA the DSN.  Please note that the DSN is driver specific.  For example, MySQL would be like this: ```mysql://<hostname>/<database>```
 | ```user```     | Database user name.  If the database doesn't require a username, this can be removed.
 | ```password``` | Database password for specified user. If database doesn't require a password, this is optional
-| ```deploy```   | The SQL export file (created by ```pex dump sql <filename>```, relative to the PEX plugin folder. This option is only read when initially creating the PEX database structure (from a database without PEX tables), and is unset after the data is successfully deployed. This should not be present if starting a new configuration.
 
 #### MySQL <a name="mysql-backend-configuration"></a> <a href="#index">(top)</a>
 SQL Backend configuration example using MySQL:
@@ -80,11 +79,10 @@ permissions:
             uri: mysql://localhost/databasename
             user: username
             password: password
-            deploy: export.sql
 ```
 Change the hostname, database name, database username and password as needed to match your configuration.  In many cases, the hostname is "localhost", assuming that the database server is on the same machine as the minecraft server.  Check with your server host or network/systems admin for confirmation.
 
-PEX will automatically create the database tables and initial groups and permissions on startup if they are not already present. If the ```deploy``` option is set, PEX will read the SQL dump from that file and import the contents of the specified file into the database instead of default data.
+PEX will automatically create the database tables and initial groups and permissions on startup if they are not already present. When ready, import data from the file backend by running the command `pex import file`
 
 **Do not delete the initial data if you are not 100% sure of what you are doing.**
 
