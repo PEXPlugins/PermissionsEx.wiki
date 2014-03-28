@@ -1,3 +1,5 @@
+# This page has not yet been updated for PEX 1.21's new import mechanism. The import mechanism allows for much simpler transfer of data between backends #
+
 #Migration <a name="wiki-index"></a>
 * <a href="#migrate-from-p2-3">Migrate from Permissions 2.x/3.x</a>
   * <a href="#migrate-from-p2-3-steps">Migration Steps</a>
