@@ -1,0 +1,17 @@
+# Migration and UUIDs <a name="wiki-index"></a>
+* <a href="#migrate-backend">Migrating Between Backends</a>
+* <a href="#migrating-between-backends">Migrating Between Backends</a>
+
+## Migrating Between Backends <a name="migrating-between-backends"></a> <a href="#index">(top)</a>
+Make sure both backends are configured in the `config.yml` as expected. Set the backend option to the backend being switched to and restart the server.
+Once the server has loaded again, run the command `/pex import <oldbackend>`. This will transfer user data from the old backend to the new one, overwriting any existing users or groups in the old backend.
+
+## UUID Support <a name="uuid-support"></a> <a href="#index">(top)</a>
+PEX supports UUIDs and will migrate users over to UUID as they log in or are referenced by other PermissionsEx functions. The player's last known name will be stored under the `name` option, which can allow for reverting changes (though this is still complicated, so read this section before proceeding) However, there are some things to take note of if your server is run in offline mode for any reason. 
+
+When your server is run in offline mode, UUIDs are based on name alone. This means that by default if a user changes their name, even if the user would be able to authenticate with Mojang, their UUID will change. However, some proxy configurations have methods of circumventing this limitation.
+
+### BungeeCord
+To get stable UUIDs on a BungeeCord server, the server must be running Spigot and have the `bungeecord` option set to true in the spigot configuration file. 
+
+<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Plugin Configuration]]</td></tr></table>
