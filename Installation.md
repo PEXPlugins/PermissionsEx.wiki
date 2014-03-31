@@ -14,4 +14,4 @@ PEX will automatically create the default configuration files when you start you
 
 **Please make sure that no other permission plugins are present or you will run into problems.**
 
-<table width="100%"><tr><td>Previous: [[PEX Basics]], Next: [[Migration]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[PEX Basics]], Next: [[Migration and UUIDs]]</td></tr></table>
