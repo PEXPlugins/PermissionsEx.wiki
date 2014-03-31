@@ -1,4 +1,4 @@
-# Migration and UUIDs <a name="wiki-index"></a>
+<a name="index"></a>
 * <a href="#migrate-backend">Migrating Between Backends</a>
 * <a href="#migrating-between-backends">Migrating Between Backends</a>
 
