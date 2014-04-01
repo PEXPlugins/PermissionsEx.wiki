@@ -1,6 +1,6 @@
 <a name="index"></a>
-* <a href="#migrate-backend">Migrating Between Backends</a>
 * <a href="#migrating-between-backends">Migrating Between Backends</a>
+* <a href="#uuid-support">UUID Support</a>
 
 ## Migrating Between Backends <a name="migrating-between-backends"></a> <a href="#index">(top)</a> ##
 Migration between backends has been simplified as of 1.21. Follow these steps:
