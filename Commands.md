@@ -73,9 +73,9 @@ Help plugin support is also implemented (if installed, of course). Just type /he
     <td>Print the complete user/group hierarchy</td>
 </tr>
 <tr>
-    <td>pex dump &lt;backend&gt; &lt;filename&gt;</td>
+    <td>pex import &lt;backend&gt;</td>
     <td>permissions.manage.dump</td>
-    <td>Dump the users/groups list to the selected <backend> format</td>
+    <td>Import users/groups from selected <backend> format</td>
 </tr>
 <tr>
     <td>pex users cleanup &lt;group&gt; [threshold]</td>
@@ -241,12 +241,12 @@ print or set group weight
 <tr>
     <td>pex default group [world]</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>Print the default group for specified world.  If [world] is not specified, it will apply to the global config.</td>
+    <td>Print the default groups for specified world.  If [world] is not specified, it will apply to the global config.</td>
 </tr>
 <tr>
-    <td>pex set default group &lt;group&gt; [world]</td>
+    <td>pex set default group &lt;group&gt; &lt;value&gt; [world]</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>Set the default group for specified world.  If [world] is not specified, it will apply to the global config.</td>
+    <td>Set the default flag of &lt;group&gt; in [world]. Any number of groups can have this flag set. If [world] is not specified, it will apply to the global config.</td>
 </tr>
 </table>
 
