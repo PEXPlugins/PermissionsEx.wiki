@@ -1,10 +1,5 @@
-As stated in the [[Installation]] section, PEX will automatically create the directory and file structure if they do not exist when the server is started.
-
-You don't have to edit anything further if you don't want to use the SQL backend, or want to set the permissions file up by hand.
-
-If you do not want to do any of the above or are in a hurry, feel free to continue on to the [[Commands]] section.  It is recommended to read this section at a later time to understand how PEX is organized.
-
 ## Contents <a name="wiki-index"></a>
+* [Installation](#installation)
 * <a href="#pex-configuration-file">PEX Configuration File</a>
 * <a href="#configuration-description">Configuration File Description Table</a>
 * <a href="#backends">Backends</a>
@@ -12,6 +7,18 @@ If you do not want to do any of the above or are in a hurry, feel free to contin
     * <a href="#sql-backend-configuration">SQL Backend Configuration</a>
         * <a href="#mysql-backend-configuration">SQL Backend Configuration</a>
         * <a href="#sqlite-backend-configuration">SQLite Backend Configuration</a>
+
+### Installation <a name="installation"</a> <a href="#index">(top)</a>
+* Any version of PermissionsEx that is 1.21 or newer requires a version of Bukkit based on at least Minecraft 1.7.9
+* Any earlier version of Bukkit must use PEX 1.20.4
+
+Download a compatible version of PermissionsEx from [BukkitDev](http://dev.bukkit.org/bukkit-plugins/permissionsex/files).
+
+BukkitDev versions are generally stable. Development builds are available and will be provided by the PEX developers if there is an occasion where an urgent bugfix is needed or major changes are in a testing phase.
+
+PEX will automatically create the default configuration files when you start your server. You don't have to edit those generated config files unless you want to use the MySQL connector or you want to adjust plugin settings. Continue reading if you want to customize further, otherwise continue to the [[Commands]] section.
+
+**Please make sure that no other permission plugins are present or you will run into problems.**
 
 ### PEX Configuration File <a name="pex-configuration-file"></a> <a href="#index">(top)</a>
 All configuration options of PEX are stored in **_config.yml_** file.  Here is an example:
@@ -125,4 +132,4 @@ permissions:
 
 After server restart/reload, a file named ```permissions.db``` will be created in PermissionsEx plugin folder. **Do not remove this file, it is the database file.**
 
-<table width="100%"><tr><td>Previous: [[Migration and UUIDs]], Next: [[Basic Permissions Setup]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[PEX Basics]], Next: [[Migration and UUIDs]]</td></tr></table>
