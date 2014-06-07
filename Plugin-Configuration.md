@@ -1,6 +1,6 @@
 As stated in the [[Installation]] section, PEX will automatically create the directory and file structure if they do not exist when the server is started.
 
-You don't have to edit anything further if you don't want to use [Modifyworld](/PEXPlugins/Modifyworld/wiki), the SQL backend, or want to set the permissions file up by hand.
+You don't have to edit anything further if you don't want to use the SQL backend, or want to set the permissions file up by hand.
 
 If you do not want to do any of the above or are in a hurry, feel free to continue on to the [[Commands]] section.  It is recommended to read this section at a later time to understand how PEX is organized.
 
@@ -26,6 +26,12 @@ permissions:
     debug: false
     user-add-groups-last: false
     basedir: plugins/PermissionsEx       <- Directory Name To Use (only for file backend)
+    informplayers:
+        changes: false                   <- Whether to notify players when they have their permissions changed
+multiserver:
+    use-netevents: true
+updater: true
+alwaysUpdate: false
 ```
 
 **_Your config.yml may not look the same, and in fact, might be missing some of the above lines.  This is normal, and you do not need to add them unless you want to change one of the settings (listed below) from the default._**
@@ -39,11 +45,12 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 | --------------------------------------------- | -----------
 | ```permissions.backends```                    | Contains information for the permissions backend settings (see the [[backends|Plugin Configuration#backends]] section for more)
 | ```permissions.backend```                     | Default backend. Possible values depend on what is defined in ```permissions.backends```.
-| ```permissions.backends.p2compat.directory``` | Directory to check for old Permissions files when migrating.  Used only when p2compat is enabled/installed during conversion.  See [[Migration, Migrate from Permissions 2.x/3.x|Migration#wiki-migrate-from-p2-3]] for more details.
 | ```permissions.allowOps```                    | Gives all permissions to ops as defined in the ```ops.txt``` file in the minecraft server directory.
 | ```permissions.debug```                       | Enables or disables PEX permissions debug mode at startup.  See the [[Commands, Utility Commands|Commands#wiki-utility-commands]] and [[Troubleshooting and FAQ, Debug Mode|Troubleshooting-and-FAQ#wiki-pex-debug]] sections for more.
 | ```permissions.user-add-groups-last```        | When set to true, ```/pex user <user> group add <group``` will add ```<group>``` to the end of a user's permissions list (lowest priority unless group weight is used). Defaults to false, meaning groups are added to users in the highest priority, at the front of the list.
 | ```permissions.basedir```                     | Plugin's base directory. Leave this one alone unless you know what are you doing.
+| ```multiserver.use-netevents```               | Determines whether integration with NetEvents is enabled (only has an effect when the NetEvents plugin is installed)
+| ```updater```                                 | Configures whether the updater is enabled. Defaults to true
 
 ## Backends <a name="backends"></a> <a href="#index">(top)</a>
 PEX provides two backends: file or sql.  The file backend is used by default.
