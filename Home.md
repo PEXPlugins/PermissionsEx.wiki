@@ -16,5 +16,5 @@ This page should contain everything you need to use PermissionsEx.  If you have 
 * [[Advanced Permissions Setup]]
 * [[Ranks (Promotion and Demotion)]]
 * [[Commands]]
-* [[Native API example]]
+* [[Integrating with PEX]]
 * [[Troubleshooting and FAQ]]
