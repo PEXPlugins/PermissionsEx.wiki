@@ -20,4 +20,4 @@ To get stable UUIDs on a BungeeCord server, the server must be running Spigot an
 ### LilyPad ###
 On a LilyPad server, only the LilyPad Bukkit-Connect plugin is required to provide stable UUIDs.
 
-<table width="100%"><tr><td>Previous: [[Installation]], Next: [[Plugin Configuration]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Plugin Configuration]], Next: [[Basic Permissions Setup]]</td></tr></table>
