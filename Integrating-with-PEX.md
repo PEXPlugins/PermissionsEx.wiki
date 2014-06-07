@@ -7,7 +7,7 @@ Want to get information from PEX? There are some things you should consider befo
 
 ### <a name="integration-methods"></a>Integration Methods <a href="#index">(top)</a>
 
-Using the native API adds complexity to your plugin and reduces compatibility. Instead of directly using the native API, the majority of permissions operations can be done through superperms `player.hasPermission(String)` method. This method is the most widely compatible and is preferred when possible. With PEX, this method supports more than just permissions thanks to the [added metapermissions](#superperms-adds)
+Using the native API adds complexity to your plugin and reduces compatibility. Instead of directly using the native API, the majority of permissions operations can be done through the Superperms `player.hasPermission(String)` method. This method is the most widely compatible and stable, and is preferred when possible. Additionally, with PEX this method supports more than just permissions thanks to the [added metapermissions](#superperms-adds)
 
 For any operations that cannot be done through Superperms, Vault should be used. See the [Vault BukkitDev page](http://dev.bukkit.org/bukkit-plugins/vault/) for more information on how to integrate with Vault. Vault, while still requiring a dependency, provides one API for whatever permissions plugin a server admin is using, making plugins that need more permissions access than superperms provides more widely accessible.
 
