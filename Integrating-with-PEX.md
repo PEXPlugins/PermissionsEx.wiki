@@ -43,7 +43,8 @@ PermissionsEx adds several permissions to each user's superperms cache to allow 
 These permissions are visible through every superperms method, but not through Vault or the native API.
 
 ### <a name="javadoc"></a>Javadocs <a href="#index">(top)</a>
-Javadocs for the latest development version are [automatically generated from the latest sources](http://ci.nixium.com/job/PermissionsEx/javadoc). Note that these documents represent the API as of development builds, which may be different from the release API. Javadocs can also be generated from PEX sources with the
+Javadocs for the latest development version are [automatically generated from the latest sources](http://ci.nixium.com/job/PermissionsEx/javadoc). Note that these documents represent the API as of development builds, which may be different from the release API. Javadocs can also be generated from PEX sources locally with the command `mvn javadoc:javadoc`.
+
 ### <a name="pex-api-example"></a>Code Example <a href="#index">(top)</a>
 
 ```java
