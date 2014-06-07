@@ -9,9 +9,8 @@ This page should contain everything you need to use PermissionsEx.  If you have 
 # Contents
 * [[Features]]
 * [[PEX Basics]]
-* [[Installation]]
-* [[Migration and UUIDs]]
 * [[Plugin Configuration]]
+* [[Migration and UUIDs]]
 * [[Basic Permissions Setup]]
 * [[Advanced Permissions Setup]]
 * [[Ranks (Promotion and Demotion)]]
