@@ -4,7 +4,7 @@ PermissionsEx (PEX) is the oldest and most powerful permissions plugin available
 
 But PEX is more!  It offers different back-ends, powerful structured in-game command-management and fine grained restrictions set for world modification called [Modifyworld](/PEXPlugins/Modifyworld/wiki)
 
-This page should contain everything you need to use PermissionsEx.  If you have any questions feel free to join our channel ```#permissionsex``` on irc.esper.net
+These pages should contain everything you need to use PermissionsEx.  If you have any questions feel free to join our channel ```#permissionsex``` on irc.esper.net
 
 # Contents
 * [[Features]]
