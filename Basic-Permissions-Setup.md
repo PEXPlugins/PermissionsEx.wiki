@@ -299,4 +299,4 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
   }
 }</pre>
 
-<table width="100%"><tr><td>Previous: [[Plugin Configuration]], Next: [[Advanced Permissions Setup]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Migration and UUIDs]], Next: [[Advanced Permissions Setup]]</td></tr></table>
