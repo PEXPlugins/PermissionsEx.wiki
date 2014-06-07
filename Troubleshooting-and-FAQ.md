@@ -99,4 +99,4 @@ However if you aren't using the `'*'` permission anywhere, please ask on the for
 ##### `[WARNING] Unexpected exception while parsing console command org.bukkit.command.CommandException: Unhandled exception executing command 'pex' in plugin PermissionsEx`<a name="pex-unexpected-exception"></a> <a href="#index">(top)</a>
 * This error can appear when running a PEX command and your permissions file is missing a section, such as trying to set a ranking ladder group when you don't have any groups defined.  Make sure you have at least one group defined before doing anything else.
 
-<table width="100%"><tr><td>Previous: [[Native API example]], Next: [[Home]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Integrating with PEX]], Up: [[Home]]</td></tr></table>
