@@ -76,4 +76,4 @@ The rules for YAML as they apply to PEX are:
 
 Due to the regex support in PEX, there are other characters that one has to be aware of.  Characters such as <code>} { ) ( ?</code> and <code>*</code> must be quoted or escaped (a backslash works well).  This isn't a YAML limitation, but is a similar situation to the reserved characters in YAML.
 
-<table width="100%"><tr><td>Previous: [[Features]], Next: [[Plugin Configuration]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Features]], Next: [[Installation]]</td></tr></table>
