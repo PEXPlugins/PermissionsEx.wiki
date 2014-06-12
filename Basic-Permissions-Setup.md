@@ -49,7 +49,8 @@ If you are going to edit the permissions file by hand, make sure to read, unders
 
 Consider the following (incorrect!) example:
 <pre>default:
-    default: true
+    options:
+        default: true
     permissions:
     - modifyworld.*
     - -modifyworld.blocks.interact.23</pre>
@@ -89,11 +90,13 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 Create a <code>permissions.yml</code> file as follows and upload it to the PermissionsEx directory, _**making sure that the formatting is exact and correct!**_  See the [[YAML Notes in the PEX Basics page|PEX-Basics#wiki-pex-yaml-notes]] page for details.
 <pre>groups:
     default:
-        default: true
+        options:
+            default: true
         permissions:
         - modifyworld.*
     Admins:
-        prefix: '&0(&4Admins&0)&7 '
+        options:
+            prefix: '&0(&4Admins&0)&7 '
         permissions:
         - permissions.*
 users:
