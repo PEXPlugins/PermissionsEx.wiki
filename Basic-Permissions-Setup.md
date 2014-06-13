@@ -72,7 +72,7 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 * Testing your environment
 
 ## Preparations <a name="wiki-preparations"></a> <a href="#index">(top)</a>
-* Install ([[Installation]]) and configure ([[Plugin Configuration]]) PermissionsEx.
+* Install and configure ([[Plugin Configuration]]) PermissionsEx.
 * **OPTIONAL**: Activate [[ModifyWorld]].  See [[Modifyworld, Configuration|Modifyworld#wiki-mw-configuration]] for more.
 * Start your server.
 * Open up the [[Commands]] section in a separate web browser window
