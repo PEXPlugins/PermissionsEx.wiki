@@ -224,7 +224,7 @@ groups:
         permissions:
         - -modifyworld.mobtarget.*
         - modifyworld.*
-        - permissions.&#42;
+        - permissions.*
         options:
             rank: '1'
             prefix: '&0(&4Admins&0)&7 '
@@ -299,7 +299,7 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
       "permissions": [
         "-modifyworld.mobtarget.*", 
         "modifyworld.*", 
-        "permissions.&#42;"
+        "permissions.*"
       ]
     }
   }
