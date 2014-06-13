@@ -192,114 +192,118 @@ foo's options:</pre>
 
 ### File Backend Example<a name="file-backend-example"></a> <a href="#index">(top)</a>
 For reference, following the example above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
-<pre>groups:
+```yaml
+groups:
     default:
-        default: true
         options:
             rank: '1000'
+            default: true
         permissions:
         - modifyworld.chat
     Member:
-        prefix: '&0(&8M&7ember&0)&7 '
         permissions:
         - modifyworld.*
         options:
             rank: '900'
+            prefix: '&0(&8M&7ember&0)&7 '
     VIP:
-        prefix: '&0(&eVIP&0)&7 '
         permissions:
         - -modifyworld.mobtarget.monster.creeper
         - modifyworld.*
         options:
             rank: '800'
+            prefix: '&0(&eVIP&0)&7 '
     Moderator:
-        prefix: '&0(&1Moderator&0)&7 '
         permissions:
         - -modifyworld.mobtarget.*
         - modifyworld.*
         options:
             rank: '100'
+            prefix: '&0(&1Moderator&0)&7 '
     Admins:
-        prefix: '&0(&4Admins&0)&7 '
         permissions:
         - -modifyworld.mobtarget.*
         - modifyworld.*
         - permissions.&#42;
         options:
             rank: '1'
+            prefix: '&0(&4Admins&0)&7 '
 users:
     AnotherPlayer:
         group:
         - default
     YourPlayerName:
         group:
-        - Admins</pre>
+        - Admins
+```
 
-And this is how the file looks to PEX after being parsed.  **Use an on-line YAML checker to verify your permissions file looks similar.  If it does not, PEX will not work as expected and may throw all kinds of exception errors!**
-<pre>{
+And this is how the file looks to PEX after being parsed.  **Use an on-line YAML checker to verify your permissions file looks similar.  If it does not, PEX will not work as expected and may throw all kinds of  errors!**
+```json
+{
   "users": {
     "AnotherPlayer": {
       "group": [
         "default"
       ]
-    },
+    }, 
     "YourPlayerName": {
       "group": [
         "Admins"
       ]
     }
-  },
+  }, 
   "groups": {
     "default": {
-      "default": true,
       "options": {
+        "default": true, 
         "rank": "1000"
-      },
+      }, 
       "permissions": [
         "modifyworld.chat"
       ]
-    },
+    }, 
     "Member": {
-      "prefix": "&0(&8M&7ember&0)&7 ",
       "options": {
+        "prefix": "&0(&8M&7ember&0)&7 ", 
         "rank": "900"
-      },
+      }, 
       "permissions": [
         "modifyworld.*"
       ]
-    },
+    }, 
     "VIP": {
-      "prefix": "&0(&eVIP&0)&7 ",
       "options": {
+        "prefix": "&0(&eVIP&0)&7 ", 
         "rank": "800"
-      },
+      }, 
       "permissions": [
-        "-modifyworld.mobtarget.monster.creeper",
+        "-modifyworld.mobtarget.monster.creeper", 
         "modifyworld.*"
       ]
-    },
+    }, 
     "Moderator": {
-      "prefix": "&0(&1Moderator&0)&7 ",
       "options": {
+        "prefix": "&0(&1Moderator&0)&7 ", 
         "rank": "100"
-      },
+      }, 
       "permissions": [
-        "-modifyworld.mobtarget.*",
+        "-modifyworld.mobtarget.*", 
         "modifyworld.*"
       ]
-    },
+    }, 
     "Admins": {
-      "prefix": "&0(&4Admins&0)&7 ",
       "options": {
-        "rank": "0"
-      },
+        "prefix": "&0(&4Admins&0)&7 ", 
+        "rank": "1"
+      }, 
       "permissions": [
-        "-modifyworld.mobtarget.*",
-        "modifyworld.*",
+        "-modifyworld.mobtarget.*", 
+        "modifyworld.*", 
         "permissions.&#42;"
       ]
     }
   }
-}</pre>
+}
+```
 
 <table width="100%"><tr><td>Previous: [[Migration and UUIDs]], Next: [[Advanced Permissions Setup]]</td></tr></table>
