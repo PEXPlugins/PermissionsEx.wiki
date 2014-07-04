@@ -7,7 +7,7 @@ Note:  The following page and tutorial assumes that you have access to the serve
     * <a href="#kitchen-sink-notes">Important Information on the `'*'` node</a>
     * <a href="#file-backend-notes">Important File Back-end Notes</a>
 * <a href="#goals">Tutorial Goals</a>
-* <a href="#preparations">Preparation</a>
+* <a href="#preparations">Preparations</a>
   * <a href="#basic-setup">Setup a basic and simple permissions infrastructure</a>
       * <a href="#no-console">If you do not have access to the console</a>
   * <a href="#additional-groups">Create additional groups</a>
@@ -71,7 +71,7 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
   * **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "default" group
 * Testing your environment
 
-## Preparations <a name="wiki-preparations"></a> <a href="#index">(top)</a>
+## Preparations <a name="preparations"></a> <a href="#index">(top)</a>
 * Install and configure ([[Plugin Configuration]]) PermissionsEx.
 * **OPTIONAL**: Activate [[ModifyWorld]].  See [[Modifyworld, Configuration|Modifyworld#wiki-mw-configuration]] for more.
 * Start your server.
