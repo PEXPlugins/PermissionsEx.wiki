@@ -246,7 +246,7 @@ print or set group weight
 <tr>
     <td>pex set default group &lt;group&gt; &lt;value&gt; [world]</td>
     <td>permissions.manage.groups.inheritance</td>
-    <td>Set the default flag of &lt;group&gt; in [world]. Any number of groups can have this flag set. If [world] is not specified, it will apply to the global config.</td>
+    <td>Set the default flag of &lt;group&gt; in [world]. Any number of groups can have this flag set. If [world] is not specified, it will apply to the global config. <value> is boolean 'true' or 'false'.</td>
 </tr>
 </table>
 
