@@ -49,11 +49,11 @@ If you are going to edit the permissions file by hand, make sure to read, unders
 
 Consider the following (incorrect!) example:
 <pre>default:
-    options:
-        default: true
-    permissions:
-    - modifyworld.*
-    - -modifyworld.blocks.interact.23</pre>
+  options:
+    default: true
+  permissions:
+  - modifyworld.*
+  - -modifyworld.blocks.interact.23</pre>
 
 With this node layout, if a player tried to open a dispenser (data value 23), the first match would be `modifyworld.*`, causing PEX to stop checking at this point and allow access!
 
@@ -88,23 +88,24 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 
 ####If you do not have access to the console <a name="wiki-no-console"></a> <a href="#index">(top)</a>
 Create a <code>permissions.yml</code> file as follows and upload it to the PermissionsEx directory, _**making sure that the formatting is exact and correct!**_  See the [[YAML Notes in the PEX Basics page|PEX-Basics#wiki-pex-yaml-notes]] page for details.
-<pre>groups:
-    default:
-        options:
-            default: true
-        permissions:
-        - modifyworld.*
-    Admins:
-        options:
-            prefix: '&0(&4Admins&0)&7 '
-        permissions:
-        - permissions.*
+<pre>
+groups:
+  default:
+    options:
+      default: true
+    permissions:
+    - modifyworld.*
+  Admins:
+    options:
+      prefix: '&0(&4Admins&0)&7 '
+    permissions:
+    - permissions.*
 users:
-    YourPlayerName:
-        group:
-        - Admins
-        permissions:
-        - permissions.*</pre>
+  YourPlayerName:
+    group:
+    - Admins
+    permissions:
+    - permissions.*</pre>
 
 Now connect to your server to create groups Member, VIP and Moderator.
 
@@ -122,7 +123,7 @@ Next, we will assign ranks to those groups and set the Rank order to Member -> V
 * <code>/pex group Moderator set rank 100</code>
 * <code>/pex group Admins set rank 1</code>
 
-Rank 100 is now the highest promotion status.  Be aware that you can't promote/demote a player above your rank or player below you up to your own group (in this example, Admins, rank 0).  This will prevent you from accidentally promoting a user to Admins. If you wish to assign a player to the Admins group, set it directly via the command <code>/pex user PlayerName group set Admins</code>.
+Rank 100 is now the highest promotion status.  Be aware that you can't promote/demote a player above your rank or player below you up to your own group (in this example, Admins, rank 0).  This will prevent you from accidentally promoting a user to Admins. Also, the promote and demote commands can not be used from the console due to this protection. If you wish to assign a player to the Admins group, set it directly via the command <code>/pex user PlayerName group set Admins</code>.  
 
 ### Add fancy prefixes! <a name="wiki-prefixes"></a> <a href="#index">(top)</a>
 * <code>/pex group Member prefix "&0(&8M&7ember&0)&7 "</code>
@@ -194,47 +195,47 @@ foo's options:</pre>
 For reference, following the example above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
 ```yaml
 groups:
-    default:
-        options:
-            rank: '1000'
-            default: true
-        permissions:
-        - modifyworld.chat
-    Member:
-        permissions:
-        - modifyworld.*
-        options:
-            rank: '900'
-            prefix: '&0(&8M&7ember&0)&7 '
-    VIP:
-        permissions:
-        - -modifyworld.mobtarget.monster.creeper
-        - modifyworld.*
-        options:
-            rank: '800'
-            prefix: '&0(&eVIP&0)&7 '
-    Moderator:
-        permissions:
-        - -modifyworld.mobtarget.*
-        - modifyworld.*
-        options:
-            rank: '100'
-            prefix: '&0(&1Moderator&0)&7 '
-    Admins:
-        permissions:
-        - -modifyworld.mobtarget.*
-        - modifyworld.*
-        - permissions.*
-        options:
-            rank: '1'
-            prefix: '&0(&4Admins&0)&7 '
+  default:
+    options:
+      rank: '1000'
+      default: true
+    permissions:
+    - modifyworld.chat
+  Member:
+    permissions:
+    - modifyworld.*
+    options:
+      rank: '900'
+      prefix: '&0(&8M&7ember&0)&7 '
+  VIP:
+    permissions:
+    - -modifyworld.mobtarget.monster.creeper
+    - modifyworld.*
+    options:
+      rank: '800'
+      prefix: '&0(&eVIP&0)&7 '
+  Moderator:
+    permissions:
+    - -modifyworld.mobtarget.*
+    - modifyworld.*
+    options:
+      rank: '100'
+      prefix: '&0(&1Moderator&0)&7 '
+  Admins:
+    permissions:
+    - -modifyworld.mobtarget.*
+    - modifyworld.*
+    - permissions.*
+    options:
+      rank: '1'
+      prefix: '&0(&4Admins&0)&7 '
 users:
-    AnotherPlayer:
-        group:
-        - default
-    YourPlayerName:
-        group:
-        - Admins
+  AnotherPlayer:
+    group:
+    - default
+  YourPlayerName:
+    group:
+    - Admins
 ```
 
 And this is how the file looks to PEX after being parsed.  **Use an on-line YAML checker to verify your permissions file looks similar.  If it does not, PEX will not work as expected and may throw all kinds of  errors!**
