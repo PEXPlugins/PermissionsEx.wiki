@@ -36,14 +36,14 @@ The commands to add or deny access to these commands are:
 #### Important Information on the `'*'` Node <a name="kitchen-sink-notes"></a> <a href="#index">(top)</a>
 * PEX does support a 'give all permissions' node with `'*'`.  However, before using this, read and understand how it works and it's possible side affects.
     * At first glance, it seems simple, giving a group `'*'` gives it access to all permission nodes.  The catch is that there may be permission nodes that you normally would not want a group to have.
-    For example, consider the plugin VanishNoPacket (Referred to as VNP.)  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server invisible and without any announcement, which often is not what server owners want.  This behavior can be dealt with by negating the node.  Any permission node that is enabled by default can be negated to "turn it off".
+    For example, consider the plugin VanishNoPacket (Referred to as VNP.)  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server without a join announcement, which many server owners do not want.  This behavior can be simply dealt with by negating the node.  Any permission node that is enabled by default can be negated to "turn it off".
 
 #### Important File Back-end Notes <a name="file-backend-notes"></a> <a href="#index">(top)</a>
 If you are going to edit the permissions file by hand, make sure to read, understand and follow these rules:
 
 * Permission nodes must start with a hyphen and a space.
-    * `- modifyworld.chat` and `- -modifyworld.mobtarget.*` are **valid** entries in the file back-end
-    * `modifyworld.chat` and `-modifyworld.mobtarget.*` are **invalid** entries in the file back-end
+  * `- modifyworld.chat` and `- -modifyworld.mobtarget.*` are **valid** entries in the file back-end
+  * `modifyworld.chat` and `-modifyworld.mobtarget.*` are **invalid** entries in the file back-end
 * All formatting rules listed in the [[YAML notes section on the PEX Basics page|Pex-basics#wiki-pex-yaml-notes]]  **must** be strictly followed.  Failure to do this can and often does cause PEX to fail on startup, as well as filling your log files with great amounts of error message text.
 * **PEX reads the file in a 'top to bottom' manner when checking group and user permission nodes.**  Similar to a network firewall, once it finds a node that matches what it is looking for, it stops searching.  What this means in practice is that if a node gives access to a main group and all subgroups, PEX will find the node that allows access then stop checking, never reaching the negation node.
 
