@@ -4,12 +4,12 @@ Note:  The following page and tutorial assumes that you have access to the serve
 
 # Contents <a name="index"></a>
 * <a href="#nodes">Permission Nodes</a>
-    * <a href="#kitchen-sink-notes">Important Information on the `'*'` node</a>
-    * <a href="#file-backend-notes">Important File Back-end Notes</a>
+  * <a href="#kitchen-sink-notes">Important Information on the `'*'` node</a>
+  * <a href="#file-backend-notes">Important File Back-end Notes</a>
 * <a href="#goals">Tutorial Goals</a>
 * <a href="#preparations">Preparations</a>
   * <a href="#basic-setup">Setup a basic and simple permissions infrastructure</a>
-      * <a href="#no-console">If you do not have access to the console</a>
+    * <a href="#no-console">If you do not have access to the console</a>
   * <a href="#additional-groups">Create additional groups</a>
   * <a href="#set-rank-order">Setup rank order</a>
   * <a href="#prefixes">Add fancy prefixes!</a>
@@ -21,7 +21,7 @@ Note:  The following page and tutorial assumes that you have access to the serve
 ## Permission Nodes<a name="nodes"></a> <a href="#index">(top)</a>
 PEX works on the general principal that permission to run a command is not allowed unless the permission node is specifically listed.  For those commands and events that are allowed by default, PEX allows for denying access to those commands with permission node _negation_.
 
-Giving or denying access to a permission node is as simple as using the `pex group <group> add <node>` command.  Negating a permission node uses the same command, you just need to add a dash (`-`) to the beginning of the node name.
+Giving or denying access to a permission node is as simple as using the `pex group <group> add <node>` command.  Negating a permission node uses the same command, you just need to add a hyphen (`-`) to the beginning of the node name.
 
 For example, lets look at the `/give` and `/plugins` commands as they are part of bukkit.
 
@@ -30,18 +30,18 @@ For example, lets look at the `/give` and `/plugins` commands as they are part o
 
 The commands to add or deny access to these commands are:
 
-* To allow a group access to `/give`, the command for PEX is `pex group foo add bukkit.command.give`
-* To deny a group access to `/plugins`, the command for PEX is `pex group foo add -bukkit.command.plugins`
+* To allow a group access to `/give`, the command for PEX is `pex group groupname add bukkit.command.give`
+* To deny a group access to `/plugins`, the command for PEX is `pex group groupname add -bukkit.command.plugins`
 
 #### Important Information on the `'*'` Node <a name="kitchen-sink-notes"></a> <a href="#index">(top)</a>
-* PEX does support a 'give all permissions' node with `'*'`.  However, before using this, read and understand how it works and it's possible side affects.  (This subject generates _a lot_ of traffic on the forums.  Due to this, it's not recommended to use `'*'`.)
+* PEX does support a 'give all permissions' node with `'*'`.  However, before using this, read and understand how it works and it's possible side affects.
     * At first glance, it seems simple, giving a group `'*'` gives it access to all permission nodes.  The catch is that there may be permission nodes that you normally would not want a group to have.
-    To illustrate, consider the plugin VanishNoPacket (Referred to as VNP.  Note that we are not picking on this plugin, it just happens to be one of the more commonly mentioned plugins in the forums).  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server invisible and without any announcement, which often is not what is wanted.  This behavior can be dealt with by negating the nodes in question, but it still catches a lot of people off guard.
+    For example, consider the plugin VanishNoPacket (Referred to as VNP.)  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server invisible and without any announcement, which often is not what server owners want.  This behavior can be dealt with by negating the node.  Any permission node that is enabled by default can be negated to "turn it off".
 
 #### Important File Back-end Notes <a name="file-backend-notes"></a> <a href="#index">(top)</a>
 If you are going to edit the permissions file by hand, make sure to read, understand and follow these rules:
 
-* Permission node groupings must start with a dash and a space.
+* Permission nodes must start with a hyphen and a space.
     * `- modifyworld.chat` and `- -modifyworld.mobtarget.*` are **valid** entries in the file back-end
     * `modifyworld.chat` and `-modifyworld.mobtarget.*` are **invalid** entries in the file back-end
 * All formatting rules listed in the [[YAML notes section on the PEX Basics page|Pex-basics#wiki-pex-yaml-notes]]  **must** be strictly followed.  Failure to do this can and often does cause PEX to fail on startup, as well as filling your log files with great amounts of error message text.
@@ -61,14 +61,14 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 
 ## Tutorial Goals <a name="wiki-goals"></a> <a href="#index">(top)</a>
 * Setup a basic and simple permissions infrastructure
-  * Create additional groups: Member, VIP, Moderator
-      * "Default" is able to chat but cannot modify anything and doesn't have a prefix
-      * "Member" is Trusted group.  Those players can modify the world and have a colored prefix ("&0(&8M&7ember&0)&7 ")
-      * "VIP" is able to modify the world and is not targeted by creepers.  Those players will have a prefix "&0(&eVIP&0)&7 ".
-      * "Moderator" is able to modify the world and is not targeted by any mobs.
-  * "Admins" are Superusers and have access to all PEX commands.  They get a fancy prefix like "&0(&4Admins&0)&7 ".
-  * **OPTIONAL**: Remove <code>modifyworld.&#42;</code> permission from "default" group
-  * **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "default" group
+  * Create additional groups: Member, VIP, Mod, Admin
+    * "Default" is able to chat but cannot modify anything and doesn't have a prefix
+    * "Member" is a trusted player group.  Those players can modify the world and have a colored prefix ("&0(&8M&7ember&0)&7 ")
+    * "VIP" is able to modify the world and is not targeted by creepers.  Those players will have a prefix "&0(&eVIP&0)&7 ".
+    * A "Mod" (Moderator) is able to modify the world and is not targeted by any mobs.
+    * An "Admin" (Administrator) is a superuser and has access to all PEX commands.  They get a fancy prefix like "&0(&4Admin&0)&7 ".
+  * **OPTIONAL**: Remove <code>modifyworld.&#42;</code> permission from "Default" group
+  * **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "Default" group
 * Testing your environment
 
 ## Preparations <a name="preparations"></a> <a href="#index">(top)</a>
@@ -81,55 +81,66 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 ### Setup a basic and simple permissions infrastructure <a name="basic-setup"></a> <a href="#index">(top)</a>
 **These commands must be entered at the console**
 
-* Create the "Admins" group with <code>pex group Admins create</code>
-* Add the <code>permissions.&#42;</code> permission to this group with <code>pex group Admins add permissions.*</code>.
-* Add yourself to this group with <code>pex user YourPlayerName group set Admins</code>, replacing <code>YourPlayerName</code> with your in game name.
-* Give yourself permissions to access all PEX commands regardless of the group you are in with <code>pex user YourPlayerName add permissions.*</code>
+* Create the "Admin" group with <code>pex group Admin create</code>
+* Add the <code>permissions.&#42;</code> permission to this group with <code>pex group Admin add permissions.*</code>.
+* Add yourself to this group with <code>pex user YourPlayerName group set Admin</code>, replacing <code>YourPlayerName</code> with your in-game name.
+* **OPTIONAL**: Give yourself permissions to access all PEX commands regardless of the group you are in with <code>pex user YourPlayerName add permissions.*</code>
 
 ####If you do not have access to the console <a name="wiki-no-console"></a> <a href="#index">(top)</a>
 Create a <code>permissions.yml</code> file as follows and upload it to the PermissionsEx directory, _**making sure that the formatting is exact and correct!**_  See the [[YAML Notes in the PEX Basics page|PEX-Basics#wiki-pex-yaml-notes]] page for details.
 <pre>
 groups:
-  default:
+  Default:
     options:
       default: true
     permissions:
     - modifyworld.*
-  Admins:
+  Admin:
     options:
-      prefix: '&0(&4Admins&0)&7 '
+      prefix: '&0(&4Admin&0)&7 '
     permissions:
     - permissions.*
 users:
   YourPlayerName:
     group:
-    - Admins
+    - Admin
     permissions:
     - permissions.*</pre>
 
-Now connect to your server to create groups Member, VIP and Moderator.
+Now connect to your server to create groups Member, VIP and Mod.
 
-### Create additional groups: Member, VIP, Moderator <a name="wiki-additional-groups"></a> <a href="#index">(top)</a>
+### Create additional groups: Member, VIP, Mod <a name="wiki-additional-groups"></a> <a href="#index">(top)</a>
 * Create the Member group with <code>/pex group Member create</code>
 * Create the VIP group with <code>/pex group VIP create</code>
-* Create the Moderator group with <code>/pex group Moderator create</code>
+* Create the Mod group with <code>/pex group Mod create</code>
 
-Next, we will assign ranks to those groups and set the Rank order to Member -> VIP -> Moderator -> Admins.  See [[Ranks (Promotion and Demotion)]] for more.
+Next, we will assign ranks to those groups and set the Rank order to Member -> VIP -> Mod -> Admin.  See [[Ranks (Promotion and Demotion)]] for more.
 
 ### Set rank order <a name="wiki-set-rank-order"></a> <a href="#index">(top)</a>
 * <code>/pex group default set rank 1000</code>
 * <code>/pex group Member set rank 900</code>
 * <code>/pex group VIP set rank 800</code>
-* <code>/pex group Moderator set rank 100</code>
-* <code>/pex group Admins set rank 1</code>
+* <code>/pex group Mod set rank 100</code>
+* <code>/pex group Admin set rank 1</code>
 
-Rank 100 is now the highest promotion status.  Be aware that you can't promote/demote a player above your rank or player below you up to your own group (in this example, Admins, rank 0).  This will prevent you from accidentally promoting a user to Admins. Also, the promote and demote commands can not be used from the console due to this protection. If you wish to assign a player to the Admins group, set it directly via the command <code>/pex user PlayerName group set Admins</code>.  
+Rank 100 is now the highest promotion status.
+
+Be aware that the promote and demote commands have restrictions in-game (but not in the console).  In-game, you can not:
+* promote a player who is below your rank up to your rank (Mod to Admin, using the previous example)
+* demote a player that is above your rank down to your rank (Admin to Mod, using the previous example)
+* promote/demote a player who is at your rank (you can't promote/demote a Mod at all if you are a Mod; you can't promote/demote an Admin at all if you are an Admin)
+
+If you are (for example) an Admin group member and want to assign another player to the Admin group while you are in-game, you must set it directly by using the command <code>/pex user PlayerName group set Admin</code>.
+
+The promote and demote commands will work on any player of any rank from the console, without restrictions.  
 
 ### Add fancy prefixes! <a name="wiki-prefixes"></a> <a href="#index">(top)</a>
 * <code>/pex group Member prefix "&0(&8M&7ember&0)&7 "</code>
 * <code>/pex group VIP prefix "&0(&eVIP&0)&7 "</code>
-* <code>/pex group Moderator prefix "&0(&1Moderator&0)&7 "</code>
-* <code>/pex group Admins prefix "&0(&4Admins&0)&7 "</code>
+* <code>/pex group Mod prefix "&0(&1Mod&0)&7 "</code>
+* <code>/pex group Admin prefix "&0(&4Admin&0)&7 "</code>
+
+Be aware that there is a blank space after each prefix.  This prevents the prefix of your group from being smashed up against the username in chat.  (And, similarly, a blank space comes before any suffix you would use for the same reason - so the username is not smashed up against the suffix.  To assign suffixes, simply replace the word prefix with the word suffix when using the commands above and your own custom suffixes.)
 
 ### Add permissions to each group <a name="wiki-group-permissions"></a> <a href="#index">(top)</a>
 **NOTE**: If you have not enabled [[ModifyWorld]], the `modifyworld.*` lines can be skipped.
@@ -139,11 +150,11 @@ Rank 100 is now the highest promotion status.  Be aware that you can't promote/d
 * <code>/pex group Member add modifyworld.&#42;</code>
 * <code>/pex group VIP add modifyworld.*</code>
 * <code>/pex group VIP add -modifyworld.mobtarget.monster.creeper</code>
-* <code>/pex group Moderator add modifyworld.*</code>
-* <code>/pex group Moderator add -modifyworld.mobtarget.*</code>
-* <code>/pex group Admins add permissions.*</code>
-* <code>/pex group Admins add modifyworld.*</code>
-* <code>/pex group Admins add -modifyworld.mobtarget.*</code>
+* <code>/pex group Mod add modifyworld.*</code>
+* <code>/pex group Mod add -modifyworld.mobtarget.*</code>
+* <code>/pex group Admin add permissions.*</code>
+* <code>/pex group Admin add modifyworld.*</code>
+* <code>/pex group Admin add -modifyworld.mobtarget.*</code>
 
 Now it's time to test your setup
 
@@ -168,7 +179,7 @@ For each section, change your group to the specified group with <code>/pex user 
 * Verify that you can modify the world by breaking a block outside of the spawn area
 * If you have enabled modifyworld and the `modifyworld.*` node was removed, find and run into a creeper! (Don't be afraid, it will not be able to target you, but should be able to hurt it)
 
-####Admins
+####Admin
 * Verify that you can chat
 * Verify that the right prefix is shown in chat window
 * Verify that you can modify the world by breaking a block outside of the spawn area (if you have put your player name in the ops.txt and set allowOps to true in the [[PEX Configuration File|Plugin-Configuration#wiki-pex-configuration-file]], you will be able to break blocks in the spawn area).
@@ -182,10 +193,10 @@ For the next step, you will be creating a "virtual" user.  Alternately, have a f
 * Verify that the promotion/demotion queue is working by using <code>/pex promote AnotherPlayer</code>.  You should see "User AnotherPlayer promoted to NextGroup"
 * Keep doing this until you see "Promotion error: User is not promotable".  Running <code>/pex user AnotherPlayer</code> should show the following:
     <pre>foo are member of:
-  Moderator (rank 100 @ default)
+  Mod (rank 100 @ default)
 foo's permissions:
-  -modifyworld.mobtarget.* (from Moderator)
-  modifyworld.* (from Moderator)
+  -modifyworld.mobtarget.* (from Mod)
+  modifyworld.* (from Mod)
 foo's options:</pre>
 * Demotion is the same as promotion, just change the word `promote` with `demote`
 * If the player was virtual, remove them afterwards with <code>/pex user AnotherPlayer delete</code> if you want
@@ -214,28 +225,28 @@ groups:
     options:
       rank: '800'
       prefix: '&0(&eVIP&0)&7 '
-  Moderator:
+  Mod:
     permissions:
     - -modifyworld.mobtarget.*
     - modifyworld.*
     options:
       rank: '100'
-      prefix: '&0(&1Moderator&0)&7 '
-  Admins:
+      prefix: '&0(&1Mod&0)&7 '
+  Admin:
     permissions:
     - -modifyworld.mobtarget.*
     - modifyworld.*
     - permissions.*
     options:
       rank: '1'
-      prefix: '&0(&4Admins&0)&7 '
+      prefix: '&0(&4Admin&0)&7 '
 users:
   AnotherPlayer:
     group:
     - default
   YourPlayerName:
     group:
-    - Admins
+    - Admin
 ```
 
 And this is how the file looks to PEX after being parsed.  **Use an on-line YAML checker to verify your permissions file looks similar.  If it does not, PEX will not work as expected and may throw all kinds of  errors!**
@@ -249,7 +260,7 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
     }, 
     "YourPlayerName": {
       "group": [
-        "Admins"
+        "Admin"
       ]
     }
   }, 
@@ -282,9 +293,9 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
         "modifyworld.*"
       ]
     }, 
-    "Moderator": {
+    "Mod": {
       "options": {
-        "prefix": "&0(&1Moderator&0)&7 ", 
+        "prefix": "&0(&1Mod&0)&7 ", 
         "rank": "100"
       }, 
       "permissions": [
@@ -292,9 +303,9 @@ And this is how the file looks to PEX after being parsed.  **Use an on-line YAML
         "modifyworld.*"
       ]
     }, 
-    "Admins": {
+    "Admin": {
       "options": {
-        "prefix": "&0(&4Admins&0)&7 ", 
+        "prefix": "&0(&4Admin&0)&7 ", 
         "rank": "1"
       }, 
       "permissions": [
