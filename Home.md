@@ -17,3 +17,5 @@ These pages should contain everything you need to use PermissionsEx.  If you hav
 * [[Commands]]
 * [[Integrating with PEX]]
 * [[Troubleshooting and FAQ]]
+* [PEX Source Code](https://github.com/PEXPlugins/PermissionsEx)
+
