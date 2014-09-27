@@ -54,7 +54,7 @@ Unless specified, possible values are <code>true</code> or <code>false</code>.
 | ```permissions.backend```                     | Default backend. Possible values depend on what is defined in ```permissions.backends```.
 | ```permissions.allowOps```                    | Gives all permissions to ops as defined in the ```ops.txt``` file in the minecraft server directory.
 | ```permissions.debug```                       | Enables or disables PEX permissions debug mode at startup.  See the [[Commands, Utility Commands|Commands#wiki-utility-commands]] and [[Troubleshooting and FAQ, Debug Mode|Troubleshooting-and-FAQ#wiki-pex-debug]] sections for more.
-| ```permissions.user-add-groups-last```        | When set to true, ```/pex user <user> group add <group``` will add ```<group>``` to the end of a user's permissions list (lowest priority unless group weight is used). Defaults to false, meaning groups are added to users in the highest priority, at the front of the list.
+| ```permissions.user-add-groups-last```        | When set to true, ```/pex user <user> group add <group>``` will add ```<group>``` to the end of a user's permissions list (lowest priority unless group weight is used). Defaults to false, meaning groups are added to users in the highest priority, at the front of the list.
 | ```permissions.basedir```                     | Plugin's base directory. Leave this one alone unless you know what are you doing.
 | ```multiserver.use-netevents```               | Determines whether integration with NetEvents is enabled (only has an effect when the NetEvents plugin is installed)
 | ```updater```                                 | Configures whether the updater is enabled. Defaults to true
