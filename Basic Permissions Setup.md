@@ -2,7 +2,7 @@ As mentioned previously, PEX supports a rich chat/console command interface allo
 
 Note:  The following page and tutorial assumes that you have access to the server console and are entering the commands in-game.  All commands can be used in-game or at the server console.  **Commands used in-game must start with a `/`, while commands entered at the server console do not use the `/`**.
 
-# Contents <a name="index"></a>
+<a name="index"></a># Contents 
 * <a href="#nodes">Permission Nodes</a>
   * <a href="#kitchen-sink-notes">Important Information on the `'*'` node</a>
   * <a href="#file-backend-notes">Important File Back-end Notes</a>
@@ -33,12 +33,12 @@ The commands to add or deny access to these commands are:
 * To allow a group access to `/give`, the command for PEX is `pex group groupname add bukkit.command.give`
 * To deny a group access to `/plugins`, the command for PEX is `pex group groupname add -bukkit.command.plugins`
 
-#### Important Information on the `'*'` Node <a name="kitchen-sink-notes"></a> <a href="#index">(top)</a>
+ <a name="kitchen-sink-notes"></a>#### Important Information on the `'*'` Node <a href="#index">(top)</a>
 * PEX does support a 'give all permissions' node with `'*'`.  However, before using this, read and understand how it works and it's possible side affects.
     * At first glance, it seems simple, giving a group `'*'` gives it access to all permission nodes.  The catch is that there may be permission nodes that you normally would not want a group to have.
     For example, consider the plugin VanishNoPacket (Referred to as VNP.)  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server without a join announcement, which many server owners do not want.  This behavior can be simply dealt with by negating the node.  Any permission node that is enabled by default can be negated to "turn it off".
 
-#### Important File Back-end Notes <a name="file-backend-notes"></a> <a href="#index">(top)</a>
+<a name="file-backend-notes"></a> #### Important File Back-end Notes <a href="#index">(top)</a>
 If you are going to edit the permissions file by hand, make sure to read, understand and follow these rules:
 
 * Permission nodes must start with a hyphen and a space.
@@ -59,7 +59,7 @@ With this node layout, if a player tried to open a dispenser (data value 23), th
 
 However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came before the `modifyworld.*`), the player would be denied when trying to open the dispenser (node check `modifyworld.blocks.interact.23`) as the negation node for block ID 23 is the first one to be matched.  If the player tried to open a furnace (block ID 61), it would be allowed as the `modifyworld.*` node would match a check of `modifyworld.blocks.interact.61`
 
-## Tutorial Goals <a name="wiki-goals"></a> <a href="#index">(top)</a>
+<a name="wiki-goals"></a> ## Tutorial Goals <a href="#index">(top)</a>
 * Setup a basic and simple permissions infrastructure
   * Create additional groups: Member, VIP, Mod, Admin
     * "Default" is able to chat but cannot modify anything and doesn't have a prefix
@@ -71,14 +71,14 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
   * **OPTIONAL**: Add <code>modifyworld.chat</code> permission to "Default" group
 * Testing your environment
 
-## Preparations <a name="preparations"></a> <a href="#index">(top)</a>
+<a name="preparations"></a>## Preparations  <a href="#index">(top)</a>
 * Install and configure ([[Plugin Configuration]]) PermissionsEx.
 * **OPTIONAL**: Activate [[ModifyWorld]].  See [[Modifyworld, Configuration|Modifyworld#wiki-mw-configuration]] for more.
 * Start your server.
 * Open up the [[Commands]] section in a separate web browser window
 * Open the [[YAML Notes in the PEX Basics page|PEX-Basics#wiki-pex-yaml-notes]] in a separate web browser window
 
-### Setup a basic and simple permissions infrastructure <a name="basic-setup"></a> <a href="#index">(top)</a>
+ <a name="basic-setup"></a>### Setup a basic and simple permissions infrastructure <a href="#index">(top)</a>
 **These commands must be entered at the console**
 
 * Create the "Admin" group with <code>pex group Admin create</code>
@@ -86,7 +86,7 @@ However, if the two lines were reversed (`-modifyworld.blocks.interact.23` came 
 * Add yourself to this group with <code>pex user YourPlayerName group set Admin</code>, replacing <code>YourPlayerName</code> with your in-game name.
 * **OPTIONAL**: Give yourself permissions to access all PEX commands regardless of the group you are in with <code>pex user YourPlayerName add permissions.*</code>
 
-####If you do not have access to the console <a name="wiki-no-console"></a> <a href="#index">(top)</a>
+ <a name="wiki-no-console"></a> ####If you do not have access to the console<a href="#index">(top)</a>
 Create a <code>permissions.yml</code> file as follows and upload it to the PermissionsEx directory, _**making sure that the formatting is exact and correct!**_  See the [[YAML Notes in the PEX Basics page|PEX-Basics#wiki-pex-yaml-notes]] page for details.
 <pre>
 groups:
@@ -109,14 +109,14 @@ users:
 
 Now connect to your server to create groups Member, VIP and Mod.
 
-### Create additional groups: Member, VIP, Mod <a name="wiki-additional-groups"></a> <a href="#index">(top)</a>
+<a name="wiki-additional-groups"></a> ### Create additional groups: Member, VIP, Mod <a href="#index">(top)</a>
 * Create the Member group with <code>/pex group Member create</code>
 * Create the VIP group with <code>/pex group VIP create</code>
 * Create the Mod group with <code>/pex group Mod create</code>
 
 Next, we will assign ranks to those groups and set the Rank order to Member -> VIP -> Mod -> Admin.  See [[Ranks (Promotion and Demotion)]] for more.
 
-### Set rank order <a name="wiki-set-rank-order"></a> <a href="#index">(top)</a>
+<a name="wiki-set-rank-order"></a> ### Set rank order <a href="#index">(top)</a>
 * <code>/pex group default set rank 1000</code>
 * <code>/pex group Member set rank 900</code>
 * <code>/pex group VIP set rank 800</code>
@@ -134,7 +134,7 @@ If you are (for example) an Admin group member and want to assign another player
 
 The promote and demote commands will work on any player of any rank from the console, without restrictions.  
 
-### Add fancy prefixes! <a name="wiki-prefixes"></a> <a href="#index">(top)</a>
+ <a name="wiki-prefixes"></a>### Add fancy prefixes! <a href="#index">(top)</a>
 * <code>/pex group Member prefix "&0(&8M&7ember&0)&7 "</code>
 * <code>/pex group VIP prefix "&0(&eVIP&0)&7 "</code>
 * <code>/pex group Mod prefix "&0(&1Mod&0)&7 "</code>
@@ -142,7 +142,7 @@ The promote and demote commands will work on any player of any rank from the con
 
 Be aware that there is a blank space after each prefix.  This prevents the prefix of your group from being smashed up against the username in chat.  (And, similarly, a blank space comes before any suffix you would use for the same reason - so the username is not smashed up against the suffix.  To assign suffixes, simply replace the word prefix with the word suffix when using the commands above and your own custom suffixes.)
 
-### Add permissions to each group <a name="wiki-group-permissions"></a> <a href="#index">(top)</a>
+<a name="wiki-group-permissions"></a> ### Add permissions to each group <a href="#index">(top)</a>
 **NOTE**: If you have not enabled [[ModifyWorld]], the `modifyworld.*` lines can be skipped.
 
 * **OPTIONAL:** <code>/pex group default remove modifyworld.*</code>
@@ -158,7 +158,7 @@ Be aware that there is a blank space after each prefix.  This prevents the prefi
 
 Now it's time to test your setup
 
-### Testing your environment<a name="wiki-environment-testing"></a> <a href="#index">(top)</a>
+<a name="wiki-environment-testing"></a> ### Testing your environment<a href="#index">(top)</a>
 
 For each section, change your group to the specified group with <code>/pex user YourPlayerName group set GroupName</code>
 ####Default
@@ -188,7 +188,7 @@ For each section, change your group to the specified group with <code>/pex user 
 
 For the next step, you will be creating a "virtual" user.  Alternately, have a friend join the server and use them as the test subject (It's for Science!)
 
-### Test the ranks<a name="wiki-rank-testing"></a> <a href="#index">(top)</a>
+<a name="wiki-rank-testing"></a>### Test the ranks <a href="#index">(top)</a>
 * <code>/pex user AnotherPlayer group set default</code>
 * Verify that the promotion/demotion queue is working by using <code>/pex promote AnotherPlayer</code>.  You should see "User AnotherPlayer promoted to NextGroup"
 * Keep doing this until you see "Promotion error: User is not promotable".  Running <code>/pex user AnotherPlayer</code> should show the following:
@@ -202,7 +202,7 @@ playername's options:</pre>
 * If the player was virtual, remove them afterwards with <code>/pex user AnotherPlayer delete</code> if you want
 * If the player was real, check every group to verify that it is working as it should (see the Goals list)
 
-### File Backend Example<a name="file-backend-example"></a> <a href="#index">(top)</a>
+<a name="file-backend-example"></a>### File Backend Example <a href="#index">(top)</a>
 For reference, following the example above will result in the following permissions.yml file.  If you use this as an example for making your permissions file, make note of the indenting and capitalization of the various header names:
 ```yaml
 groups:
