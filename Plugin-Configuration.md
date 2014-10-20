@@ -8,7 +8,7 @@
         * <a href="#mysql-backend-configuration">SQL Backend Configuration</a>
         * <a href="#sqlite-backend-configuration">SQLite Backend Configuration</a>
 
-### Installation <a name="installation"</a> <a href="#index">(top)</a>
+ <a name="installation"</a> Installation <a href="#index">(top)</a>
 * Any version of PermissionsEx that is 1.21 or newer requires a version of Bukkit based on at least Minecraft 1.7.9
 * Any earlier version of Bukkit must use PEX 1.20.4
 
