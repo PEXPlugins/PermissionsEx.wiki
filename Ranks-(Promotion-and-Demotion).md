@@ -21,7 +21,7 @@ For example, if you assigned a group named "trusted" a rank value of 100, you wo
       rank: '100'</pre>
 
 <a name="pex-promodemo"></a> ### Promoting and Demoting<a href="#index">(top)</a>
-Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easily promote and demote a player.  The permission nodes are `permissions.user.promote.<ladder>` and `permissions.user.demote.<ladder>`, and must have the ladder name specified in the node.
+Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easily promote and demote a player.  The permission nodes are `permissions.user.promote.<ladder>` and `permissions.user.demote.<ladder>`, and must have the ladder name specified in the node.  The User that is running the command has to have these permissions!
 
 **If there is a single ladder on a server, it does not have to be named.  If it is not named, PEX will internally name it "default" when performing permissions checks for promotion and demotion command access**.  For example, `permissions.user.promote.default` needs to be given to a group that will have promote abilities.  The promote and demote commands, if a ladder is not specified, will assume the "default" ladder.
 
