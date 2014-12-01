@@ -5,7 +5,7 @@ What follows is an attempt to provide troubleshooting tips and a list of Frequen
 <a name="faq-index"></a>## Contents
 * Be sure your permissions.yml file follows [the correct formatting](http://pastebin.com/8ZSHxauG).
 * <a href="#pex-help">Asking for Help</a>
-    * Ask in the correct area
+    * Ask in the correct area: our [IRC channel](http://irc.lc/esper/permissionsex/) or in the [PEX forums](http://dev.bukkit.org/bukkit-plugins/permissionsex/forum/)
     * Provide sufficient information
 * <a href="#pex-only">Have You Tried it with just bukkit and PEX?</a>
 * <a href="#pex-debug">Debug Mode</a>
