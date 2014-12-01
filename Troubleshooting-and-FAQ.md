@@ -2,7 +2,8 @@ PermissionsEX allows for a great deal of control over your server, especially wi
 
 What follows is an attempt to provide troubleshooting tips and a list of Frequently Asked Questions.
 
-<a name="faq-index"></a>## Contents 
+<a name="faq-index"></a>## Contents
+* Be sure your permissions.yml file follows [the correct formatting](http://pastebin.com/8ZSHxauG).
 * <a href="#pex-help">Asking for Help</a>
     * Ask in the correct area
     * Provide sufficient information
