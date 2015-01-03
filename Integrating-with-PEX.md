@@ -1,11 +1,11 @@
 Want to get information from PEX? There are some things you should consider before directly hooking into PEX.
 
-<a name="index"></a>## Contents 
+## Contents <a name="index"></a>
 * [Integration Methods](#integration-methods)
 * [Metapermissions added to Superperms](#superperms-adds)
 * [Code Example](#pex-api-example)
 
-<a name="integration-methods"></a>### Integration Methods <a href="#index">(top)</a>
+### Integration Methods <a name="integration-methods"></a> <a href="#index">(top)</a>
 
 Using the native API adds complexity to your plugin and reduces compatibility. Instead of directly using the native API, the majority of permissions operations can be done through the Superperms `player.hasPermission(String)` method. This method is the most widely compatible and stable, and is preferred when possible. Additionally, with PEX this method supports more than just permissions thanks to the [added metapermissions](#superperms-adds)
 
@@ -29,7 +29,7 @@ No API changes should exist between n.n.x minor versions. API changes may exist 
     <url>http://pex-repo.zachsthings.com</url>
 </repository>
 ```
-<a name="superperms-adds"></a>### Metapermissions added to Superperms <a href="#index">(top)</a>
+### Metapermissions added to Superperms <a name="superperms-adds"></a> <a href="#index">(top)</a>
 PermissionsEx adds several permissions to each user's superperms cache to allow access to certain information without any additional dependencies. These permissions are:
 
 | Permission                 | Usage
@@ -42,10 +42,10 @@ PermissionsEx adds several permissions to each user's superperms cache to allow 
 
 These permissions are visible through every superperms method, but not through Vault or the native API.
 
-<a name="javadoc"></a>### Javadocs <a href="#index">(top)</a>
+### Javadocs <a name="javadoc"></a> <a href="#index">(top)</a>
 Javadocs for the latest development version are [automatically generated from the latest sources](http://ci.nixium.com/job/PermissionsEx/javadoc). Note that these documents represent the API as of development builds, which may be different from the release API. Javadocs can also be generated from PEX sources locally with the command `mvn javadoc:javadoc`.
 
-<a name="pex-api-example"></a>### Code Example <a href="#index">(top)</a>
+### Code Example <a name="pex-api-example"></a> <a href="#index">(top)</a>
 
 ```java
 	PermissionUser user = PermissionsEx.getUser(player);
