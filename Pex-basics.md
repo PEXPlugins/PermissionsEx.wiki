@@ -19,34 +19,35 @@ PermissionsEx, being based on the ideas of the original Permissions 2/3 series, 
 
 ### Permissions Hierarchy<a name="pex-perm-hierarchy"></a> <a href="#index">(top)</a>
 PEX supports both a file based and SQL permissions hierarchy.  For the purposes of explanation and ease of visualization, the following example will use a file based permissions hierarchy.
-<pre>users:                                            &lt;- Users Section
-    t3hk0d3:                                      &lt;- Player Name
-        group:                                    &lt;- Player Group(s) Section
-        - default                                 &lt;- Player Group Name
-        permissions:                              &lt;- Player Specific Permissions Section
-        - permissions.*                           &lt;- Permissions node
-        worlds:                                   &lt;- World Specific Permission Section
-            world:                                &lt;- World designator
-                permissions:                      &lt;- World Specific Permission Group
-                - test.*                          &lt;- World Specific Permission
-                group:                            &lt;- World Specific Group Section
-                - testers                         &lt;- World Specific Group
-                prefix: '&5[YARR]&f'              &lt;- World Specific Prefix
-groups:                                           &lt;- Group Section
-    default:                                      &lt;- Group Name
-        default: true                             &lt;- Default Group Setting
-        permissions:                              &lt;- Group Permissions Section
-        - -modifyworld.blocks.interact.23         &lt;- Negated Permission Node
-        - modifyworld.*                           &lt;- Permission Node
+```yaml
+users:                                            <- Users Section
+    t3hk0d3:                                      <- Player Name
+        group:                                    <- Player Group(s) Section
+        - default                                 <- Player Group Name
+        permissions:                              <- Player Specific Permissions Section
+        - permissions.*                           <- Permissions node
+        worlds:                                   <- World Specific Permission Section
+            world:                                <- World designator
+                permissions:                      <- World Specific Permission Group
+                - test.*                          <- World Specific Permission
+                group:                            <- World Specific Group Section
+                - testers                         <- World Specific Group
+                prefix: '&5[YARR]&f'              <- World Specific Prefix
+groups:                                           <- Group Section
+    default:                                      <- Group Name
+        default: true                             <- Default Group Setting
+        permissions:                              <- Group Permissions Section
+        - -modifyworld.blocks.interact.23         <- Negated Permission Node
+        - modifyworld.*                           <- Permission Node
     admins:
-        inheritance:                              &lt;- Group Inheritance Section
-        - default                                 &lt;- Groups) To Inherit From
+        inheritance:                              <- Group Inheritance Section
+        - default                                 <- Groups) To Inherit From
         permissions:
         - example.permission
         - -punish.noobs
-        options:                                  &lt;- Group Options Section
-            test.test: '100500'                   &lt;- Extra Data
-            rank: '1'                             &lt;- Rank Designator
+        options:                                  <- Group Options Section
+            test.test: '100500'                   <- Extra Data
+            rank: '1'                             <- Rank Designator
         worlds:
             nether:
                 permissions:
@@ -57,11 +58,11 @@ groups:                                           &lt;- Group Section
         - admins
         options:
             test.test: '9000'
-worlds:                                           &lt;- World Specific Section
-    nether:                                       &lt;- World Name
-        inheritance:                              &lt;- World Inheritance Section
-        - world                                   &lt;- World To Inherit From</pre>
-
+worlds:                                           <- World Specific Section
+    nether:                                       <- World Name
+        inheritance:                              <- World Inheritance Section
+        - world                                   <- World To Inherit From
+```
 ### PEX File Format (YAML)<a name="pex-yaml-notes"></a> <a href="#index">(top)</a>
 PEX, like many other plugins, uses a format for it's files called YAML (YAML Ain't Markup Language, see http://yaml.org/ if you want to know more).  YAML, unlike some other file formats, is _**very**_ picky about the formatting and characters used.  Config files used by PEX, including the permissions file, _**must**_ be indented correctly!  Capitalization matters as well!
 
