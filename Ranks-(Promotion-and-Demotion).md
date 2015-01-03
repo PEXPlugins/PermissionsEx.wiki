@@ -1,26 +1,27 @@
 Many servers have multiple groups.  Some are configured with a hierarchy of groups where there are various levels of groups, with each successive group having more permissions and 'perks'.  Role Playing themed servers, for example, make very heavy use of this idea.  PEX makes implementing this concept easy with it's support for _rank ladders_.
 
-<a name="wiki-index"></a>## Contents 
+## Contents <a name="wiki-index"></a>
 * <a href="#pex-ranks">Basic PEX Ranking</a>
     * <a href="#pex-assigning-ranks">Assigning Ranks to a Group</a>
     * <a href="#pex-promodemo">Promoting and Demoting</a>
 * <a href="#pex-multiranks">Multiple Ranking Ladders</a>
 
 
-<a name="pex-ranks"></a>### Basic PEX Ranking <a href="#index">(top)</a>
+### Basic PEX Ranking <a name="pex-ranks"></a> <a href="#index">(top)</a>
 The PEX ranking system is based upon group ranks.  The higher the number assigned to the rank, the lower the group is on the ladder.  This means that a rank number of 1 is the highest rank PEX offers, with larger numbers being considered a lower rank (less is more).  Removing a group from a ranking ladder can be done by assigning the group a rank value of zero (`0`) or removing the rank section.
 
 **To elaborate, a rank of `0`, while it is a valid rank number, does effectively remove that group from the specified rank ladder.  Players can not be promoted or demoted to or from a group with a rank of `0`, not even from the console.**
 
-<a name="pex-assigning-ranks"></a>### Assigning Ranks to a Group <a href="#index">(top)</a>
+### Assigning Ranks to a Group <a name="pex-assigning-ranks"></a> <a href="#index">(top)</a>
 The basic command for assigning a rank to a group is `pex group <group> rank <rank>`.  This will assign the specified group the rank number you enter in the info section of your permissions for the group.
 
 For example, if you assigned a group named "trusted" a rank value of 100, you would run `pex group trusted rank 100`.  The resulting entry in a file back-end would look like this:
-<pre>  trusted:
+```yaml
+  trusted:
     options:
-      rank: '100'</pre>
-
-<a name="pex-promodemo"></a> ### Promoting and Demoting<a href="#index">(top)</a>
+      rank: '100'
+```
+### Promoting and Demoting <a name="pex-promodemo"></a> <a href="#index">(top)</a>
 Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easily promote and demote a player.  The permission nodes are `permissions.user.promote.<ladder>` and `permissions.user.demote.<ladder>`, and must have the ladder name specified in the node.  The User that is running the command has to have these permissions!
 
 **If there is a single ladder on a server, it does not have to be named.  If it is not named, PEX will internally name it "default" when performing permissions checks for promotion and demotion command access**.  For example, `permissions.user.promote.default` needs to be given to a group that will have promote abilities.  The promote and demote commands, if a ladder is not specified, will assume the "default" ladder.
@@ -30,7 +31,7 @@ Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easil
 
 See [[Multiple Ranking Ladders|Ranks-(Promotion-and-Demotion)#wiki-pex-multiranks]] for information on multiple ladder setups.
 
-<a name="pex-multiranks"></a> ## Multiple Ranking Ladders<a href="#index">(top)</a>
+## Multiple Ranking Ladders <a name="pex-multiranks"></a> <a href="#index">(top)</a>
 PEX also supports having multiple ranking ladders, each with their own name and permission nodes.  This allow you to have separate communities with their own hierarchy.
 
 Creating a separate ranking ladder, referred to as a _named ladder_, is as simple as adding the name of the ladder to the end of the command used to create or assign a rank to a group: `pex group <group> rank <rank> <ladder>`.
@@ -58,7 +59,7 @@ But how does the CityA-Major group promote and demote players on the CityA ladde
 If the CityA-Major wanted to promote a player named Bob, they would use the command `/pex promote Bob CityA`.
 
 This is what a section of a file back-end permissions file would look like if the above example is used:
-<pre>
+```yaml
 groups:
     CityA-Major:
         options:
@@ -76,6 +77,7 @@ groups:
         options:
             rank: '200'
             rank-ladder: CityB
-...</pre>
+...
+```
 
 <table width="100%"><tr><td>Previous: [[Advanced Permissions Setup]], Next: [[Commands]]</td></tr></table>
