@@ -1,6 +1,6 @@
 In this section, we will cover the more advanced features of PEX, such as inheritance, regular expression (regex) support and multi-world permissions.
 
-<a name="wiki-index"></a>## Contents 
+## Contents <a name="wiki-index"></a>
 * <a href="#pex-inheritance">Permissions Inheritance</a>
     * <a href="#pex-inheritance-rules">Permissions Inheritance Rules</a>
     * <a href="#pex-convert">Converting Existing Groups To Use Inheritance</a>
@@ -9,14 +9,14 @@ In this section, we will cover the more advanced features of PEX, such as inheri
 * <a href="#pex-multiworld">Multiworld</a>
     * <a href="#pex-multiworld-inhertiance">Multiworld Inheritance</a>
 
-<a name="pex-inheritance"></a> ### Permissions Inheritance<a href="#index">(top)</a>
+### Permissions Inheritance <a name="pex-inheritance"></a><a href="#index">(top)</a>
 Many servers are configured to have multiple groups, with each group in the ranking adding new permissions as a player advances.  Permissions inheritance allows the admin to configure this while minimizing the amount of duplicated nodes for each group.
 
 This section assumes that you have successfully completed the [[Basic Permissions Setup]] tutorial.  If you haven't done this yet and you want to start directly with this tutorial, it is not guaranteed that you will understand each step here as this tutorial builds upon the earlier sections.
 
 Using the example from the [[Basic Permissions Setup]], you may have noticed that the Member, VIP and Moderator groups all share a permissions node, the modifyworld.* node.  This is unnecessary with inheritance.
 
-<a name="pex-inheritance-rules"></a>#### Permissions Inheritance Rules <a href="#index">(top)</a>  
+#### Permissions Inheritance Rules <a name="pex-inheritance-rules"></a> <a href="#index">(top)</a>  
 When dealing with inheritance, PEX follows a few rules:
 
 * Player specific settings (prefix, suffix, permission nodes, etc) are evaluated before group level settings
@@ -24,7 +24,7 @@ When dealing with inheritance, PEX follows a few rules:
 * Permission nodes are evaluated in order of the inheritance tree (see [[The Inheritance Tree|Advanced-permissions-setup#wiki-pex-inheritance-tree]] for details)
 * A group set to inherit from another group will inherit _everything_ (this includes other inheritance directives!) from the source group, not just permissions.  For example, if you have group B inheriting from group A, and group A is set to inherit from group B, PEX will follow the inheritance chain on group A, which is set to inherit from B, which inherits from A, and so on.  Watch for this, it will cause a loop that _will_ crash PEX.
 
-<a name="pex-convert"></a>#### Converting Existing Groups To Use Inheritance <a href="#index">(top)</a>  
+#### Converting Existing Groups To Use Inheritance <a name="pex-convert"></a> <a href="#index">(top)</a>  
 Converting an existing group to use inheritance is easy with the <code>pex group <group> parents set <parents></code> command.
 
 ##### Convert the VIP and Moderator groups
@@ -67,7 +67,7 @@ It's not a large reduction with this example, but if a server has multiple group
 
 This inheritance can also be applied at a world level for servers with multiple worlds.  See the [[Multiworld inheritance section|Advanced-permissions-setup#wiki-pex-multiworld-inhertiance]] page for more.
 
-<a name="pex-inheritance-tree"></a>#### The Inheritance Tree <a href="#index">(top)</a>  
+#### The Inheritance Tree <a name="pex-inheritance-tree"></a> <a href="#index">(top)</a>  
 (Thanks goes to <a href="http://forums.bukkit.org/members/aviator14.90575608/">aviator14</a> for use of these nodes)
 
 Due to the way PEX deals with file backends, it may help to view inheritance as a tree.  For example, we have the following permission nodes:
@@ -138,7 +138,7 @@ An abbreviated version of the tree for the ModD group is this:
 
 In this case, the issue was due to the Moderator tree being evaluated first, which finds the negation node for multiverse and stops looking.  If the Donator tree was listed first (which was the suggested fix), PEX would follow that inheritance tree first, which has the multiverse permissions, and allow access to that node.
 
-<a name="pex-regex"></a>### Regular Expressions (regex) <a href="#index">(top)</a>  
+### Regular Expressions (regex) <a name="pex-regex"></a> <a href="#index">(top)</a>  
 Regular Expressions, also known as regex or regexp, is a way to 'match' strings of text, such as particular characters, words, or patterns of characters.  PEX supports a subset of regex in it's permission node checks.
 
 PEX supports open and closed parentheses `( )` for grouping, curly braces `{ }` for pattern matching, a pipe `|` for "or", and a dash `-` for through (as in numbers 1 through 5).
@@ -235,7 +235,7 @@ users:
         - Admins
 ```
 
-<a name="pex-multiworld"></a>### Multiworld <a href="#index">(top)</a>
+### Multiworld <a name="pex-multiworld"></a> <a href="#index">(top)</a>
 Having several maps (or worlds) on a server is a common way to offer more than one game play experience.  However, not all commands are suitable for all worlds.  You wouldn't want a hardcore survival world to have access to the give command, but it may be perfectly fine, if not required, in a world intended for free building.  Fortunately, limiting a permission node to a specific world is easy with PEX by specifying the world when adding the permission node.
 
 Assume the following server setup:
@@ -274,7 +274,7 @@ groups:
                 - modifyworld.*
 ```
 
-<a name="pex-multiworld-inhertiance"></a>#### Multiworld inheritance <a href="#index">(top)</a>
+#### Multiworld inheritance <a name="pex-multiworld-inhertiance"></a> <a href="#index">(top)</a>
 You may have noticed the flaw in this setup, which is neither group had permission to build in the Nether and End worlds.  This can be corrected in two ways:
 
 * Add the `modifyworld.*` node to each world individually
