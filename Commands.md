@@ -2,7 +2,7 @@ PEX provides a rich command system, allowing you to control almost every aspect 
 
 Help plugin support is also implemented (if installed, of course). Just type /help PermissionsEx.
 
-**Please note that with commands like "user &lt;user&gt; prefix [newprefix]", the [newprefix] value has to be enclosed in double quotes if you intend to use spaces.**
+**Please note that with commands like "pex user &lt;user&gt; prefix [newprefix]", the [newprefix] value has to be enclosed in double quotes if you intend to use spaces.**
 
 * Arguments surrounded with &lt;&gt; are required
 * Arguments surrounded with [] are optional
