@@ -9,7 +9,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 * Arguments such as &lt;user&gt; and &lt;group&gt; are to be replaced with a user or group name.  These are not literal node names.
 </pre>
 
-<a name="wiki-index"></a>## Contents 
+<a name="index"></a>## Contents 
 
 * <a href="#utility-commands">Utility commands</a>
 * <a href="#world-management">World-inheritance management</a>
@@ -20,7 +20,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 * <a href="#group-commands">Group commands</a>
 * <a href="#groups-user-management">Group's user management</a>
 
-<a name="wiki-utility-commands"></a>## Utility commands  <a href="#index">(top)</a></h3>
+<a name="utility-commands"></a>## Utility commands  <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -84,7 +84,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 </table>
 
-<a name="wiki-world-management"></a>## World Inheritance Management  <a href="#index">(top)</a>
+<a name="world-management"></a>## World Inheritance Management  <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -108,7 +108,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 </table>
 
-<a name="wiki-user-commands"></a>## User commands  <a href="#index">(top)</a>
+<a name="user-commands"></a>## User commands  <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -132,7 +132,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 </table>
 
-<a name="wiki-users-permission-management"></a>## User's permission management  <a href="#index">(top)</a>
+<a name="users-permission-management"></a>## User's permission management  <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -197,7 +197,7 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 </table>
 
-<a name="wiki-users-group-management"></a>## User's group management  <a href="#index">(top)</a>
+<a name="users-group-management"></a>## User's group management  <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -231,7 +231,7 @@ missing:
 print or set group weight
 
 
-<a name="wiki-default-groups-commands"></a>## Default groups management  <a href="#index">(top)</a>
+<a name="default-groups-commands"></a>## Default groups management  <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -250,7 +250,7 @@ print or set group weight
 </tr>
 </table>
 
-<a name="wiki-group-commands"></a>## Group commands  <a href="#index">(top)</a>
+<a name="group-commands"></a>## Group commands  <a href="#index">(top)</a>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -339,7 +339,7 @@ print or set group weight
 </tr>
 </table>
 
-<a name="wiki-groups-user-management"></a>## Group's user management  <a href="#index">(top)</a></h3>
+<a name="groups-user-management"></a>## Group's user management  <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
