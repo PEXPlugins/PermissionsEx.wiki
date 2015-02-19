@@ -1,3 +1,5 @@
+Link to properly formatted version: https://github.com/PEXPlugins/PermissionsEx/wiki/Chat-Manager/9a9c144dbbfd65db994792b357034af2721970fb
+
 ChatManager - a new add-on, introduced in PEX 1.13. ChatManager offers a reliable, "out of the box" functionality of a conventional chat plugin like iChat or HeroChat. Flexible chat customization, per user/group message format, ranged chat with global chat mode. Of course ChatManager has basic features, like chat colours and prefixes/suffixes..
 
 ChatManager now supports Multiverse fancy world aliases in chat!
