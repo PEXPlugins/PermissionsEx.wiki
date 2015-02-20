@@ -41,6 +41,7 @@ The commands to add or deny access to these commands are:
     For example, consider the plugin VanishNoPacket (Referred to as VNP.)  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server without a join announcement, which many server owners do not want.  This behavior can be simply dealt with by negating the node.  Any permission node that is enabled by default can be negated to "turn it off".
 
 <a name="file-backend-notes"></a> #### Important File Back-end Notes <a href="#index">(top)</a>
+
 If you are going to edit the permissions file by hand, make sure to read, understand and follow these rules:
 
 * Permission nodes must start with a hyphen and a space.
