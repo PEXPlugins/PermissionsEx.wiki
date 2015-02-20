@@ -19,6 +19,7 @@ Note:  The following page and tutorial assumes that you have access to the serve
 * <a href="#file-backend-example">File Back-end Example</a>
 
 <a name="nodes"></a>## Permission Nodes <a href="#index">(top)</a>
+
 PEX works on the general principal that permission to run a command is not allowed unless the permission node is specifically listed.  For those commands and events that are allowed by default, PEX allows for denying access to those commands with permission node _negation_.
 
 Giving or denying access to a permission node is as simple as using the `pex group <group> add <node>` command.  Negating a permission node uses the same command, you just need to add a hyphen (`-`) to the beginning of the node name.
