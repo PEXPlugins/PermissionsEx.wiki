@@ -35,6 +35,7 @@ The commands to add or deny access to these commands are:
 * To deny a group access to `/plugins`, the command for PEX is `pex group groupname add -bukkit.command.plugins`
 
  <a name="kitchen-sink-notes"></a>#### Important Information on the `'*'` Node <a href="#index">(top)</a>
+
 * PEX does support a 'give all permissions' node with `'*'`.  However, before using this, read and understand how it works and it's possible side affects.
     * At first glance, it seems simple, giving a group `'*'` gives it access to all permission nodes.  The catch is that there may be permission nodes that you normally would not want a group to have.
     For example, consider the plugin VanishNoPacket (Referred to as VNP.)  VNP offers the node `vanish.silentjoin` which makes _anyone with the node_ log into the server without a join announcement, which many server owners do not want.  This behavior can be simply dealt with by negating the node.  Any permission node that is enabled by default can be negated to "turn it off".
