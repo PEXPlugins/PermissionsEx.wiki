@@ -7,7 +7,7 @@ ChatManager now supports Multiverse fancy world aliases in chat!
 Contents
 --------
 Configuration
-Configuration properties
+
 User/Group options
 Permissions
 Ranged Mode
