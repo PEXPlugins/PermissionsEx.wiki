@@ -180,7 +180,7 @@ For each section, change your group to the specified group with <code>/pex user 
 * Verify that you can chat
 * Verify that the right prefix is shown in chat window
 * Verify that you can modify the world by breaking a block outside of the spawn area
-* If you have enabled modifyworld and the `modifyworld.*` node was removed, find and run into a creeper! (Don't be afraid, it will not be able to target you, but should be able to hurt it)
+* If you have enabled modifyworld and the `modifyworld.*` node was removed, find and run into a creeper! (Don't be afraid, it will not be able to target you, but you should be able to hurt it)
 
 ####Admin
 * Verify that you can chat
