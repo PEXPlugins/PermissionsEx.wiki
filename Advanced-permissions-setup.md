@@ -39,28 +39,28 @@ At this point, the VIP and Moderator groups still have the same access as before
 
 The relevant portion of the permissions file now looks like this:
 ```yaml
-    Member:
-        prefix: '&0(&8M&7ember&0)&7 '
-        permissions:
-        - modifyworld.*
-        options:
-            rank: '900'
-    VIP:
-        prefix: '&0(&eVIP&0)&7 '
-        inheritance:
-        - Member
-        permissions:
-        - -modifyworld.mobtarget.monster.creeper
-        options:
-            rank: '800'
-    Moderator:
-        prefix: '&0(&1Moderator&0)&7 '
-        inheritance:
-        - VIP
-        permissions:
-        - -modifyworld.mobtarget.*
-        options:
-            rank: '100'
+  Member:
+    permissions:
+    - modifyworld.*
+    options:
+      rank: '900'
+      prefix: '&0(&8M&7ember&0)&7 '
+  VIP:
+    inheritance:
+    - Member
+    permissions:
+    - -modifyworld.mobtarget.monster.creeper
+    options:
+      rank: '800'
+      prefix: '&0(&eVIP&0)&7 '
+  Moderator:
+    inheritance:
+    - VIP
+    permissions:
+    - -modifyworld.mobtarget.*
+    options:
+      rank: '100'
+      prefix: '&0(&1Moderator&0)&7 '
 ```
 
 It's not a large reduction with this example, but if a server has multiple groups with a dozen or more nodes in common with the groups, the file size savings can be considerable.
@@ -189,50 +189,51 @@ As you can see, the ability to use regex in permissions can save _a lot_ of typi
 In the interest of completeness, this is the full permissions file after the inheritance and regex commands listed above. This example assume `use-material-names: false` in your plugins/Modifyworld/config.yml file.
 ```yaml
 groups:
-    default:
-        default: true
-        options:
-            rank: '1000'
-        permissions:
-        - modifyworld.chat
-        - modifyworld.blocks.(destroy|place).(1-4|12)
-    Member:
-        prefix: '&0(&8M&7ember&0)&7 '
-        permissions:
-        - modifyworld.*
-        options:
-            rank: '900'
-    VIP:
-        prefix: '&0(&eVIP&0)&7 '
-        inheritance:
-        - Member
-        permissions:
-        - -modifyworld.mobtarget.monster.creeper
-        options:
-            rank: '800'
-    Moderator:
-        prefix: '&0(&1Moderator&0)&7 '
-        inheritance:
-        - VIP
-        permissions:
-        - -modifyworld.mobtarget.*
-        options:
-            rank: '100'
-    Admins:
-        prefix: '&0(&4Admins&0)&7 '
-        permissions:
-        - -modifyworld.mobtarget.*
-        - modifyworld.*
-        - permissions.*
-        options:
-            rank: '1'
+  default:
+    options:
+      default: true
+      rank: '1000'
+    permissions:
+    - modifyworld.chat
+    - modifyworld.blocks.(destroy|place).(1-4|12)
+  Member:
+    permissions:
+    - modifyworld.*
+    options:
+      rank: '900'
+      prefix: '&0(&8M&7ember&0)&7 '
+  VIP:
+    inheritance:
+    - Member
+    permissions:
+    - -modifyworld.mobtarget.monster.creeper
+    options:
+      rank: '800'
+      prefix: '&0(&eVIP&0)&7 '
+  Moderator:
+    inheritance:
+    - VIP
+    permissions:
+    - -modifyworld.mobtarget.*
+    options:
+      rank: '100'
+      prefix: '&0(&1Moderator&0)&7 '
+  Admins:
+    permissions:
+    - -modifyworld.mobtarget.*
+    - modifyworld.*
+    - permissions.*
+    options:
+      rank: '1'
+      prefix: '&0(&4Admins&0)&7 '
+schema-version: 1
 users:
-    AnotherPlayer:
-        group:
-        - default
-    YourPlayerName:
-        group:
-        - Admins
+  AnotherPlayer:
+    group:
+    - default
+  YourPlayerName:
+    group:
+    - Admins
 ```
 
 ### Multiworld <a name="pex-multiworld"></a> <a href="#index">(top)</a>
@@ -258,20 +259,20 @@ _**Keep in mind that if you edit/add the multiworld lines into the permissions f
 The resulting permissions will look like this in the file back-end:
 ```yaml
 groups:
-    pvp:
+  pvp:
+    permissions:
+    worlds:
+      survival:
         permissions:
-        worlds:
-            survival:
-                permissions:
-                - modifyworld.*
-    build:
-        inheritance:
-        - pvp
+        - modifyworld.*
+  build:
+    inheritance:
+    - pvp
+    permissions:
+    worlds:
+      freebuild:
         permissions:
-        worlds:
-            freebuild:
-                permissions:
-                - modifyworld.*
+        - modifyworld.*
 ```
 
 #### Multiworld inheritance <a name="pex-multiworld-inhertiance"></a> <a href="#index">(top)</a>
@@ -285,12 +286,12 @@ You may have noticed the flaw in this setup, which is neither group had permissi
 These commands look like the following in the file back-end:
 ```
 worlds:
-    pvp_nether:
-        inheritance:
-        - pvp
-    pvp_the_end:
-        inheritance:
-        - pvp
+  pvp_nether:
+    inheritance:
+    - pvp
+  pvp_the_end:
+     inheritance:
+     - pvp
 ```
 
 <table width="100%"><tr><td>Previous: [[Basic Permissions Setup]], Next: [[Ranks (Promotion and Demotion)]]</td></tr></table>
