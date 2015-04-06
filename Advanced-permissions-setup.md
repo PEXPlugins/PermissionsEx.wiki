@@ -159,16 +159,23 @@ Assume that you have a group that you don't want opening the following:
 *Remember to check your `use-material-names` node setting.*
 
 You could have a set of nodes like this:
-{{{- -modifyworld.blocks.interact.dispenser}}}
-{{{- -modifyworld.blocks.interact.chest}}}
-{{{- -modifyworld.blocks.interact.furnace}}}
-{{{- -modifyworld.blocks.interact.burning_furnace}}}
-{{{- -modifyworld.blocks.interact.jukebox}}}
+
+`- -modifyworld.blocks.interact.dispenser`
+
+`- -modifyworld.blocks.interact.chest`
+
+`- -modifyworld.blocks.interact.furnace`
+
+`- -modifyworld.blocks.interact.burning_furnace`
+
+`- -modifyworld.blocks.interact.jukebox`
 
 However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line:
 (if `use-material-names: false`, use 2nd line)
-{{{- -modifyworld.blocks.interact.(dispenser|chest|burning_furnace|furnace|jukebox)}}}
-{{{- -modifyworld.blocks.interact.(23|54|61|62|84)}}}
+
+`- -modifyworld.blocks.interact.(dispenser|chest|burning_furnace|furnace|jukebox)`
+
+`- -modifyworld.blocks.interact.(23|54|61|62|84)`
 
 If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.(1-4)`
 
