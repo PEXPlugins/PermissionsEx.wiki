@@ -165,9 +165,10 @@ You could have a set of nodes like this:
 - -modifyworld.blocks.interact.burning_furnace
 - -modifyworld.blocks.interact.jukebox</pre>
 
-However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line: 
-`- -modifyworld.blocks.interact.(dispenser|chest|burning_furnace|furnace|jukebox)`
-`- -modifyworld.blocks.interact.(23|54|61|62|84)` (for `use-material-names: false`)
+However, this is unnecessary.  Using the regex support in PEX, you can combine the nodes into a single line:
+(if `use-material-names: false`, use 2nd line)
+<pre>- -modifyworld.blocks.interact.(dispenser|chest|burning_furnace|furnace|jukebox)
+- -modifyworld.blocks.interact.(23|54|61|62|84)</pre>
 
 If you wanted to keep a group from destroying stone (1), grass (2), dirt (3), and cobblestone (4), you can use `modifyworld.blocks.destroy.(1-4)`
 
