@@ -1,26 +1,25 @@
 PEX provides a rich command system, allowing you to control almost every aspect of PEX from either the server console or in game.
 
-Help plugin support is also implemented (if installed, of course). Just type /help PermissionsEx.
+Help plugin support is also implemented (if installed, of course). Just type `/help PermissionsEx`.
 
-**Please note that with commands like "pex user &lt;user&gt; prefix [newprefix]", the [newprefix] value has to be enclosed in double quotes if you intend to use spaces.**
+**Please note that with commands like "pex user \<user\> prefix [newprefix]", the [newprefix] value has to be enclosed in double quotes if you intend to use spaces.**
 
-* Arguments surrounded with &lt;&gt; are required
+* Arguments surrounded with \<\> are required
 * Arguments surrounded with [] are optional
-* Arguments such as &lt;user&gt; and &lt;group&gt; are to be replaced with a user or group name.  These are not literal node names.
-</pre>
+* Arguments such as \<user\> and \<group\> are to be replaced with a user or group name.  They are not literal node names.
 
-<a name="index"></a>## Contents 
+## Contents 
 
-* <a href="#utility-commands">Utility commands</a>
-* <a href="#world-management">World-inheritance management</a>
-* <a href="#user-commands">User commands</a>
-* <a href="#users-permission-management">User's permission management</a>
-* <a href="#users-group-management">User's group management</a>
-* <a href="#default-groups-commands">Default groups management</a>
-* <a href="#group-commands">Group commands</a>
-* <a href="#groups-user-management">Group's user management</a>
+* [[Utility commands|Commands#utility-commands]]
+* [[World-inheritance management|Commands#world-management]]
+* [[User commands|Commands#user-commands]]
+* [[User's permission management|Commands#users-permission-management]]
+* [[User's group management|Commands#users-group-management]]
+* [[Default groups management|Commands#default-groups-commands]]
+* [[Group commands|Commands#group-commands]]
+* [[Group's user management|Commands#groups-user-management]]
 
-<a name="utility-commands"></a>## Utility commands  <a href="#index">(top)</a></h3>
+<h3><a name="utility-commands">Utility commands <a href="#index">(top)</a></a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -84,7 +83,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 </table>
 
-<a name="world-management"></a>## World Inheritance Management  <a href="#index">(top)</a>
+<h3><a name="world-management"></a>World Inheritance Management  <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -108,7 +107,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 </table>
 
-<a name="user-commands"></a>## User commands  <a href="#index">(top)</a>
+<h3><a name="user-commands"></a>User commands <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -132,7 +131,7 @@ Help plugin support is also implemented (if installed, of course). Just type /he
 </tr>
 </table>
 
-<a name="users-permission-management"></a>## User's permission management  <a href="#index">(top)</a>
+<h3><a name="users-permission-management"></a>User's permission management <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -197,7 +196,7 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 </table>
 
-<a name="users-group-management"></a>## User's group management  <a href="#index">(top)</a>
+<h3><a name="users-group-management"></a>User's group management <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -231,7 +230,7 @@ missing:
 print or set group weight
 
 
-<a name="default-groups-commands"></a>## Default groups management  <a href="#index">(top)</a>
+<h3><a name="default-groups-commands"></a>Default groups management <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -250,7 +249,7 @@ print or set group weight
 </tr>
 </table>
 
-<a name="group-commands"></a>## Group commands  <a href="#index">(top)</a>
+<h3><a name="group-commands"></a>Group commands <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
@@ -339,7 +338,7 @@ print or set group weight
 </tr>
 </table>
 
-<a name="groups-user-management"></a>## Group's user management  <a href="#index">(top)</a></h3>
+<h3><a name="groups-user-management"></a>Group's user management <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Command</td>
