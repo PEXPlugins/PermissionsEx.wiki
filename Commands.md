@@ -225,11 +225,6 @@ Specify [world] to list the users permission for a single world</td>
 </tr>
 </table>
 
-missing:
-/pex group <group> weight [weight]
-print or set group weight
-
-
 <h3><a name="default-groups-commands"></a>Default groups management <a href="#index">(top)</a></h3>
 <table width="100%">
 <tr>
@@ -335,6 +330,11 @@ print or set group weight
     <td>pex group &lt;group&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
     <td>permissions.manage.groups.permissions.&lt;group&gt;</td>
     <td>Set &lt;option&gt; &lt;value&gt; for &lt;group&gt;. Set value to "" (two double-quotes) if you want to remove the &lt;option&gt;. Specify [world] if the option should be set only in [world]</td>
+</tr>
+<tr>
+    <td>pex group &lt;group&gt; weight [weight]</td>
+    <td>permissions.manage.groups.weight.&lt;group&gt;</td>
+    <td>Prints the weight value of &lt;group&gt; in 'calories' where a lower value has _more_ priority than a group with a higher value.  i.e., 1 has more priority than 2, 2 more than 3, etc.  If [weight] is defined when using this command, sets the weight value of &lt;group&gt; to [weight].</td>
 </tr>
 </table>
 
