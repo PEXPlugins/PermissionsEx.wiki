@@ -34,12 +34,12 @@ Help plugin support is also implemented (if installed, of course). Just type `/h
 <tr>
     <td>pex toggle debug</td>
     <td nowrap>permissions.debug</td>
-    <td>Enable/disable debug mode (WARNING: This will produce **many** of entries in your server.log file.  Use this only for debugging!)</td>
+    <td>Enable/disable debug mode (WARNING: This will produce **many** entries in your server.log file.  Use this only for debugging!)</td>
 </tr>
 <tr>
     <td>pex user &lt;user&gt; toggle debug</td>
     <td nowrap>permissions.manage.&lt;user&gt;</td>
-    <td>Enable/disable debug mode on one specific user (WARNING: This can still produce **many** entries in your server.log file.  Best used immediately _before_ and _after_ the user executes an action or command.)</td>
+    <td>Enable/disable debug mode on one specific user (WARNING: This can still produce **many** entries in your server.log file.  Best used immediately _before_ and _after_ a user executes an action or command.)</td>
 </tr>
 <tr>
      <td>pex user &lt;user&gt; check &lt;permission&gt;</td>
