@@ -15,16 +15,16 @@ The PEX ranking system is based upon group ranks.  The higher the number assigne
 ### Assigning Ranks to a Group <a name="pex-assigning-ranks"></a> <a href="#index">(top)</a>
 The basic command for assigning a rank to a group is `pex group <group> rank <rank>`.  This will assign the specified group the rank number you enter in the info section of your permissions for the group.
 
-For example, if you assigned a group named "trusted" a rank value of 100, you would run `pex group trusted rank 100`.  The resulting entry in a file back-end would look like this:
+For example, if you assigned a group named "trusted" a rank value of 100, you would use the command `pex group trusted rank 100`.  The resulting entry in a file back-end would look like this:
 ```yaml
   trusted:
     options:
       rank: '100'
 ```
 ### Promoting and Demoting <a name="pex-promodemo"></a> <a href="#index">(top)</a>
-Use `/pex promote <user>` and `/pex demote <user> <ladder>` to quickly and easily promote and demote a player.  The permission nodes are `permissions.user.promote.<ladder>` and `permissions.user.demote.<ladder>`, and must have the ladder name specified in the node.  The User that is running the command has to have these permissions!
+Use `/pex promote <user> [ladder]` and `/pex demote <user> [ladder]` to quickly and easily promote and demote a player.  The permission nodes are `permissions.user.promote.<ladder>` and `permissions.user.demote.<ladder>`, and must have the ladder name specified in the node.  The User that is running the command has to have these permissions!  
 
-**If there is a single ladder on a server, it does not have to be named.  If it is not named, PEX will internally name it "default" when performing permissions checks for promotion and demotion command access**.  For example, `permissions.user.promote.default` needs to be given to a group that will have promote abilities.  The promote and demote commands, if a ladder is not specified, will assume the "default" ladder.
+**If there is a single ladder on a server (such as Guest > Member > Mod > Admin > Owner), it does not have to be named.  When a ladder is not named, PEX will internally name it "default" when performing permissions checks for promotion and demotion command access.**  This means `permissions.user.promote.default` needs to be given to a group that will have promote abilities, and `permissions.user.demote.default` needs to be given to a group that will have demote abilities.  If the promote and demote commands are used without specifying a ladder, on a server using multiple ladders, PEX will attempt to execute the commands based on the "default" ladder.
 
 * The command of `/pex promote Jim` needs the permission node `permissions.user.promote.default`
 * The command of `/pex demote Jim` needs the permission node `permissions.user.demote.default`
