@@ -26,7 +26,7 @@ No API changes should exist between n.n.x minor versions. API changes may exist 
 ```xml
 <repository>
     <id>pex-repo</id>
-    <url>http://pex-repo.zachsthings.com</url>
+    <url>http://pex-repo.aoeu.xyz</url>
 </repository>
 ```
 ### Metapermissions added to Superperms <a name="superperms-adds"></a> <a href="#index">(top)</a>
