@@ -7,7 +7,7 @@ But PEX is more!  It offers different back-ends, powerful structured in-game com
 These pages should contain everything you need to use PermissionsEx.  If you have any questions feel free to join our [IRC channel](http://irc.lc/esper/permissionsex/) or visit the [PermissionsEx forums](http://dev.bukkit.org/bukkit-plugins/permissionsex/forum/) for assistance.
 
 # Video Tutorials
-* [En Español](http://youtu.be/yn1i4FeOvsg)
+
 
 # Documentation
 * [[Features]]
