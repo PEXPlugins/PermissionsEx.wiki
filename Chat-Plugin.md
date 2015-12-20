@@ -1,0 +1,1 @@
+ChatManager used to be the official plugin for chat but using ChatEX seems to work fine. Making your own chat plugin isn't too hard, so i'd give that a shot.
