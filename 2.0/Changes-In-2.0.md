@@ -31,9 +31,9 @@ Rather than following the methodology of the first permission in the list that m
 
 Rather than using modified regexes, PEX 2.0 uses a simplifed shell glob with implicit inheritance.
 
-Old                                     | New
---------------------------------------- | ---------------------------------------
-"worldedit.navigation.(jumpto|thru).tool" | "worldedit.navigation.{jumpto,thru}.tool"
-commandbook.*                           | commandbook
+| Old                                     | New                                     |
+|-----------------------------------------|-----------------------------------------|
+| worldedit.navigation.(jumpto&#124;thru).tool | worldedit.navigation.{jumpto&#124;thru}.tool |
+| commandbook.*                           | commandbook                             |
 
 These changes make it easier to calculate permissions, and as a bonus mean that the listing order of nodes in the permissions file no longer matters.
