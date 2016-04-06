@@ -1,35 +1,8 @@
-PEX provides a rich command system, allowing you to control almost every aspect of PEX from either the server console or in game.
+PEX prod \<group\> are to be replaced with a user or group name.  They are not literal node names.
 
-Help plugin support is also implemented (if installed, of course). Just type `/help PermissionsEx`.
-
-**Please note that with commands like "pex user \<user\> prefix [newprefix]", the [newprefix] value has to be enclosed in double quotes if you intend to use spaces.**
-
-* Arguments surrounded with \<\> are required
-* Arguments surrounded with [] are optional
-* Arguments such as \<user\> and \<group\> are to be replaced with a user or group name.  They are not literal node names.
-
-## Contents 
-
-* [[Utility commands|Commands#utility-commands]]
-* [[World-inheritance management|Commands#world-management]]
-* [[User commands|Commands#user-commands]]
-* [[User's permission management|Commands#users-permission-management]]
-* [[User's group management|Commands#users-group-management]]
-* [[Default groups management|Commands#default-groups-commands]]
-* [[Group commands|Commands#group-commands]]
-* [[Group's user management|Commands#groups-user-management]]
-
-<h3><a name="utility-commands">Utility commands <a href="#index">(top)</a></a></h3>
+## Contents ands <a href="#index">(top)</a></a></h3>
 <table width="100%">
 <tr>
-    <th width="25%">Command</td>
-    <th nowrap>Permission</td>
-    <th>Description</td>
-</tr>
-<tr>
-    <td>pex</td>
-    <td nowrap>permissions.manage</td>
-    <td>Display help</td>
 </tr>
 <tr>
     <td>pex toggle debug</td>
@@ -72,16 +45,7 @@ Help plugin support is also implemented (if installed, of course). Just type `/h
     <td>Print the complete user/group hierarchy</td>
 </tr>
 <tr>
-    <td>pex import &lt;backend&gt;</td>
-    <td nowrap>permissions.manage.dump</td>
-    <td>Import users/groups from selected <backend> format</td>
-</tr>
-<tr>
-    <td>pex users cleanup &lt;group&gt; [threshold]</td>
-    <td nowrap>permissions.manage.users.cleanup</td>
-    <td>Remove "dead" users from the file. [threshold] is in days and defaults to 30</td>
-</tr>
-</table>
+    <td>pex import &lt
 
 <h3><a name="world-management"></a>World Inheritance Management  <a href="#index">(top)</a></h3>
 <table width="100%">
@@ -177,18 +141,7 @@ Specify [world] to list the users permission for a single world</td>
 <tr>
     <td>pex user &lt;user&gt; remove &lt;permission&gt; [world]</td>
     <td nowrap>permissions.manage.users.permissions.&lt;user&gt;</td>
-    <td>Remove &lt;permission&gt; from &lt;user&gt;. Specify [world] to remove permission only from [world]</td>
-</tr>
-<tr>
-    <td>pex user &lt;user&gt; timed add &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
-    <td nowrap>permissions.manage.users.permissions.timed.&lt;user&gt;</td>
-    <td>Add timed &lt;permission&gt; to &lt;user&gt; for &lt;lifetime in seconds&gt; in [world]<code></td>
-</tr>
-<tr>
-    <td>pex user &lt;user&gt; timed remove &lt;permission&gt; &lt;lifetime in seconds&gt; [world]</td>
-    <td nowrap>permissions.manage.users.permissions.timed.&lt;user&gt;</td>
-    <td>Remove timed &lt;permission&gt; from &lt;user&gt; for &lt;lifetime in seconds&gt; in [world]</td>
-</tr>
+    <td>Remove &l
 <tr>
     <td>pex user &lt;user&gt; set &lt;option&gt; &lt;value&gt; [world]</td>
     <td nowrap>permissions.manage.users.permissions.&lt;user&gt;</td>
