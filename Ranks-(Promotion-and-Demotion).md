@@ -1,4 +1,4 @@
-Many servers have multiple groups.  Some are configured with a hierarchy of groups where there are various levels of groups, with each successive group having more permissions and 'perks'.  Role Playing themed servers, for example, make very heavy use of this idea.  PEX makes implementing this concept easy with it's support for _rank ladders_.
+Many servers have multiple groups.  Some are configured with a hierarchy of groups where there are various levels of groups, with each successive group having more permissions and 'perks'.  Role Playing themed servers, for example, make very heavy use of this idea.  PEX makes implementing this concept easy with its support for _rank ladders_.
 
 ## Contents <a name="wiki-index"></a>
 * <a href="#pex-ranks">Basic PEX Ranking</a>
@@ -32,13 +32,13 @@ Use `/pex promote <user> [ladder]` and `/pex demote <user> [ladder]` to quickly 
 See [[Multiple Ranking Ladders|Ranks-(Promotion-and-Demotion)#wiki-pex-multiranks]] for information on multiple ladder setups.
 
 ## Multiple Ranking Ladders <a name="pex-multiranks"></a> <a href="#index">(top)</a>
-PEX also supports having multiple ranking ladders, each with their own name and permission nodes.  This allow you to have separate communities with their own hierarchy.
+PEX also supports having multiple ranking ladders, each with their own name and permission nodes.  This allows you to have separate communities with their own hierarchy.
 
 Creating a separate ranking ladder, referred to as a _named ladder_, is as simple as adding the name of the ladder to the end of the command used to create or assign a rank to a group: `pex group <group> rank <rank> <ladder>`.
 
 As mentioned earlier, permission nodes and commands for promotion and demotion need to specify the ladder by name: `permissions.user.promote.<ladder>` and `/pex promote <user> <ladder>`
 
-For example, pretend you have two communities called CityA and CityB.  Each city has it's own leader (called the Mayor), it's own officials (such as a Sheriff), regular members (Citizen) and recruits (Recruit).  Only Mayors should have the ability to promote or demote members of the city.
+For example, pretend you have two communities called CityA and CityB.  Each city has its own leader (called the Mayor), its own officials (such as a Sheriff), regular members (Citizen) and recruits (Recruit).  Only Mayors should have the ability to promote or demote members of the city.
 
 To set this up for each city, we will need to make two ladders and name them "CityA" and "CityB".
 
