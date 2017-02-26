@@ -1,4 +1,4 @@
-Welcome to the PermissionsEx wiki!
+Welcome to the PermissionsEx wiki
 
 **NOTE:** The contents of this wiki are for PEX 1.x. 2.x dev builds work quite a bit differently, and have a different section of documentation available in the [doc/ folder](https://github.com/PEXPlugins/PermissionsEx/tree/master/doc)
 
