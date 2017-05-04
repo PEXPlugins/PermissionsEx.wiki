@@ -166,7 +166,7 @@ Now it's time to test your setup
 For each section, change your group to the specified group with <code>/pex user YourPlayerName group set GroupName</code>
 ####Default
 * Verify that you can chat
-* Verify that the right prefix is shown in the chat window
+* Verify that the right prefix is shown in the chat window (you need a chat plugin or it won't work)
 * Verify that you can modify the world by breaking a block outside of the spawn area
     * **NOTE**: If modifyworld was enabled and the `modifyworld.*` node was removed, you should not be able to
 * If you have enabled modifyworld and the `modifyworld.*` node was removed, find and run into a creeper! (Don't be afraid, it will not be able to target you, nor can you harm it)
